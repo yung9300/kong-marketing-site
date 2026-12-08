@@ -7701,6 +7701,16 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
 .tv-p.is-hov .tv-stat{padding:6px 11px;border-radius:10px}
 .tv-p.is-hov .tv-stat b{font-size:20px}
 .tv-p.is-hov .tv-stat span{font-size:12px}
+/* phones whose address bar slides away: the backdrop covers the tallest the screen can get (no gap at the bottom), and the words and photos are laid out inside the smallest it can get (nothing cut off) */
+@supports (height:100lvh){
+.mz-on .mz-stick{height:100lvh}
+.mz-on .mz-stick .hm-team,.mz-on .mz-stick .tv,.mz-on .mz-stick .tz-ind{bottom:auto;height:100svh}
+.mz-on .mz-stick .mz-cue{bottom:calc(100lvh - 100svh + 16px)}
+}
+/* the photo row gives up height first when the screen is short, so the heading and the quote always fit */
+.mz-on .mz-stick .tv>.section-head,.mz-on .mz-stick .tv-foot{flex:none}
+.mz-on .mz-stick .tv-wrap{flex:0 1 min(400px,46vh);flex-basis:min(400px,46svh);min-height:140px}
+.mz-on .mz-stick .tv-row{height:100%}
 </style>
 <style id="rg-css">
 .work-section.fo-work{position:relative;z-index:4;max-width:1320px;margin:0 auto;padding:0 40px 100px}
