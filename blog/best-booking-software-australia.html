@@ -1307,7 +1307,7 @@ body {
   .pay-math-row > div { padding: 13px 16px; }
   .pay-math-row .pm-case { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
   .pay-math-row .pm-kong, .pay-math-row .pm-stripe { display: flex; align-items: baseline; justify-content: space-between; }
-  .pay-math-row .pm-kong::before { content: 'Kong · Xendit'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--purple); letter-spacing: 0.3px; }
+  .pay-math-row .pm-kong::before { content: 'Kong'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--purple); letter-spacing: 0.3px; }
   .pay-math-row .pm-stripe::before { content: 'Any other · Stripe'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--ink-60); letter-spacing: 0.3px; }
   .pay-math-row .pm-kong small, .pay-math-row .pm-stripe small { margin-top: 0; }
   .dt-item { grid-template-columns: 1fr; gap: 14px; }
@@ -1458,11 +1458,11 @@ body {
         <div class="kong-nav-dd">
           <button type="button" class="kong-nav-dd-trigger" aria-haspopup="true" aria-expanded="false">Products<i class="ti ti-chevron-down" aria-hidden="true"></i></button>
           <div class="kong-nav-dd-menu" role="menu">
-            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
+            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../booking-system" role="menuitem"><i class="ti ti-calendar-event" aria-hidden="true"></i>Booking System</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
             <a href="/ai" role="menuitem"><i class="ti ti-sparkles" aria-hidden="true"></i>AI</a>
           </div>
         </div>
-      <a class="kong-nav-item" href="/#pricing">Pricing</a>
+      <a class="kong-nav-item" href="/pricing">Pricing</a>
       <a class="kong-nav-item" href="../blog">Blog</a>
       <a class="kong-nav-item" href="../about">About</a>
       <a class="kong-nav-item" href="../contact-us">Contact</a>
@@ -1487,10 +1487,10 @@ body {
     </div>
       <button class="kong-mobile-acc kong-mobile-acc-products" type="button" aria-expanded="false" aria-controls="kong-mobile-products"><span>Products</span><i class="ti ti-chevron-down kong-mobile-acc-chev" aria-hidden="true"></i></button>
       <div class="kong-mobile-acc-panel" id="kong-mobile-products">
-        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
+        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../booking-system">Booking System</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
         <a class="kong-mobile-item kong-mobile-sub" href="/ai">AI</a>
       </div>
-    <a class="kong-mobile-item" href="/#pricing">Pricing</a>
+    <a class="kong-mobile-item" href="/pricing">Pricing</a>
     <a class="kong-mobile-item" href="../blog">Blog</a>
     <a class="kong-mobile-item" href="../about">About</a>
     <a class="kong-mobile-item" href="../contact-us">Contact</a>
@@ -1726,7 +1726,7 @@ body {
       <p>There are a few specific situations where Kong is genuinely the right answer:</p>
       <ol>
         <li><strong>You want the cheapest operator-cost on the list.</strong> No subscription, no walk-in fees, no agent or OTA fees. The only fee is 1.8% on online direct bookings, which your guest pays at checkout or you absorb. For 100 bookings a month at $150 average, that's roughly $270/month in fees, vs $349 on Rezdy Foundation, $549 on Checkfront, or ~$900 on FareHarbor at 6%.</li>
-        <li><strong>You run direct bookings and OTAs aren't critical.</strong> This is the biggest filter. Kong has GetYourGuide live, but Viator and additional OTAs are still in development. If most of your bookings come from your own website, walk-ins, and direct channels, Kong's narrower OTA story isn't a barrier. If OTAs are central, Rezdy or Bokun is the right answer.</li>
+        <li><strong>You run direct bookings and OTAs aren't critical.</strong> This is the biggest filter. Kong's GetYourGuide and Viator integrations are still in development. If most of your bookings come from your own website, walk-ins, and direct channels, Kong's narrower OTA story isn't a barrier. If OTAs are central, Rezdy or Bokun is the right answer.</li>
         <li><strong>You value a modern system that's fast to set up.</strong> Most operators are live within hours, not weeks. New staff learn it without dedicated training — which matters more for smaller operators and teams that turn over seasonal staff.</li>
         <li><strong>You want direct access to the founders.</strong> You message me or Zack on WhatsApp; we respond whenever we're awake (KL is 2–3 hours behind Sydney, so most of your business day). Operator feature requests genuinely shape the roadmap.</li>
         <li><strong>You looked at Bokun's free tier and realised it doesn't include direct booking widgets.</strong> Kong has no subscription, so you can take online direct bookings without a monthly fee.</li>
@@ -1749,7 +1749,7 @@ body {
             <li>No Australian operator base yet — we can't point to an AU operator who switched.</li>
             <li>No AU-specific GST reporting; Xero integration is on the roadmap, not at Rezdy's depth.</li>
             <li>Stripe-only for AU — no payment-processing advantage versus competitors who also use Stripe.</li>
-            <li>Smaller OTA portfolio — GetYourGuide is live; Viator and others are in development.</li>
+            <li>No OTA integrations yet — GetYourGuide and Viator are in development.</li>
             <li>Smaller reseller marketplace and shorter track record than Rezdy or Bokun.</li>
             <li>The AU distribution ecosystem is less integrated with Kong; resellers/DMCs need manual setup.</li>
           </ul>
@@ -1775,7 +1775,7 @@ body {
         </tbody>
       </table>
     </div>
-    <p>The gap widens further as booking volume grows. If OTA depth matters more to your business than cost, the platforms above still win — but on operator-cost alone, this is Kong's structural advantage. (For the Southeast-Asian version of this comparison, including the Xendit payment-gateway story, see the <a href="best-booking-software-malaysia">Malaysia roundup</a>.)</p>
+    <p>The gap widens further as booking volume grows. If OTA depth matters more to your business than cost, the platforms above still win — but on operator-cost alone, this is Kong's structural advantage. (For the Southeast-Asian version of this comparison, including the local payment methods, see the <a href="best-booking-software-malaysia">Malaysia roundup</a>.)</p>
 
     <h2>The honest decision tree</h2>
     <div class="decision-tree">
@@ -1880,8 +1880,8 @@ body {
 
     <div class="post-cta">
       <div class="post-cta-eyebrow">Try Kong</div>
-      <h2>Kong has no monthly fee. Get started in an afternoon.</h2>
-      <p>No subscription, no setup fee, no contract — just a 1.8% booking fee when a booking actually happens. Not sure it's the right fit for your Australian operation? Book a call and I'll tell you honestly — even if the answer is a competitor.</p>
+      <h2>Kong's Free plan has no monthly fee. Get started in an afternoon.</h2>
+      <p>No setup fee, no contract, just a 1.8% booking fee when a booking actually happens. Not sure it's the right fit for your Australian operation? Book a call and I'll tell you honestly — even if the answer is a competitor.</p>
       <div class="post-cta-actions">
         <a class="post-cta-primary" href="../australia">
           Get started free <i class="ti ti-arrow-right"></i>
@@ -1903,6 +1903,7 @@ body {
       <h4>Products</h4>
       <ul>
         <li><a href="../website-builder">Website Builder</a></li>
+        <li><a href="../booking-system">Booking System</a></li>
         <li><a href="../live-chat">Live Chat &amp; AI Chatbot</a></li>
         <li><a href="../booking-widget-for-website">Website Booking Widget</a></li>
         <li><a href="../class-booking-system">Class Booking System</a></li>
@@ -1913,7 +1914,7 @@ body {
       <h4>Company</h4>
       <ul>
         <li><a href="../about">About</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="../blog">Blog</a></li>
         <li><a href="../malaysia">Kong Malaysia</a></li>
         <li><a href="../australia">Kong Australia</a></li>

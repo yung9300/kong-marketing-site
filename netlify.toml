@@ -38,6 +38,36 @@
   force = true
   conditions = { Country = ["AU"] }
 
+# Pricing page follows the same country rule as the homepage:
+# Malaysian visitors -> /malaysia/pricing ; Australian visitors -> /australia/pricing.
+[[redirects]]
+  from = "/pricing"
+  to = "/malaysia/pricing"
+  status = 302
+  force = true
+  conditions = { Country = ["MY"] }
+
+[[redirects]]
+  from = "/pricing"
+  to = "/australia/pricing"
+  status = 302
+  force = true
+  conditions = { Country = ["AU"] }
+
+[[redirects]]
+  from = "/pricing.html"
+  to = "/malaysia/pricing"
+  status = 302
+  force = true
+  conditions = { Country = ["MY"] }
+
+[[redirects]]
+  from = "/pricing.html"
+  to = "/australia/pricing"
+  status = 302
+  force = true
+  conditions = { Country = ["AU"] }
+
   [[redirects]]
   from = "/scan"
   to = "https://kongatv.bookwithkong.com/?utm_source=rollup&utm_medium=print"

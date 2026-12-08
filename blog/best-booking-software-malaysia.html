@@ -119,7 +119,7 @@
       "name": "What is the best booking software for tour operators in Malaysia in 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For most small-to-mid Malaysian operators, Kong is the best fit — it has no monthly fee, charges a 1.8% booking fee that your guest pays or you absorb, integrates with both Stripe and Xendit (the only platform in this comparison that offers Xendit), and is built specifically for the Southeast Asian market. For large operators with complex multi-day operations, Rezdy is more configurable but significantly more expensive. For operators whose primary distribution channel is Viator, Bokun offers the deepest Viator integration. The right answer depends on operator size, primary booking channel, and whether guests are local or international."
+        "text": "For most small-to-mid Malaysian operators, Kong is the best fit — it has no monthly fee, charges a 1.8% booking fee that your guest pays or you absorb, integrates with Stripe, Airwallex and HitPay (the only platform in this comparison that offers a local gateway), and is built specifically for the Southeast Asian market. For large operators with complex multi-day operations, Rezdy is more configurable but significantly more expensive. For operators whose primary distribution channel is Viator, Bokun offers the deepest Viator integration. The right answer depends on operator size, primary booking channel, and whether guests are local or international."
       }
     },
     {
@@ -167,7 +167,7 @@
       "name": "Which booking platforms accept Touch 'n Go and other Malaysian e-wallets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Among the platforms in this comparison, Kong is the only one that lets operators choose Xendit as their payment gateway, which supports Touch 'n Go, GrabPay, ShopeePay, Boost, FPX, and DuitNow QR. All other platforms (Rezdy, Checkfront, Bokun, FareHarbor, Bookeo, Amelia) use Stripe or similar global processors, which in Malaysia only support FPX, GrabPay, and card payments. Touch 'n Go, ShopeePay, Boost, DuitNow QR, and Malaysian BNPL are not available through Stripe's standard Malaysia offering."
+        "text": "Among the platforms in this comparison, Kong is the only one that lets operators choose a local payment gateway (HitPay or Airwallex), which supports Touch 'n Go, GrabPay, ShopeePay, FPX, and DuitNow QR. All other platforms (Rezdy, Checkfront, Bokun, FareHarbor, Bookeo, Amelia) use Stripe or similar global processors, which in Malaysia only support FPX, GrabPay, and card payments. Touch 'n Go, ShopeePay, DuitNow QR, and Malaysian BNPL are not available through Stripe's standard Malaysia offering."
       }
     },
     {
@@ -1297,7 +1297,7 @@ body {
   .pay-math-row > div { padding: 13px 16px; }
   .pay-math-row .pm-case { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
   .pay-math-row .pm-kong, .pay-math-row .pm-stripe { display: flex; align-items: baseline; justify-content: space-between; }
-  .pay-math-row .pm-kong::before { content: 'Kong · Xendit'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--purple); letter-spacing: 0.3px; }
+  .pay-math-row .pm-kong::before { content: 'Kong · HitPay'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--purple); letter-spacing: 0.3px; }
   .pay-math-row .pm-stripe::before { content: 'Any other · Stripe'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--ink-60); letter-spacing: 0.3px; }
   .pay-math-row .pm-kong small, .pay-math-row .pm-stripe small { margin-top: 0; }
   .dt-item { grid-template-columns: 1fr; gap: 14px; }
@@ -1448,11 +1448,11 @@ body {
         <div class="kong-nav-dd">
           <button type="button" class="kong-nav-dd-trigger" aria-haspopup="true" aria-expanded="false">Products<i class="ti ti-chevron-down" aria-hidden="true"></i></button>
           <div class="kong-nav-dd-menu" role="menu">
-            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
+            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../booking-system" role="menuitem"><i class="ti ti-calendar-event" aria-hidden="true"></i>Booking System</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
             <a href="/ai" role="menuitem"><i class="ti ti-sparkles" aria-hidden="true"></i>AI</a>
           </div>
         </div>
-      <a class="kong-nav-item" href="/#pricing">Pricing</a>
+      <a class="kong-nav-item" href="/pricing">Pricing</a>
       <a class="kong-nav-item" href="../blog">Blog</a>
       <a class="kong-nav-item" href="../about">About</a>
       <a class="kong-nav-item" href="../contact-us">Contact</a>
@@ -1477,10 +1477,10 @@ body {
     </div>
       <button class="kong-mobile-acc kong-mobile-acc-products" type="button" aria-expanded="false" aria-controls="kong-mobile-products"><span>Products</span><i class="ti ti-chevron-down kong-mobile-acc-chev" aria-hidden="true"></i></button>
       <div class="kong-mobile-acc-panel" id="kong-mobile-products">
-        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
+        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../booking-system">Booking System</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
         <a class="kong-mobile-item kong-mobile-sub" href="/ai">AI</a>
       </div>
-    <a class="kong-mobile-item" href="/#pricing">Pricing</a>
+    <a class="kong-mobile-item" href="/pricing">Pricing</a>
     <a class="kong-mobile-item" href="../blog">Blog</a>
     <a class="kong-mobile-item" href="../about">About</a>
     <a class="kong-mobile-item" href="../contact-us">Contact</a>
@@ -1568,7 +1568,7 @@ body {
       <ul class="tldr-list">
         <li><span class="cond"><strong>Just starting out, or under RM 50,000/month in bookings?</strong> 1.8% booking fee that your guest pays or you absorb, no monthly commitment, built specifically for Southeast Asian operators with FPX, GrabPay, Touch 'n Go support.</span><span class="pick kong">Kong</span></li>
         <li><span class="cond"><strong>Don't have a website yet?</strong> The website builder is included — you get a hosted booking page and the booking system in one move, no freelancer needed.</span><span class="pick kong">Kong</span></li>
-        <li><span class="cond"><strong>Most of your guests are Malaysian and pay via FPX, Touch 'n Go, or GrabPay?</strong> Kong is the only platform in this article that lets you pick Xendit for payment processing — every other competitor is Stripe-only, which can't even accept Touch 'n Go, ShopeePay, Boost, or DuitNow QR.</span><span class="pick kong">Kong + Xendit</span></li>
+        <li><span class="cond"><strong>Most of your guests are Malaysian and pay via FPX, Touch 'n Go, or GrabPay?</strong> Kong is the only platform in this article that lets you pick a local gateway (HitPay or Airwallex) for payment processing — every other competitor is Stripe-only, which can't even accept Touch 'n Go, ShopeePay, or DuitNow QR.</span><span class="pick kong">Kong + HitPay</span></li>
         <li><span class="cond"><strong>Already doing strong volume (RM 100k+/month) and OTAs drive most of your bookings?</strong> The platform is expensive and the setup is brutal, but the OTA integrations are real and you'll likely break even.</span><span class="pick">Rezdy</span></li>
         <li><span class="cond"><strong>Sell heavily through Viator and not worried about being on a TripAdvisor-owned platform?</strong> Cheapest fees in the category, zero on Viator bookings.</span><span class="pick">Bokun</span></li>
         <li><span class="cond"><strong>North American operator reading this somehow?</strong> Both are mature, well-supported, and built for your market.</span><span class="pick">FareHarbor / Checkfront</span></li>
@@ -1801,8 +1801,8 @@ body {
           <li><span class="vs">Against Checkfront:</span> Kong has a modern guest-facing booking flow, founder-led support, and no three-version fragmentation. Checkfront beats Kong on rentals/accommodation support, North American time-zone coverage, and platform stability (Kong is newer and hasn't built that track record yet).</li>
           <li><span class="vs">Against Bokun:</span> Kong is independent — we're not owned by an OTA. Our 1.8% fee is slightly higher than Bokun's 1–1.5%, but Kong's fee structure doesn't change with which OTA delivers the booking. Bokun beats Kong on direct Viator integration depth and absolute fee pricing if Viator is your dominant channel.</li>
           <li><span class="vs">Against FareHarbor:</span> Kong's 1.8% fee converts dramatically better in SEA than FareHarbor's 6%. Kong has no minimum operator size restriction. FareHarbor beats Kong on feature completeness, support depth, and Booking Holdings distribution network access.</li>
-          <li><span class="vs">Against Amelia:</span> Kong is built specifically for tour and activity operators, with OTA integration, channel management, and a mobile app you can actually run your business from — Amelia makes you live inside the WordPress admin to manage bookings, which most operators don't actually want once they've tried it. Amelia beats Kong on lifetime-license pricing if you genuinely never want to switch platforms, and on deep WordPress-native integration for businesses already living inside WordPress.</li>
-          <li><span class="vs">Against Bookeo:</span> Kong has no monthly fee, no booking caps, supports OTA distribution, and scales with your revenue instead of against it — for most small operators, Kong is actually cheaper than Bookeo's flat fee, not the other way around. Bookeo beats Kong if you genuinely want a fixed monthly bill regardless of volume, run extremely consistent year-round bookings, and have explicitly decided your business won't grow.</li>
+          <li><span class="vs">Against Amelia:</span> Kong is built specifically for tour and activity operators, with a mobile app you can actually run your business from — Amelia makes you live inside the WordPress admin to manage bookings, which most operators don't actually want once they've tried it. Amelia beats Kong on lifetime-license pricing if you genuinely never want to switch platforms, and on deep WordPress-native integration for businesses already living inside WordPress.</li>
+          <li><span class="vs">Against Bookeo:</span> Kong's Free plan has no monthly fee, no booking caps, supports OTA distribution, and scales with your revenue instead of against it — for most small operators, Kong is actually cheaper than Bookeo's flat fee, not the other way around. Bookeo beats Kong if you genuinely want a fixed monthly bill regardless of volume, run extremely consistent year-round bookings, and have explicitly decided your business won't grow.</li>
         </ul>
       </div>
 
@@ -1811,38 +1811,37 @@ body {
 
       <h3>The payment gateway story — where Kong gives operators a real choice</h3>
       <p>Most booking platforms in this article use Stripe as their payment processor, often white-labeled. That's a defensible choice — Stripe is genuinely one of the most reliable payment infrastructure companies in the world, and the Stripe logo at checkout carries real trust signal with international tourists who recognize it. For operators whose guests are mostly international card-paying tourists, Stripe is a sensible default.</p>
-      <p>But Stripe Malaysia has structural limitations that matter for operators serving local guests. Its Malaysia product only supports FPX, GrabPay, and card payments. <strong>Touch 'n Go (the country's most widely-used e-wallet), ShopeePay, Boost, DuitNow QR, and Malaysian BNPL are not available through Stripe's standard Malaysia offering.</strong> And Stripe Malaysia's pricing is a flat 3% + RM 1 per transaction across every payment method — which applies card economics to bank transfers like FPX that are structurally much cheaper to process. International cards add another 1.5% on top.</p>
-      <p><strong>Kong supports both Stripe AND Xendit.</strong> Operators choose which gateway to use at setup, based on their actual business:</p>
+      <p>But Stripe Malaysia has structural limitations that matter for operators serving local guests. Its Malaysia product only supports FPX, GrabPay, and card payments. <strong>Touch 'n Go (the country's most widely-used e-wallet), ShopeePay, DuitNow QR, and Malaysian BNPL are not available through Stripe's standard Malaysia offering.</strong> And Stripe Malaysia's pricing is a flat 3% + RM 1 per transaction across every payment method — which applies card economics to bank transfers like FPX that are structurally much cheaper to process. International cards add another 1.5% on top.</p>
+      <p><strong>Kong supports Stripe, Airwallex and HitPay.</strong> Operators choose which gateway to use at setup, based on their actual business:</p>
       <ul>
         <li><strong>Pick Stripe if:</strong> your bookings are mostly international tourists paying with foreign cards, the Stripe brand recognition at checkout matters to your conversion, or you want the simplest one-rate pricing model.</li>
-        <li><strong>Pick Xendit if:</strong> your bookings are mostly Malaysian guests, you want to accept Touch 'n Go / ShopeePay / Boost / DuitNow QR (which Stripe Malaysia doesn't support), and you want payment processing priced per-method rather than card economics applied to everything.</li>
+        <li><strong>Pick HitPay or Airwallex if:</strong> your bookings are mostly Malaysian guests, you want to accept Touch 'n Go / ShopeePay / DuitNow QR (which Stripe Malaysia doesn't support), and you want payment processing priced per-method rather than card economics applied to everything.</li>
       </ul>
-      <p>This is the part that genuinely differentiates Kong from every other platform in this article: <strong>none of the competitors offer Xendit as an alternative.</strong> A Malaysian operator on Rezdy, Checkfront, Bokun, FareHarbor, Bookeo, or Amelia is on Stripe (or similar global processor) by default, with no option to switch to a local gateway. On Kong, the operator picks the rail that fits their guests.</p>
+      <p>This is the part that genuinely differentiates Kong from every other platform in this article: <strong>none of the competitors offer a local gateway as an alternative.</strong> A Malaysian operator on Rezdy, Checkfront, Bokun, FareHarbor, Bookeo, or Amelia is on Stripe (or similar global processor) by default, with no option to switch to a local gateway. On Kong, the operator picks the rail that fits their guests.</p>
 
-      <h3>The math on Xendit, for operators who pick it</h3>
-      <p><a href="https://help.xendit.co/hc/en-us/articles/360039086452-What-are-the-pricing-for-Xendit-products" target="_blank" rel="noopener noreferrer">From Xendit's published Malaysia rates</a>:</p>
+      <h3>The math on HitPay, for operators who pick it</h3>
+      <p><a href="https://hitpayapp.com/my/pricing" target="_blank" rel="noopener noreferrer">From HitPay's published Malaysia rates</a> (checked December 2026):</p>
       <ul>
-        <li>FPX (online banking direct debit): <strong>RM 1.20 flat per transaction</strong></li>
-        <li>Local credit card: <strong>2.00%</strong></li>
-        <li>Local debit card: <strong>1.20%</strong></li>
-        <li>E-wallets (Touch 'n Go, GrabPay, ShopeePay, Boost): around 1.0%–1.7% per <a href="https://www.xendit.co/en-my/blog/how-to-choose-the-best-payment-gateway-in-malaysia/" target="_blank" rel="noopener noreferrer">Xendit's own gateway comparison</a></li>
+        <li>FPX (online banking direct debit): <strong>RM 2.50 flat per transaction</strong></li>
+        <li>Local credit and debit cards: <strong>1.2% + RM 1</strong></li>
+        <li>E-wallets: Touch 'n Go <strong>1.9%</strong>, GrabPay <strong>2%</strong>, ShopeePay <strong>2.2%</strong>. DuitNow: <strong>1.2%</strong></li>
       </ul>
       <p>FPX is the single most popular online payment method in Malaysia — per Bank Negara's 2024 Annual Report, FPX processes tens of millions of transactions annually and remains the most widely used e-payment mode in the country.</p>
       <div class="pay-math">
-        <div class="pay-math-head"><div class="ph-case">On this booking</div><div class="ph-kong">Kong · Xendit</div><div class="ph-stripe">Any other platform · Stripe</div></div>
+        <div class="pay-math-head"><div class="ph-case">On this booking</div><div class="ph-kong">Kong · HitPay</div><div class="ph-stripe">Any other platform · Stripe</div></div>
         <div class="pay-math-row">
           <div class="pm-case">RM 500 booking<small>paid via FPX</small></div>
-          <div class="pm-kong">RM 1.20<small>flat Xendit fee</small></div>
+          <div class="pm-kong">RM 2.50<small>flat HitPay fee</small></div>
           <div class="pm-stripe">RM 16<small>3% × RM 500 + RM 1</small></div>
         </div>
         <div class="pay-math-row">
           <div class="pm-case">RM 1,000 booking<small>paid via FPX</small></div>
-          <div class="pm-kong">RM 1.20<small>flat Xendit fee</small></div>
+          <div class="pm-kong">RM 2.50<small>flat HitPay fee</small></div>
           <div class="pm-stripe">RM 31<small>3% × RM 1,000 + RM 1</small></div>
         </div>
       </div>
-      <p>That's an order of magnitude difference on what's likely your most common Malaysian booking flow. For a Kong operator who picks Xendit, the structural cost gap on local payment processing alone is significant. For an operator whose guests pay mostly with international cards, Kong's Stripe option matches what competitors offer — but the Xendit option simply isn't available on any other platform in this article.</p>
-      <p>The honest summary: <strong>Kong doesn't beat Stripe — Kong adds Xendit alongside it.</strong> The choice is the differentiator. Most operators we work with end up picking Xendit because their bookings are predominantly local; operators serving heavily international markets sometimes pick Stripe for the brand recognition. Both choices are legitimate; what matters is that an operator on Kong gets to make the choice based on their actual business.</p>
+      <p>That's a difference of six times or more on what's likely your most common Malaysian booking flow. For a Kong operator who picks HitPay, the structural cost gap on local payment processing alone is significant. For an operator whose guests pay mostly with international cards, Kong's Stripe option matches what competitors offer — but a local gateway simply isn't available on any other platform in this article.</p>
+      <p>The honest summary: <strong>Kong doesn't beat Stripe — Kong adds HitPay and Airwallex alongside it.</strong> The choice is the differentiator. Operators whose bookings are predominantly local usually do better on a local gateway; operators serving heavily international markets sometimes pick Stripe for the brand recognition. Both choices are legitimate; what matters is that an operator on Kong gets to make the choice based on their actual business.</p>
 
       <div class="sc-card loses">
         <h3><i class="ti ti-scale"></i> Where Kong honestly loses</h3>
@@ -1861,7 +1860,7 @@ body {
     <div class="decision-tree">
       <div class="dt-item"><div class="dt-cond"><strong>You're a Malaysian operator under RM 50k/month in bookings.</strong> No monthly fee, fast to set up, built for your market.</div><span class="dt-pick kong">Kong</span></div>
       <div class="dt-item"><div class="dt-cond"><strong>You don't have a website yet and take bookings via WhatsApp or Instagram DMs.</strong> The website builder is included — you get a booking page and a booking system in one move, with no freelancer invoice attached.</div><span class="dt-pick kong">Kong</span></div>
-      <div class="dt-item"><div class="dt-cond"><strong>Most of your guests pay through FPX, Touch 'n Go, GrabPay, or other local Malaysian payment methods.</strong> The only platform in this article that gives operators the option to pick Xendit — every other platform is Stripe-only, which can't even accept Touch 'n Go, ShopeePay, Boost, or DuitNow QR.</div><span class="dt-pick kong">Kong + Xendit</span></div>
+      <div class="dt-item"><div class="dt-cond"><strong>Most of your guests pay through FPX, Touch 'n Go, GrabPay, or other local Malaysian payment methods.</strong> The only platform in this article that gives operators the option to pick a local gateway (HitPay or Airwallex) — every other platform is Stripe-only, which can't even accept Touch 'n Go, ShopeePay, or DuitNow QR.</div><span class="dt-pick kong">Kong + HitPay</span></div>
       <div class="dt-item"><div class="dt-cond"><strong>You're a Malaysian operator over RM 50k/month and OTAs drive most of your bookings.</strong> Kong if you want independence and you're trying to diversify away from OTAs; Bokun if Viator is your dominant channel and you can live with the Tripadvisor ownership.</div><span class="dt-pick">Kong / Bokun</span></div>
       <div class="dt-item"><div class="dt-cond"><strong>You run a complex multi-day operation with intricate pricing and you're in AU/NZ.</strong> The configurability is worth the setup pain.</div><span class="dt-pick">Rezdy</span></div>
       <div class="dt-item"><div class="dt-cond"><strong>You run hybrid rentals + tours + accommodation in North America.</strong> The breadth fits.</div><span class="dt-pick">Checkfront</span></div>
@@ -1875,7 +1874,7 @@ body {
     <div class="faq-accordion">
       <details>
         <summary><span>What is the best booking software for tour operators in Malaysia in 2026?</span><span class="faq-icon"><i class="ti ti-plus"></i></span></summary>
-        <div class="faq-answer"><p>For most small-to-mid Malaysian operators, Kong is the best fit — it has no monthly fee, charges a 1.8% booking fee that your guest pays or you absorb, integrates with both Stripe and Xendit (the only platform in this comparison that offers Xendit), and is built specifically for the Southeast Asian market. For large operators with complex multi-day operations, Rezdy is more configurable but significantly more expensive. For operators whose primary distribution channel is Viator, Bokun offers the deepest Viator integration. The right answer depends on operator size, primary booking channel, and whether guests are local or international.</p></div>
+        <div class="faq-answer"><p>For most small-to-mid Malaysian operators, Kong is the best fit — it has no monthly fee, charges a 1.8% booking fee that your guest pays or you absorb, integrates with Stripe, Airwallex and HitPay (the only platform in this comparison that offers a local gateway), and is built specifically for the Southeast Asian market. For large operators with complex multi-day operations, Rezdy is more configurable but significantly more expensive. For operators whose primary distribution channel is Viator, Bokun offers the deepest Viator integration. The right answer depends on operator size, primary booking channel, and whether guests are local or international.</p></div>
       </details>
       <details>
         <summary><span>How much does Rezdy cost in 2026?</span><span class="faq-icon"><i class="ti ti-plus"></i></span></summary>
@@ -1899,7 +1898,7 @@ body {
       </details>
       <details>
         <summary><span>Which booking platforms accept Touch 'n Go and other Malaysian e-wallets?</span><span class="faq-icon"><i class="ti ti-plus"></i></span></summary>
-        <div class="faq-answer"><p>Among the platforms in this comparison, Kong is the only one that lets operators choose Xendit as their payment gateway, which supports Touch 'n Go, GrabPay, ShopeePay, Boost, FPX, and DuitNow QR. All other platforms (Rezdy, Checkfront, Bokun, FareHarbor, Bookeo, Amelia) use Stripe or similar global processors, which in Malaysia only support FPX, GrabPay, and card payments. Touch 'n Go, ShopeePay, Boost, DuitNow QR, and Malaysian BNPL are not available through Stripe's standard Malaysia offering.</p></div>
+        <div class="faq-answer"><p>Among the platforms in this comparison, Kong is the only one that lets operators choose a local payment gateway (HitPay or Airwallex), which supports Touch 'n Go, GrabPay, ShopeePay, FPX, and DuitNow QR. All other platforms (Rezdy, Checkfront, Bokun, FareHarbor, Bookeo, Amelia) use Stripe or similar global processors, which in Malaysia only support FPX, GrabPay, and card payments. Touch 'n Go, ShopeePay, DuitNow QR, and Malaysian BNPL are not available through Stripe's standard Malaysia offering.</p></div>
       </details>
       <details>
         <summary><span>Does Kong charge operators a monthly fee?</span><span class="faq-icon"><i class="ti ti-plus"></i></span></summary>
@@ -1956,8 +1955,8 @@ body {
 
     <div class="post-cta">
       <div class="post-cta-eyebrow">Try Kong</div>
-      <h2>Kong has no monthly fee. Get started in an afternoon.</h2>
-      <p>No subscription, no setup fee, no contract — just a 1.8% booking fee when a booking actually happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is a competitor.</p>
+      <h2>Kong's Free plan has no monthly fee. Get started in an afternoon.</h2>
+      <p>No setup fee, no contract, just a 1.8% booking fee when a booking actually happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is a competitor.</p>
       <div class="post-cta-actions">
         <a class="post-cta-primary" href="https://app.bookwithkong.com" target="_blank" rel="noopener">
           Get started free <i class="ti ti-arrow-right"></i>
@@ -1979,6 +1978,7 @@ body {
       <h4>Products</h4>
       <ul>
         <li><a href="../website-builder">Website Builder</a></li>
+        <li><a href="../booking-system">Booking System</a></li>
         <li><a href="../live-chat">Live Chat &amp; AI Chatbot</a></li>
         <li><a href="../booking-widget-for-website">Website Booking Widget</a></li>
         <li><a href="../class-booking-system">Class Booking System</a></li>
@@ -1989,7 +1989,7 @@ body {
       <h4>Company</h4>
       <ul>
         <li><a href="../about">About</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="../blog">Blog</a></li>
         <li><a href="../malaysia">Kong Malaysia</a></li>
         <li><a href="../australia">Kong Australia</a></li>
