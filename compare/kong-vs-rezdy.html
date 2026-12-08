@@ -146,7 +146,7 @@
             "price": "0.00",
             "priceCurrency": "USD",
             "billingDuration": "P1M",
-            "description": "No monthly fee. 1.8% booking fee on online direct bookings only, paid by your guest or absorbed by you. Currently no fee on OTA bookings."
+            "description": "No monthly fee. 1.8% booking fee on online direct bookings only, paid by your guest or absorbed by you."
           }
         }
       }
@@ -174,7 +174,7 @@
       "name": "Is Kong cheaper than Rezdy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For most Malaysian operators, yes — meaningfully so. Kong has no monthly subscription, no setup fees, no walk-in fees, and currently no fees on OTA bookings. Rezdy charges RM 199–1,011/month plus 3% on direct online bookings, with the lower per-booking flat fee (RM 2.84–4.06) on agent/OTA bookings AND on walk-in/WhatsApp bookings the operator enters in the system. On platform fees alone, Kong is cheaper than Rezdy for every operator profile we've modeled — the gap is particularly large for operators who take meaningful walk-in or WhatsApp bookings, where Rezdy charges per-booking and Kong charges nothing. The exception remains: operators dependent on Viator or Klook today, since Kong hasn't shipped those integrations yet."
+        "text": "For most Malaysian operators, yes — meaningfully so. Kong's Free plan has no monthly subscription, no setup fees and no walk-in fees. Rezdy charges RM 199–1,011/month plus 3% on direct online bookings, with the lower per-booking flat fee (RM 2.84–4.06) on agent/OTA bookings AND on walk-in/WhatsApp bookings the operator enters in the system. On platform fees alone, Kong is cheaper than Rezdy for every operator profile we've modeled — the gap is particularly large for operators who take meaningful walk-in or WhatsApp bookings, where Rezdy charges per-booking and Kong charges nothing. The exception remains: operators dependent on Viator or Klook today, since Kong hasn't shipped those integrations yet."
       }
     },
     {
@@ -187,10 +187,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can Rezdy accept Touch 'n Go, ShopeePay, or Boost?",
+      "name": "Can Rezdy accept Touch 'n Go or ShopeePay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Rezdy uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, Boost, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe and Xendit; the Xendit option supports the full Malaysian payment method stack."
+        "text": "No. Rezdy uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe, Airwallex and HitPay, which between them support the full Malaysian payment method stack."
       }
     },
     {
@@ -198,7 +198,7 @@
       "name": "Does Kong have OTA distribution?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, partially. Kong recently shipped GetYourGuide integration, which is the first major OTA Kong connects to. Viator, Klook, and additional OTAs are in development. Rezdy has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator or Klook specifically, Rezdy is the right choice today. If GetYourGuide is your primary OTA channel — or you don't yet rely heavily on OTAs — Kong is a genuine option now."
+        "text": "Not yet. Kong's GetYourGuide and Viator integrations are in development. Rezdy has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator or Klook specifically, Rezdy is the right choice today. If you don't yet rely heavily on OTAs, Kong is a genuine option now."
       }
     },
     {
@@ -222,7 +222,7 @@
       "name": "Can I use Kong if I'm not based in Malaysia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no monthly subscription, no setup complexity, included digital waivers, no booking caps, and OTA integrations all apply regardless of where you're based. This comparison leans Malaysian because Kong's Xendit option unlocks materially cheaper local payment processing that operators outside Malaysia won't capture as directly — Kong on Stripe processes international card payments at roughly the same rates Rezdy on Stripe does. Outside Malaysia, the cost comparison still favors Kong on subscription, walk-in fees, and post-merger reliability concerns, just not as decisively on payment processing."
+        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no monthly subscription, no setup complexity, included digital waivers, no booking caps all apply regardless of where you're based. This comparison leans Malaysian because Kong's HitPay and Airwallex options unlock materially cheaper local payment processing that operators outside Malaysia won't capture as directly — Kong on Stripe processes international card payments at roughly the same rates Rezdy on Stripe does. Outside Malaysia, the cost comparison still favors Kong on subscription, walk-in fees, and post-merger reliability concerns, just not as decisively on payment processing."
       }
     },
     {
@@ -338,11 +338,11 @@
         <div class="kong-nav-dd">
           <button type="button" class="kong-nav-dd-trigger" aria-haspopup="true" aria-expanded="false">Products<i class="ti ti-chevron-down" aria-hidden="true"></i></button>
           <div class="kong-nav-dd-menu" role="menu">
-            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
+            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../booking-system" role="menuitem"><i class="ti ti-calendar-event" aria-hidden="true"></i>Booking System</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
             <a href="/ai" role="menuitem"><i class="ti ti-sparkles" aria-hidden="true"></i>AI</a>
           </div>
         </div>
-      <a class="kong-nav-item" href="/#pricing">Pricing</a>
+      <a class="kong-nav-item" href="/pricing">Pricing</a>
       <a class="kong-nav-item" href="../blog">Blog</a>
       <a class="kong-nav-item" href="../about">About</a>
       <a class="kong-nav-item" href="../contact-us">Contact</a>
@@ -367,10 +367,10 @@
     </div>
       <button class="kong-mobile-acc kong-mobile-acc-products" type="button" aria-expanded="false" aria-controls="kong-mobile-products"><span>Products</span><i class="ti ti-chevron-down kong-mobile-acc-chev" aria-hidden="true"></i></button>
       <div class="kong-mobile-acc-panel" id="kong-mobile-products">
-        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
+        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../booking-system">Booking System</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
         <a class="kong-mobile-item kong-mobile-sub" href="/ai">AI</a>
       </div>
-    <a class="kong-mobile-item" href="/#pricing">Pricing</a>
+    <a class="kong-mobile-item" href="/pricing">Pricing</a>
     <a class="kong-mobile-item" href="../blog">Blog</a>
     <a class="kong-mobile-item" href="../about">About</a>
     <a class="kong-mobile-item" href="../contact-us">Contact</a>
@@ -414,7 +414,7 @@
     <p>I spent five years at Rezdy in product marketing — I sold the platform, marketed it, and watched which features actually helped operators. I'm not neutral about this comparison, but I'll be honest about where Rezdy wins — anything less would be useless to you as a buyer.</p>
 
     <div class="intl-callout">
-      <p><strong>For operators outside Malaysia:</strong> Kong serves operators globally. This comparison leans Malaysian where Kong's Xendit option and local payment methods matter most, but the bigger arguments — no-monthly-fee pricing, no walk-in or WhatsApp booking fees, post-merger reliability concerns — apply to Rezdy operators everywhere. Outside Malaysia, the payment processing advantage shrinks; everything else still holds.</p>
+      <p><strong>For operators outside Malaysia:</strong> Kong serves operators globally. This comparison leans Malaysian where Kong's local payment methods matter most, but the bigger arguments — no-monthly-fee pricing, no walk-in or WhatsApp booking fees, post-merger reliability concerns — apply to Rezdy operators everywhere. Outside Malaysia, the payment processing advantage shrinks; everything else still holds.</p>
     </div>
 
     <h2 id="tldr">TL;DR by operator type</h2>
@@ -434,7 +434,7 @@
           <li>You want a no-monthly-fee pricing model that scales with revenue rather than a fixed monthly subscription</li>
           <li>You're in Southeast Asia and don't expect to get an assigned onboarding manager</li>
           <li>You need to be live and taking bookings within days, not months</li>
-          <li>You take Malaysian payments — FPX, Touch 'n Go, GrabPay, ShopeePay, Boost, DuitNow QR (Rezdy on Stripe can't accept several of these)</li>
+          <li>You take Malaysian payments — FPX, Touch 'n Go, GrabPay, ShopeePay, DuitNow QR (Rezdy on Stripe can't accept several of these)</li>
           <li>Your booking volume is under RM 100,000/month and you'd benefit from Kong's no-monthly-fee pricing model</li>
         </ul>
       </div>
@@ -449,9 +449,9 @@
         <tbody>
           <tr><th scope="row">Subscription</th><td data-label="Rezdy">RM 199–1,011/month across three tiers</td><td class="col-kong win" data-label="Kong">No monthly fee</td></tr>
           <tr><th scope="row">Booking fee model</th><td data-label="Rezdy">3% per direct online booking, RM 2.84–4.06 per agent/OTA booking, RM 2.84–4.06 per offline/walk-in booking</td><td class="col-kong win" data-label="Kong">1.8% on online direct bookings only, paid by guest or absorbed by you; walk-ins and offline bookings free</td></tr>
-          <tr><th scope="row">Payment gateway choice</th><td data-label="Rezdy">Stripe (default)</td><td class="col-kong win" data-label="Kong">Stripe <strong>or</strong> Xendit (operator picks)</td></tr>
-          <tr><th scope="row">Touch 'n Go / ShopeePay / Boost / DuitNow QR</th><td data-label="Rezdy">Not supported</td><td class="col-kong win" data-label="Kong">Supported via Xendit</td></tr>
-          <tr><th scope="row">OTA distribution</th><td data-label="Rezdy">Viator, GetYourGuide, Klook, and others (mature integrations)</td><td class="col-kong" data-label="Kong">GetYourGuide (recently shipped); Viator and additional OTAs in development</td></tr>
+          <tr><th scope="row">Payment gateway choice</th><td data-label="Rezdy">Stripe (default)</td><td class="col-kong win" data-label="Kong">Stripe, Airwallex <strong>or</strong> HitPay (operator picks)</td></tr>
+          <tr><th scope="row">Touch 'n Go / ShopeePay / DuitNow QR</th><td data-label="Rezdy">Not supported</td><td class="col-kong win" data-label="Kong">Supported via HitPay or Airwallex</td></tr>
+          <tr><th scope="row">OTA distribution</th><td data-label="Rezdy">Viator, GetYourGuide, Klook, and others (mature integrations)</td><td class="col-kong" data-label="Kong">GetYourGuide and Viator in development</td></tr>
           <tr><th scope="row">Reseller marketplace</th><td data-label="Rezdy">10+ year B2B network, AU/NZ-concentrated</td><td class="col-kong" data-label="Kong">Small, growing</td></tr>
           <tr><th scope="row">Website builder</th><td data-label="Rezdy">One-click website builder included</td><td class="col-kong" data-label="Kong">Included, operator retains URL control</td></tr>
           <tr><th scope="row">Mobile app</th><td data-label="Rezdy">Yes, but operator complaints about it on G2/Capterra</td><td class="col-kong" data-label="Kong">Yes</td></tr>
@@ -497,13 +497,13 @@
         </thead>
         <tbody>
           <tr><th scope="row">Online direct (Kong-hosted website, embedded widget)</th><td>No monthly fee</td><td>1.8%, paid by guest at checkout or absorbed by you</td></tr>
-          <tr><th scope="row">OTA bookings (GetYourGuide today, more in development)</th><td>Free</td><td>Currently no Kong fee — see note below</td></tr>
+          <tr><th scope="row">OTA bookings (GetYourGuide and Viator)</th><td>Not available yet</td><td>In development — see note below</td></tr>
           <tr><th scope="row">Walk-ins, phone bookings, WhatsApp bookings</th><td>Free</td><td><strong>Free — no fee to operator or guest</strong></td></tr>
         </tbody>
       </table>
     </div>
-    <p>No tiers, no monthly subscription, no setup fee, no contract, no booking caps.</p>
-    <p><strong>One honest note on OTA bookings:</strong> Kong currently doesn't charge an additional booking fee on bookings that come through OTA integrations (the OTA takes its own commission, and Kong doesn't add to it). This is genuinely the current state of the product — Kong's leadership hasn't finalized a long-term OTA fee structure and may introduce one in future. For now, operators who use Kong's OTA integrations pay the OTA's commission and nothing additional to Kong.</p>
+    <p>The Free plan has no monthly subscription, no setup fee, no contract and no booking caps.</p>
+    <p><strong>One honest note on OTA bookings:</strong> Kong's GetYourGuide and Viator integrations are still in development. The fee for OTA bookings will be confirmed when they launch. Until then, your OTA listings run outside Kong and you pay the OTA's own commission as usual.</p>
     <p>For comparison, Rezdy charges 3% on direct online bookings (taken through your own website), a small per-booking fee (RM 2.84–4.06) on agent/OTA bookings routed through Rezdy's channel manager, <strong>and the same per-booking fee on walk-ins, phone bookings, and WhatsApp bookings that the operator records in the system</strong>. So Rezdy is reasonably cost-efficient on OTA distribution — but it does charge for every booking entered into the platform, including the walk-ins that Kong handles entirely for free.</p>
     <p>The 1.8% fee on Kong applies only to bookings that flow through Kong's online checkout. Walk-ins, phone bookings, and WhatsApp bookings handled through Kong cost nothing — no platform fee to the operator, no fee to the guest. The Kong figures on this page assume your guest pays the 1.8%. If you choose to absorb it, that amount is your cost instead.</p>
 
@@ -520,7 +520,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 199</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 2,000)</th><td>3% × RM 2,000 = RM 60 (operator)</td><td class="col-kong">1.8% × RM 2,000 = RM 36 (paid by guest)</td></tr>
-          <tr><th scope="row">Fee on GetYourGuide booking (~1–2 bookings)</th><td>~RM 4.06 per booking × 2 ≈ RM 8 (operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on GetYourGuide booking (~1–2 bookings)</th><td>~RM 4.06 per booking × 2 ≈ RM 8 (operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on walk-in/WhatsApp bookings (~25 bookings)</th><td>RM 4.06 per booking × 25 ≈ RM 100 (operator)</td><td class="col-kong"><strong>RM 0 — Kong charges nothing on walk-ins or WhatsApp bookings</strong></td></tr>
           <tr><th scope="row">Total monthly cost to operator</th><td><strong>RM 367</strong></td><td class="col-kong"><strong>RM 0</strong></td></tr>
           <tr><th scope="row">Who pays</th><td>Operator</td><td class="col-kong">Guests pay RM 36 spread across online direct bookings</td></tr>
@@ -529,7 +529,7 @@
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
     <p>Kong is decisively cheaper for the operator at this volume. The RM 367/month Rezdy cost doesn't move with whether bookings happen — it lands the same in a slow month as a busy one. And RM 367 is meaningful operating expense for a business at this scale. Note how much of Rezdy's cost comes from the walk-in/WhatsApp fees alone — RM 100/month just for entering bookings the operator generated themselves through their own customer relationships, with no platform marketing or distribution help from Rezdy.</p>
-    <p>Also worth noting: Rezdy's Stripe-only payment processing means this operator's guests cannot pay with Touch 'n Go, ShopeePay, Boost, or DuitNow QR — they're limited to FPX, GrabPay, and card payments. Kong's Xendit option supports the full local payment stack. For a Malaysian operator at this scale, that conversion difference likely matters more than the platform fee comparison.</p>
+    <p>Also worth noting: Rezdy's Stripe-only payment processing means this operator's guests cannot pay with Touch 'n Go, ShopeePay, or DuitNow QR — they're limited to FPX, GrabPay, and card payments. Kong's HitPay and Airwallex options support the full local payment stack. For a Malaysian operator at this scale, that conversion difference likely matters more than the platform fee comparison.</p>
 
     <h4>Scenario B: Mid-size operator, diversified channels</h4>
     <p>An established operator running multiple tour products, RM 50,000/month in total revenue. Channel mix: 30% walk-in/in-person (RM 15,000, ~75 bookings at average RM 200), 45% online direct (RM 22,500), 25% OTA distribution — GetYourGuide and Viator combined (RM 12,500). Assuming RM 6,500 GetYourGuide (~30 bookings at average RM 217) + RM 6,000 Viator (~30 bookings at average RM 200):</p>
@@ -541,7 +541,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 402</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 22,500)</th><td>3% × RM 22,500 = RM 675 (operator)</td><td class="col-kong">1.8% × RM 22,500 = RM 405 (paid by guests)</td></tr>
-          <tr><th scope="row">Fee on GetYourGuide bookings (~30 bookings)</th><td>RM 3.45 per booking × 30 ≈ RM 103 (operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on GetYourGuide bookings (~30 bookings)</th><td>RM 3.45 per booking × 30 ≈ RM 103 (operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on Viator bookings (~30 bookings)</th><td>RM 3.45 per booking × 30 ≈ RM 103 (operator)</td><td class="col-kong">Not applicable — Kong doesn't yet have Viator integration</td></tr>
           <tr><th scope="row">Fee on walk-in/WhatsApp bookings (~75 bookings)</th><td>RM 3.45 per booking × 75 ≈ RM 257 (operator)</td><td class="col-kong"><strong>RM 0 — Kong charges nothing on walk-ins or WhatsApp bookings</strong></td></tr>
           <tr><th scope="row">Total monthly cost to operator</th><td><strong>RM 1,540</strong></td><td class="col-kong"><strong>RM 0</strong> (on the bookings Kong can process)</td></tr>
@@ -552,7 +552,7 @@
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
     <p>At this volume the gap is substantial. Rezdy charges the operator RM 1,540/month from their own cash flow; Kong's operator cost is zero. About RM 257 of Rezdy's monthly cost comes purely from walk-in and WhatsApp bookings — fees on bookings the operator generated through their own customer relationships, with no platform help from Rezdy.</p>
     <p>The Viator caveat matters: 12% of revenue (RM 6,000/month) currently can't flow through Kong because Kong's Viator integration isn't shipped. That operator would either route Viator through a separate Rezdy or Bokun account, or accept losing that channel until Kong's Viator integration ships.</p>
-    <p>The payment gateway difference also stacks: this operator's local FPX and e-wallet bookings flow through Stripe on Rezdy at 3% + RM 1 per transaction, vs. RM 1.20 flat per FPX transaction on Kong-with-Xendit. On hundreds of transactions per month, that's a meaningful additional cost gap on top of the platform fee comparison.</p>
+    <p>The payment gateway difference also stacks: this operator's local FPX and e-wallet bookings flow through Stripe on Rezdy at 3% + RM 1 per transaction, vs. RM 2.50 flat per FPX transaction on Kong with HitPay. On hundreds of transactions per month, that's a meaningful additional cost gap on top of the platform fee comparison.</p>
 
     <h4>Scenario C: Large operator, complex multi-day operations</h4>
     <p>A larger operator running diverse tour products including multi-day expeditions, RM 150,000/month in total revenue. Channel mix: 15% walk-in/in-person (RM 22,500, ~100 bookings at average RM 225), 40% online direct (RM 60,000), 45% OTA — GetYourGuide, Klook, and Viator combined (RM 67,500). Assuming RM 25,000 Viator (~100 bookings at average RM 250) + RM 30,000 GetYourGuide (~120 bookings at average RM 250) + RM 12,500 Klook (~50 bookings at average RM 250):</p>
@@ -564,7 +564,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 1,011</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 60,000)</th><td>3% × RM 60,000 = RM 1,800 (operator)</td><td class="col-kong">1.8% × RM 60,000 = RM 1,080 (paid by guests)</td></tr>
-          <tr><th scope="row">Fee on GetYourGuide bookings (~120)</th><td>RM 2.84 per booking × 120 ≈ RM 340 (operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on GetYourGuide bookings (~120)</th><td>RM 2.84 per booking × 120 ≈ RM 340 (operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on Klook bookings (~50)</th><td>RM 2.84 per booking × 50 ≈ RM 142 (operator)</td><td class="col-kong">Not applicable — Kong's Klook integration is in development</td></tr>
           <tr><th scope="row">Fee on Viator bookings (~100)</th><td>RM 2.84 per booking × 100 ≈ RM 284 (operator)</td><td class="col-kong">Not applicable — Kong's Viator integration is in development</td></tr>
           <tr><th scope="row">Fee on walk-in bookings (~100)</th><td>RM 2.84 per booking × 100 ≈ RM 284 (operator)</td><td class="col-kong"><strong>RM 0 — Kong charges nothing on walk-ins</strong></td></tr>
@@ -578,7 +578,7 @@
     <p>The practical question for this operator: 25% of revenue (RM 37,500/month) goes through Viator and Klook, both of which Kong can't yet route. The realistic options are:</p>
     <ul>
       <li><strong>Stay on Rezdy</strong> if you need Viator and Klook on one platform today and the multi-day operational complexity Rezdy handles is genuinely required for your operation</li>
-      <li><strong>Move to Kong + maintain Rezdy or Bokun for Viator/Klook in parallel</strong> — Kong handles online direct, walk-ins, and GetYourGuide at zero platform-fee cost; Rezdy/Bokun handles the OTAs Kong can't yet</li>
+      <li><strong>Move to Kong + maintain Rezdy or Bokun for Viator/Klook in parallel</strong> — Kong handles online direct and walk-ins; Rezdy/Bokun handles the OTAs Kong can't yet</li>
       <li><strong>Wait for Kong's OTA roadmap to ship</strong> if you can defer</li>
     </ul>
     <p>This operator profile is the closest Rezdy comes to genuinely earning its cost — if the operation is complex enough that Rezdy's configurability is a real advantage, and if the AU/NZ reseller marketplace or specific multi-day workflows that Kong doesn't yet handle are part of the business.</p>
@@ -591,7 +591,7 @@
         </thead>
         <tbody>
           <tr><th scope="row">Scenario A (small, mostly local, 50% walk-in)</th><td>RM 367</td><td class="col-kong">RM 0</td><td><strong>Kong</strong> clearly cheaper</td></tr>
-          <tr><th scope="row">Scenario B (mid, mixed channels, 30% walk-in)</th><td>RM 1,540</td><td class="col-kong">RM 0</td><td><strong>Kong</strong> clearly cheaper on platform fees, with caveat that Viator can't flow through Kong today</td></tr>
+          <tr><th scope="row">Scenario B (mid, mixed channels, 30% walk-in)</th><td>RM 1,540</td><td class="col-kong">RM 0</td><td><strong>Kong</strong> clearly cheaper on platform fees, with caveat that OTA bookings can't flow through Kong today</td></tr>
           <tr><th scope="row">Scenario C (large, multi-day, 15% walk-in)</th><td>RM 3,861</td><td class="col-kong">RM 0 on platform fees</td><td>Depends on Viator/Klook dependency and operational complexity; Kong cheaper but may not yet handle the operator's full workflow</td></tr>
         </tbody>
       </table>
@@ -634,7 +634,7 @@
         </thead>
         <tbody>
           <tr><th scope="row">Configurability depth</th><td data-label="Why it matters">Multi-day expeditions, complex group pricing, multiple resource types, almost any operational workflow</td><td data-label="The honest detail">If your operation is genuinely complicated — say, a 7-day Borneo expedition with separate per-night accommodation, per-day activity inclusions, and tiered group sizing — Rezdy can model it. Kong (today) cannot. For most operators this depth is overkill; for some it's genuinely needed.</td></tr>
-          <tr><th scope="row">Mature OTA integrations</th><td data-label="Why it matters">Viator, GetYourGuide, Klook, and others — refined over years</td><td data-label="The honest detail">Kong recently shipped GetYourGuide and has Viator/Klook in development. Rezdy has years of integration depth and stability. If you need multiple OTAs shipped today, Rezdy genuinely offers that.</td></tr>
+          <tr><th scope="row">Mature OTA integrations</th><td data-label="Why it matters">Viator, GetYourGuide, Klook, and others — refined over years</td><td data-label="The honest detail">Kong has GetYourGuide and Viator in development. Rezdy has years of integration depth and stability. If you need multiple OTAs shipped today, Rezdy genuinely offers that.</td></tr>
           <tr><th scope="row">AU/NZ reseller marketplace</th><td data-label="Why it matters">10+ year B2B network connecting operators to resellers and travel agents in Australia and New Zealand</td><td data-label="The honest detail">For AU/NZ-based operators or operators selling significantly into AU/NZ markets, this network is real distribution. For Malaysian operators it's thin.</td></tr>
           <tr><th scope="row">Platform maturity and feature breadth</th><td data-label="Why it matters">15+ years operating, deep customizations available across every part of the workflow</td><td data-label="The honest detail">If you've outgrown simpler platforms and need a comprehensive feature set you can configure into your specific operational reality, Rezdy is built for that. Kong (today) is built for a simpler ceiling.</td></tr>
           <tr><th scope="row">Assigned onboarding manager (in supported markets)</th><td data-label="Why it matters">Dedicated success manager walks new operators through configuration</td><td data-label="The honest detail">In AU/NZ, US, and EMEA, this is real. In SEA (ex-Singapore), it generally isn't — operators self-serve through one of the more complex setup processes in the category.</td></tr>
@@ -655,8 +655,7 @@
         <tbody>
           <tr><th scope="row">No monthly fee, pricing that scales with revenue</th><td data-label="Why it matters">Zero operator cost when bookings are slow, small guest fee only when bookings happen</td><td data-label="The honest detail">Rezdy's RM 199–RM 1,011/month subscription doesn't move with bookings. In low season or shock-prone periods (which are most tour operators' reality), Kong's variable model is structurally aligned with cash flow.</td></tr>
           <tr><th scope="row">Walk-ins and WhatsApp bookings are free</th><td data-label="Why it matters">Operators can record bookings they generated themselves (in person, on the phone, via WhatsApp) without paying any platform fee</td><td data-label="The honest detail">Rezdy charges RM 2.84–4.06 per offline/walk-in booking entered into the system. For most Malaysian operators where walk-ins and WhatsApp bookings are a meaningful share of total volume, this is real ongoing cost — particularly because these are bookings the platform didn't help generate. Kong charges nothing on these.</td></tr>
-          <tr><th scope="row">Currently no fee on OTA bookings</th><td data-label="Why it matters">Bookings through Kong's GetYourGuide integration (and future OTAs) currently carry no additional Kong fee — only the OTA's own commission</td><td data-label="The honest detail">Kong's leadership hasn't finalized a long-term OTA fee structure and may introduce one in future. Rezdy is also relatively cost-efficient on OTA bookings (its per-booking agent fee is RM 2.84–4.06 not 3%), so this Kong advantage is narrower than it would be against a 3%-on-everything model — but Kong's RM 0 still beats Rezdy's per-booking fee.</td></tr>
-          <tr><th scope="row">Choice of payment gateway</th><td data-label="Why it matters">Operators pick Stripe OR Xendit at setup based on their booking mix</td><td data-label="The honest detail">Rezdy is Stripe-only. Kong's Xendit option unlocks FPX at RM 1.20 flat (vs Stripe's 3% + RM 1) and accepts Touch 'n Go, ShopeePay, Boost, and DuitNow QR — payment methods Stripe Malaysia doesn't support at all.</td></tr>
+          <tr><th scope="row">Choice of payment gateway</th><td data-label="Why it matters">Operators pick Stripe, Airwallex or HitPay at setup based on their booking mix</td><td data-label="The honest detail">Rezdy is Stripe-only. Kong with HitPay takes FPX at RM 2.50 flat (vs Stripe's 3% + RM 1) and accepts Touch 'n Go, ShopeePay, and DuitNow QR — payment methods Stripe Malaysia doesn't support at all.</td></tr>
           <tr><th scope="row">Built for Southeast Asian operators</th><td data-label="Why it matters">Founder team based in Malaysia, product designed for local market dynamics, support during SEA business hours</td><td data-label="The honest detail">Rezdy is built for global tour operators with AU/NZ as the operational center of gravity. Different ICP, different design assumptions, different support patterns.</td></tr>
           <tr><th scope="row">Independent from merger-related distraction</th><td data-label="Why it matters">Single platform, single team, single product roadmap</td><td data-label="The honest detail">Rezdy is part of a three-platform combined entity (Rezdy + Checkfront + Regiondo) that's still integrating post-merger. Public evidence suggests this is consuming significant organizational attention.</td></tr>
         </tbody>
@@ -680,11 +679,11 @@
     <h2 id="payments">Payment processing — where the math gets striking</h2>
     <p>This section is the deepest cost difference between Rezdy and Kong for Malaysian operators specifically. It deserves its own treatment because the numbers are striking enough that they often change which platform wins on cost overall.</p>
     <p><strong>Rezdy uses Stripe for payment processing.</strong> Stripe is a genuinely excellent payment infrastructure company — reliable, brand-recognized at checkout, well-built for cross-border card transactions. For operators serving primarily international tourists paying with foreign cards, Stripe is a sensible default and the Stripe brand at checkout carries real trust signal.</p>
-    <p>But Stripe Malaysia has structural limitations. Its product only supports FPX, GrabPay, and card payments. <strong>Touch 'n Go (the country's most widely-used e-wallet), ShopeePay, Boost, DuitNow QR, and Malaysian BNPL are not available through Stripe's Malaysia offering.</strong> And Stripe Malaysia charges a flat 3% + RM 1 per transaction across every payment method — including FPX bank transfers that are structurally much cheaper to process than card payments. International cards add another 1.5% on top.</p>
-    <p><strong>Kong supports both Stripe AND Xendit.</strong> Operators choose which gateway to use at setup based on their actual booking mix:</p>
+    <p>But Stripe Malaysia has structural limitations. Its product only supports FPX, GrabPay, and card payments. <strong>Touch 'n Go (the country's most widely-used e-wallet), ShopeePay, DuitNow QR, and Malaysian BNPL are not available through Stripe's Malaysia offering.</strong> And Stripe Malaysia charges a flat 3% + RM 1 per transaction across every payment method — including FPX bank transfers that are structurally much cheaper to process than card payments. International cards add another 1.5% on top.</p>
+    <p><strong>Kong supports Stripe, Airwallex and HitPay.</strong> Operators choose which gateway to use at setup based on their actual booking mix:</p>
     <ul>
       <li><strong>Pick Stripe if:</strong> your bookings are mostly international tourists paying with foreign cards.</li>
-      <li><strong>Pick Xendit if:</strong> your bookings are mostly Malaysian guests, you want to accept Touch 'n Go / ShopeePay / Boost / DuitNow QR, and you want payment processing priced per method rather than card economics applied to everything.</li>
+      <li><strong>Pick HitPay or Airwallex if:</strong> your bookings are mostly Malaysian guests, you want to accept Touch 'n Go / ShopeePay / DuitNow QR, and you want payment processing priced per method rather than card economics applied to everything.</li>
     </ul>
     <p>Rezdy doesn't offer this choice. Rezdy operators are on Stripe regardless of their booking mix.</p>
 
@@ -692,42 +691,41 @@
     <div class="table-wrap">
       <table class="cmp numeric">
         <thead>
-          <tr><th scope="col">Payment method</th><th scope="col">Rezdy (Stripe Malaysia)</th><th scope="col" class="col-kong">Kong (with Xendit option)</th></tr>
+          <tr><th scope="col">Payment method</th><th scope="col">Rezdy (Stripe Malaysia)</th><th scope="col" class="col-kong">Kong (with HitPay or Airwallex)</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">FPX (online banking)</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — <strong>RM 1.20 flat</strong></td></tr>
-          <tr><th scope="row">Local credit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 2.00%</td></tr>
-          <tr><th scope="row">Local debit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.20%</td></tr>
-          <tr><th scope="row">GrabPay</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — ~1.0%–1.7%</td></tr>
-          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Boost</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
+          <tr><th scope="row">FPX (online banking)</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — RM 2.50 flat</td></tr>
+          <tr><th scope="row">Local credit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">Local debit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">GrabPay</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 2%</td></tr>
+          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.9%</td></tr>
+          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 2.2%</td></tr>
+          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.2%</td></tr>
+          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes</td></tr>
           <tr><th scope="row">International cards</th><td>Yes — 3% + RM 1 + 1.5% surcharge</td><td class="col-kong">Yes (varies by method)</td></tr>
         </tbody>
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
-    <p class="table-foot">Source: <a href="https://help.xendit.co/hc/en-us/articles/360039086452-What-are-the-pricing-for-Xendit-products" target="_blank" rel="noopener noreferrer">Xendit Malaysia pricing</a>, Stripe Malaysia published rates.</p>
+    <p class="table-foot">Source: <a href="https://hitpayapp.com/my/pricing" target="_blank" rel="noopener noreferrer">HitPay Malaysia pricing</a> (checked December 2026), Stripe Malaysia published rates.</p>
 
     <h3>The math at a single booking</h3>
     <div class="table-wrap">
       <table class="cmp numeric">
         <thead>
-          <tr><th scope="col">Booking amount</th><th scope="col">Payment method</th><th scope="col">Rezdy (Stripe) cost</th><th scope="col" class="col-kong">Kong (Xendit) cost</th><th scope="col">Savings per booking</th></tr>
+          <tr><th scope="col">Booking amount</th><th scope="col">Payment method</th><th scope="col">Rezdy (Stripe) cost</th><th scope="col" class="col-kong">Kong (HitPay) cost</th><th scope="col">Savings per booking</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">RM 500</th><td>FPX</td><td>RM 16 (3% + RM 1)</td><td class="col-kong">RM 1.20 flat</td><td><strong>RM 14.80</strong></td></tr>
-          <tr><th scope="row">RM 1,000</th><td>FPX</td><td>RM 31 (3% + RM 1)</td><td class="col-kong">RM 1.20 flat</td><td><strong>RM 29.80</strong></td></tr>
-          <tr><th scope="row">RM 2,500</th><td>FPX</td><td>RM 76 (3% + RM 1)</td><td class="col-kong">RM 1.20 flat</td><td><strong>RM 74.80</strong></td></tr>
-          <tr><th scope="row">RM 500</th><td>Touch 'n Go</td><td>Cannot be processed</td><td class="col-kong">RM 5–8.50 (1.0–1.7%)</td><td><strong>Booking completed vs lost</strong></td></tr>
+          <tr><th scope="row">RM 500</th><td>FPX</td><td>RM 16 (3% + RM 1)</td><td class="col-kong">RM 2.50 flat</td><td>RM 13.50</td></tr>
+          <tr><th scope="row">RM 1,000</th><td>FPX</td><td>RM 31 (3% + RM 1)</td><td class="col-kong">RM 2.50 flat</td><td>RM 28.50</td></tr>
+          <tr><th scope="row">RM 2,500</th><td>FPX</td><td>RM 76 (3% + RM 1)</td><td class="col-kong">RM 2.50 flat</td><td>RM 73.50</td></tr>
+          <tr><th scope="row">RM 500</th><td>Touch 'n Go</td><td>Cannot be processed</td><td class="col-kong">RM 9.50 (1.9%)</td><td><strong>Booking completed vs lost</strong></td></tr>
         </tbody>
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
     <p>FPX is the single most popular online payment method in Malaysia. Per Bank Negara's 2024 Annual Report, FPX processes tens of millions of transactions annually and remains the most widely-used e-payment mode in the country.</p>
-    <p><strong>The honest counter:</strong> if your guests are mostly Western tourists paying with international Visa or Mastercard from abroad, the Xendit cost advantage shrinks meaningfully. Kong with Stripe processes those bookings at the same rate Rezdy does — so Kong still works fine for international-tourist operators, you just don't get the extra payment-processing savings that Malaysian guest payments unlock. Many Kong operators serve heavily international audiences and run on Stripe successfully. The Xendit option is a bonus for operators with local booking volume; it's not a requirement for choosing Kong.</p>
+    <p><strong>The honest counter:</strong> if your guests are mostly Western tourists paying with international Visa or Mastercard from abroad, the local-payment cost advantage shrinks meaningfully. Kong with Stripe processes those bookings at the same rate Rezdy does — so Kong still works fine for international-tourist operators, you just don't get the extra payment-processing savings that Malaysian guest payments unlock. Many Kong operators serve heavily international audiences and run on Stripe successfully. The local gateways are a bonus for operators with local booking volume; it's not a requirement for choosing Kong.</p>
 
     <h2 id="decision">The honest decision tree</h2>
     <div class="table-wrap">
@@ -736,11 +734,10 @@
           <tr><th scope="col">Your situation</th><th scope="col">Choose</th><th scope="col">Why</th></tr>
         </thead>
         <tbody>
-          <tr class="kong-row"><th scope="row">Small or mid-size Malaysian operator under RM 100,000/month</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">No monthly fee saves real money at this scale, Xendit unlocks payment methods Rezdy can't accept, setup measured in hours rather than weeks</td></tr>
+          <tr class="kong-row"><th scope="row">Small or mid-size Malaysian operator under RM 100,000/month</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">No monthly fee saves real money at this scale, HitPay and Airwallex unlock payment methods Rezdy can't accept, setup measured in hours rather than weeks</td></tr>
           <tr><th scope="row">Operator with complex multi-day operations Rezdy can model but Kong cannot today</th><td class="choose" data-label="Choose"><span class="pick">Rezdy</span></td><td data-label="Why">Configurability depth is genuine. If your operation requires multi-day, multi-resource, complex group pricing that Kong's simpler product doesn't yet handle, Rezdy is the right tool</td></tr>
           <tr><th scope="row">AU/NZ-based operator with the reseller marketplace as a real distribution channel</th><td class="choose" data-label="Choose"><span class="pick">Rezdy</span></td><td data-label="Why">The marketplace network has decade-plus depth in AU/NZ. For Malaysian or SEA operators it's thin</td></tr>
-          <tr><th scope="row">Need Viator or Klook working today</th><td class="choose" data-label="Choose"><span class="pick">Rezdy</span></td><td data-label="Why">Kong has GetYourGuide live; Viator and Klook are in development. If those OTAs are essential immediately, Rezdy ships them today (or wait for Kong's roadmap)</td></tr>
-          <tr class="kong-row"><th scope="row">Need GetYourGuide distribution working today</th><td class="choose" data-label="Choose"><span class="pick kong">Kong edge on cost</span></td><td data-label="Why">Both platforms connect to GetYourGuide. Rezdy charges 3% on GetYourGuide bookings; Kong currently doesn't charge any OTA fee. For most operators starting with GetYourGuide, the cost difference favors Kong</td></tr>
+          <tr><th scope="row">Need OTA distribution working today</th><td class="choose" data-label="Choose"><span class="pick">Rezdy</span></td><td data-label="Why">Kong's GetYourGuide and Viator integrations are in development. If those OTAs are essential immediately, Rezdy ships them today (or wait for Kong's roadmap)</td></tr>
           <tr><th scope="row">Primarily international tourists paying with foreign cards</th><td class="choose" data-label="Choose"><span class="pick">Either</span></td><td data-label="Why">Both platforms run on Stripe for international cards at similar rates. The payment processing comparison is roughly even for this booking mix. Decide based on operational complexity, support hours, or pricing model preference</td></tr>
           <tr><th scope="row">No website yet</th><td class="choose" data-label="Choose"><span class="pick">Either</span></td><td data-label="Why">Both platforms include a website builder. The choice comes down to platform-level factors — pricing model, OTA needs, support hours, payment processing — rather than the website builder itself</td></tr>
           <tr><th scope="row">Operator who values an assigned onboarding manager</th><td class="choose" data-label="Choose"><span class="pick">Rezdy</span></td><td data-label="Why">In AU/NZ, US, EMEA — Rezdy assigns one. In SEA (ex-Singapore) — generally not. If white-glove onboarding matters and you're in a supported market, Rezdy delivers it</td></tr>
@@ -757,19 +754,19 @@
       </details>
       <details>
         <summary>Is Kong cheaper than Rezdy? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>For most Malaysian operators, yes — meaningfully so. Kong has no monthly subscription, no setup fees, no walk-in fees, and currently no fees on OTA bookings. Rezdy charges RM 199–1,011/month plus 3% on direct online bookings, with the lower per-booking flat fee (RM 2.84–4.06) on agent/OTA bookings AND on walk-in/WhatsApp bookings the operator enters in the system. On platform fees alone, Kong is cheaper than Rezdy for every operator profile we've modeled — the gap is particularly large for operators who take meaningful walk-in or WhatsApp bookings, where Rezdy charges per-booking and Kong charges nothing. The exception remains: operators dependent on Viator or Klook today, since Kong hasn't shipped those integrations yet.</p></div>
+        <div class="faq-answer"><p>For most Malaysian operators, yes — meaningfully so. Kong's Free plan has no monthly subscription, no setup fees and no walk-in fees. Rezdy charges RM 199–1,011/month plus 3% on direct online bookings, with the lower per-booking flat fee (RM 2.84–4.06) on agent/OTA bookings AND on walk-in/WhatsApp bookings the operator enters in the system. On platform fees alone, Kong is cheaper than Rezdy for every operator profile we've modeled — the gap is particularly large for operators who take meaningful walk-in or WhatsApp bookings, where Rezdy charges per-booking and Kong charges nothing. The exception remains: operators dependent on Viator or Klook today, since Kong hasn't shipped those integrations yet.</p></div>
       </details>
       <details>
         <summary>What happened with the Rezdy/Checkfront/Regiondo merger? <span class="faq-icon"></span></summary>
         <div class="faq-answer"><p>In July 2023, Rezdy merged with Checkfront and Regiondo to form a combined entity. The three platforms are still operationally distinct (different products, different teams), but they share parent-company leadership. Public evidence — including G2's Product Direction score of 2.7 for Rezdy and multiple 2025 Capterra reviews from long-time customers — suggests the post-merger period has been hard on the platforms.</p></div>
       </details>
       <details>
-        <summary>Can Rezdy accept Touch 'n Go, ShopeePay, or Boost? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>No. Rezdy uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, Boost, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe and Xendit; the Xendit option supports the full Malaysian payment method stack.</p></div>
+        <summary>Can Rezdy accept Touch 'n Go or ShopeePay? <span class="faq-icon"></span></summary>
+        <div class="faq-answer"><p>No. Rezdy uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe, Airwallex and HitPay, which between them support the full Malaysian payment method stack.</p></div>
       </details>
       <details>
         <summary>Does Kong have OTA distribution? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Yes, partially. Kong recently shipped GetYourGuide integration, which is the first major OTA Kong connects to. Viator, Klook, and additional OTAs are in development. Rezdy has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator or Klook specifically, Rezdy is the right choice today. If GetYourGuide is your primary OTA channel — or you don't yet rely heavily on OTAs — Kong is a genuine option now.</p></div>
+        <div class="faq-answer"><p>Not yet. Kong's GetYourGuide and Viator integrations are in development. Rezdy has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator or Klook specifically, Rezdy is the right choice today. If you don't yet rely heavily on OTAs, Kong is a genuine option now.</p></div>
       </details>
       <details>
         <summary>How long does Rezdy take to set up? <span class="faq-icon"></span></summary>
@@ -781,7 +778,7 @@
       </details>
       <details>
         <summary>Can I use Kong if I'm not based in Malaysia? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no monthly subscription, no setup complexity, included digital waivers, no booking caps, and OTA integrations all apply regardless of where you're based. This comparison leans Malaysian because Kong's Xendit option unlocks materially cheaper local payment processing that operators outside Malaysia won't capture as directly — Kong on Stripe processes international card payments at roughly the same rates Rezdy on Stripe does. Outside Malaysia, the cost comparison still favors Kong on subscription, walk-in fees, and post-merger reliability concerns, just not as decisively on payment processing.</p></div>
+        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no monthly subscription, no setup complexity, included digital waivers, no booking caps all apply regardless of where you're based. This comparison leans Malaysian because Kong's HitPay and Airwallex options unlock materially cheaper local payment processing that operators outside Malaysia won't capture as directly — Kong on Stripe processes international card payments at roughly the same rates Rezdy on Stripe does. Outside Malaysia, the cost comparison still favors Kong on subscription, walk-in fees, and post-merger reliability concerns, just not as decisively on payment processing.</p></div>
       </details>
       <details>
         <summary>Can I switch from Rezdy to Kong? <span class="faq-icon"></span></summary>
@@ -797,7 +794,7 @@
 
     <div class="post-cta">
       <div class="post-cta-eyebrow">Get started</div>
-      <h2>Kong has no monthly fee. Get started in an afternoon.</h2>
+      <h2>Kong's Free plan has no monthly fee. Get started in an afternoon.</h2>
       <p>No subscription, no setup fee, no contract, no walk-in fees — just a 1.8% booking fee when an online booking actually happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is Rezdy.</p>
       <div class="post-cta-actions">
         <a class="post-cta-primary" href="https://app.bookwithkong.com" target="_blank" rel="noopener">
@@ -862,6 +859,7 @@
       <h4>Products</h4>
       <ul>
         <li><a href="../website-builder">Website Builder</a></li>
+        <li><a href="../booking-system">Booking System</a></li>
         <li><a href="../live-chat">Live Chat &amp; AI Chatbot</a></li>
         <li><a href="../booking-widget-for-website">Website Booking Widget</a></li>
         <li><a href="../class-booking-system">Class Booking System</a></li>
@@ -872,7 +870,7 @@
       <h4>Company</h4>
       <ul>
         <li><a href="../about">About</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="../blog">Blog</a></li>
         <li><a href="../malaysia">Kong Malaysia</a></li>
         <li><a href="../australia">Kong Australia</a></li>

@@ -1,0 +1,173 @@
+<!doctype html><html lang="en"><head>
+<meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=280"><title>Kong app</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+/* the Kong app on a phone, copied from the website builder page ("Run your Kong website from anywhere") */
+html,body{margin:0;background:none;overflow:hidden}
+*{box-sizing:border-box}
+.app-section{position: relative; padding: 60px 40px 80px; max-width: 1280px; margin: 0 auto;}
+.app-stage{position: relative; display: flex; justify-content: center; align-items: center; padding: 40px 0;}
+.app-phone{width: 280px; height: 560px; background: #1a0a2e; border-radius: 38px; padding: 6px; position: relative; box-shadow: 0 30px 60px rgba(59, 15, 94, 0.25), 0 12px 24px rgba(59, 15, 94, 0.15), inset 0 0 0 1px rgba(255,255,255,0.08); z-index: 3;}
+.app-screen{width: 100%; height: 100%; background: #ffffff; border-radius: 32px; overflow: hidden; position: relative; font-family: 'Inter', system-ui, sans-serif;}
+.app-notch{position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 96px; height: 26px; background: #1a0a2e; border-radius: 18px; z-index: 4;}
+.app-status{display: flex; justify-content: space-between; align-items: center; padding: 14px 22px 0; height: 32px;}
+.app-status-left{display: flex; align-items: center; gap: 5px;}
+.app-status-time{font-size: 12.5px; font-weight: 700; color: #1a0a2e; font-variant-numeric: tabular-nums;}
+.app-status-left > i{font-size: 11px; color: #1a0a2e; opacity: 0.55;}
+.app-status-icons{display: flex; gap: 4px; align-items: center; color: #1a0a2e;}
+.app-status-icons i{font-size: 13px;}
+.app-content{padding: 12px 14px 72px; height: calc(100% - 32px); overflow: hidden;}
+.app-topbar{display: flex; align-items: center; justify-content: space-between; padding: 6px 2px 10px; margin-bottom: 6px;}
+.app-topbar-menu,.app-topbar-bell{width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; color: #1a0a2e; position: relative;}
+.app-topbar-menu i,.app-topbar-bell > i{font-size: 17px;}
+.app-topbar-title{font-size: 15px; font-weight: 700; color: #1a0a2e; letter-spacing: -0.2px;}
+.app-badge{position: absolute; top: -4px; right: -8px; background: #ef4444; color: white; font-size: 7.5px; font-weight: 700; padding: 1px 4px; border-radius: 999px; line-height: 1.3; border: 1.5px solid white; font-variant-numeric: tabular-nums;}
+.app-seg{display: grid; background: rgba(0, 0, 0, 0.05); border-radius: 9px; padding: 3px; margin-bottom: 8px;}
+.app-seg.cols-2{grid-template-columns: 1fr 1fr;}
+.app-seg.cols-3{grid-template-columns: 1fr 1fr 1fr;}
+.app-seg-opt{text-align: center; font-size: 11px; font-weight: 600; color: #888; padding: 6px 4px; border-radius: 7px; transition: 0.15s;}
+.app-seg-opt.active{background: white; color: #1a0a2e; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 1px 4px rgba(0,0,0,0.04);}
+.app-date{display: flex; align-items: center; justify-content: space-between; padding: 12px 4px 14px; border-bottom: 1px solid rgba(0, 0, 0, 0.05); margin-bottom: 4px;}
+.app-date-arrow{width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; color: #aaa;}
+.app-date-arrow i{font-size: 14px;}
+.app-date-center{text-align: center; flex: 1;}
+.app-date-day{font-size: 13.5px; font-weight: 700; color: #1a0a2e; letter-spacing: -0.1px;}
+.app-date-tag{font-size: 10px; color: #aaa; margin-top: 1px;}
+.app-session-list{display: flex; flex-direction: column;}
+.app-session{display: flex; align-items: center; gap: 10px; padding: 11px 6px; border-radius: 6px;}
+.app-session.highlight{background: #f5f5f5;}
+.app-session-img{width: 48px; height: 48px; border-radius: 9px; flex-shrink: 0; position: relative; overflow: hidden;}
+.app-session-img::after{content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,0.50) 0%, rgba(0,0,0,0.15) 55%, transparent 100%), repeating-linear-gradient(45deg, var(--tile-a, #c0a589) 0 8px, var(--tile-b, #8c6a4a) 8px 16px);}
+.app-session-img.atv{--tile-a: #6b4423; --tile-b: #2d1c0e;}
+.app-session-img.batik{--tile-a: #b45a85; --tile-b: #6e2a4d;}
+.app-session-img.tea{--tile-a: #4a7c3a; --tile-b: #1f3d18;}
+.app-session-img-label{position: absolute; left: 5px; bottom: 4px; z-index: 1; font-size: 8px; font-weight: 600; color: white; text-shadow: 0 1px 2px rgba(0,0,0,0.5);}
+.app-session-body{flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 7px;}
+.app-session-time-row{display: flex; align-items: center; gap: 9px;}
+.app-session-time{font-size: 11.5px; font-weight: 700; color: #1a0a2e; font-variant-numeric: tabular-nums;}
+.app-session-pax{display: inline-flex; align-items: center; gap: 3px; color: #3478F6; font-weight: 600; font-size: 10.5px; font-variant-numeric: tabular-nums;}
+.app-session-pax i{font-size: 11px;}
+.app-session-add{width: 26px; height: 26px; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #555;}
+.app-session-add i{font-size: 13px;}
+.app-tabs{position: absolute; bottom: 0; left: 0; right: 0; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(10px); border-top: 1px solid rgba(0, 0, 0, 0.06); padding: 7px 4px 14px; display: flex; justify-content: space-around; z-index: 3;}
+.app-tab{display: flex; flex-direction: column; align-items: center; gap: 2px; color: #999; flex: 1;}
+.app-tab.active{color: #3478F6;}
+.app-tab i{font-size: 17px;}
+.app-tab-label{font-size: 8px; font-weight: 600;}
+.app-chip{position: absolute; background: white; border: 1px solid rgba(26, 10, 46, 0.08); border-radius: 14px; padding: 10px 14px 10px 11px; display: flex; align-items: center; gap: 9px; font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px; font-weight: 600; color: #1a0a2e; box-shadow: 0 12px 28px rgba(59, 15, 94, 0.10), 0 2px 6px rgba(59, 15, 94, 0.04); z-index: 2; white-space: nowrap;}
+.app-chip > i{width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0;}
+.app-chip.bookings{top: 50px; left: calc(50% - 250px);}
+.app-chip.calendar{top: 200px; right: calc(50% - 260px);}
+.app-chip.guests{bottom: 180px; left: calc(50% - 260px);}
+.app-chip.payments{bottom: 50px; right: calc(50% - 250px);}
+.app-chip.bookings > i{background: rgba(59, 15, 94, 0.10); color: #3B0F5E;}
+.app-chip.calendar > i{background: rgba(22, 163, 74, 0.10); color: #16a34a;}
+.app-chip.guests   > i{background: rgba(245, 200, 66, 0.18); color: #c89414;}
+.app-chip.payments > i{background: rgba(37, 99, 235, 0.10); color: #2563eb;}
+.wb-tile-app .app-phone{margin:0;zoom:.8}
+/* the app phone: keep the tab bar inside the rounded screen (the blur on it was breaking the corner mask) */
+.wb-tile-app .app-screen{clip-path:inset(0 round 32px);isolation:isolate}
+.wb-tile-app .app-tabs{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff;border-radius:0 0 32px 32px}
+.app-phone{box-shadow:none}
+.app-screen{clip-path:inset(0 round 32px);isolation:isolate}
+.app-tabs{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff;border-radius:0 0 32px 32px}
+</style></head><body>
+<div class="app-phone">
+          <div class="app-notch"></div>
+          <div class="app-screen">
+            <div class="app-status">
+              <div class="app-status-left">
+                <span class="app-status-time">12:39</span>
+                <i class="ti ti-bell-off" aria-hidden="true"></i>
+              </div>
+              <div class="app-status-icons">
+                <i class="ti ti-antenna-bars-5" aria-hidden="true"></i>
+                <i class="ti ti-wifi" aria-hidden="true"></i>
+                <i class="ti ti-battery-3" aria-hidden="true"></i>
+              </div>
+            </div>
+
+            <div class="app-content">
+              <div class="app-topbar">
+                <span class="app-topbar-menu"><i class="ti ti-menu-2" aria-hidden="true"></i></span>
+                <span class="app-topbar-title">Sessions</span>
+                <span class="app-topbar-bell">
+                  <i class="ti ti-bell" aria-hidden="true"></i>
+                  <span class="app-badge">99+</span>
+                </span>
+              </div>
+
+              <div class="app-seg cols-2">
+                <div class="app-seg-opt active">Sessions</div>
+                <div class="app-seg-opt">Resources</div>
+              </div>
+
+              <div class="app-seg cols-3">
+                <div class="app-seg-opt active">Daily</div>
+                <div class="app-seg-opt">Weekly</div>
+                <div class="app-seg-opt">Monthly</div>
+              </div>
+
+              <div class="app-date">
+                <span class="app-date-arrow"><i class="ti ti-chevron-left" aria-hidden="true"></i></span>
+                <div class="app-date-center">
+                  <div class="app-date-day">Mon, 18 May</div>
+                  <div class="app-date-tag">Today</div>
+                </div>
+                <span class="app-date-arrow"><i class="ti ti-chevron-right" aria-hidden="true"></i></span>
+              </div>
+
+              <div class="app-session-list">
+                <div class="app-session">
+                  <div class="app-session-img atv">
+                    <span class="app-session-img-label">Jungle ATV</span>
+                  </div>
+                  <div class="app-session-body">
+                    <div class="app-session-time-row">
+                      <span class="app-session-time">11:00 AM &ndash; 1:00 PM</span>
+                      <span class="app-session-pax"><i class="ti ti-users" aria-hidden="true"></i>4</span>
+                    </div>
+                    <div class="app-session-add"><i class="ti ti-plus" aria-hidden="true"></i></div>
+                  </div>
+                </div>
+                <div class="app-session highlight">
+                  <div class="app-session-img batik">
+                    <span class="app-session-img-label">Cooking Cl.</span>
+                  </div>
+                  <div class="app-session-body">
+                    <div class="app-session-time-row">
+                      <span class="app-session-time">2:00 PM &ndash; 4:00 PM</span>
+                      <span class="app-session-pax"><i class="ti ti-users" aria-hidden="true"></i>2</span>
+                    </div>
+                    <div class="app-session-add"><i class="ti ti-plus" aria-hidden="true"></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="app-tabs">
+              <div class="app-tab">
+                <i class="ti ti-home" aria-hidden="true"></i>
+                <span class="app-tab-label">Home</span>
+              </div>
+              <div class="app-tab">
+                <i class="ti ti-search" aria-hidden="true"></i>
+                <span class="app-tab-label">Search</span>
+              </div>
+              <div class="app-tab active">
+                <i class="ti ti-checkbox" aria-hidden="true"></i>
+                <span class="app-tab-label">Sessions</span>
+              </div>
+              <div class="app-tab">
+                <i class="ti ti-plus" aria-hidden="true"></i>
+                <span class="app-tab-label">Book</span>
+              </div>
+              <div class="app-tab">
+                <i class="ti ti-user-circle" aria-hidden="true"></i>
+                <span class="app-tab-label">More</span>
+              </div>
+            </div>
+          </div>
+        </div>
+</body></html>

@@ -146,7 +146,7 @@
             "price": "0.00",
             "priceCurrency": "USD",
             "billingDuration": "P1M",
-            "description": "No monthly fee. 1.8% booking fee on online direct bookings only, paid by your guest or absorbed by you. Currently no fee on OTA bookings. No fee on walk-ins or WhatsApp bookings. Digital waivers and website builder included. No booking caps."
+            "description": "No monthly fee. 1.8% booking fee on online direct bookings only, paid by your guest or absorbed by you. No fee on walk-ins or WhatsApp bookings. Digital waivers and website builder included. No booking caps."
           }
         }
       }
@@ -187,10 +187,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does FareHarbor support Touch 'n Go, ShopeePay, or Boost?",
+      "name": "Does FareHarbor support Touch 'n Go or ShopeePay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. FareHarbor's payment infrastructure is built primarily for North American card payments, with limited support for Malaysian payment methods. Touch 'n Go, ShopeePay, Boost, DuitNow QR, and Malaysian BNPL are not supported on FareHarbor's checkout. Kong's Xendit option supports the full Malaysian payment method stack."
+        "text": "No. FareHarbor's payment infrastructure is built primarily for North American card payments, with limited support for Malaysian payment methods. Touch 'n Go, ShopeePay, DuitNow QR, and Malaysian BNPL are not supported on FareHarbor's checkout. Kong's HitPay and Airwallex options support the full Malaysian payment method stack."
       }
     },
     {
@@ -214,7 +214,7 @@
       "name": "Is FareHarbor a good fit for Malaysian operators?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For most Malaysian operators, no — three structural reasons make it a poor fit. First, the 6% checkout fee creates cart abandonment in markets where inclusive pricing is the cultural norm. Malaysian consumers are conditioned by Shopee, Lazada, Klook, GrabFood, and Traveloka to expect the price they see to be the price they pay. A surprise 6% line item at checkout reads as suspicious, not expected. North American guests are conditioned by Ticketmaster and Eventbrite to ignore checkout surcharges; Malaysian guests aren't. The cost of using FareHarbor isn't the 6% itself — it's the bookings you lose because guests abandoned at checkout, which on meaningful volume likely exceeds the explicit-fee cost. Second, FareHarbor doesn't support Touch 'n Go, ShopeePay, Boost, or DuitNow QR — the payment methods most Malaysian guests prefer. Third, FareHarbor charges 6% on walk-in bookings (paid by operator), which is structurally punishing for the typical Malaysian operator with significant walk-in volume."
+        "text": "For most Malaysian operators, no — three structural reasons make it a poor fit. First, the 6% checkout fee creates cart abandonment in markets where inclusive pricing is the cultural norm. Malaysian consumers are conditioned by Shopee, Lazada, Klook, GrabFood, and Traveloka to expect the price they see to be the price they pay. A surprise 6% line item at checkout reads as suspicious, not expected. North American guests are conditioned by Ticketmaster and Eventbrite to ignore checkout surcharges; Malaysian guests aren't. The cost of using FareHarbor isn't the 6% itself — it's the bookings you lose because guests abandoned at checkout, which on meaningful volume likely exceeds the explicit-fee cost. Second, FareHarbor doesn't support Touch 'n Go, ShopeePay, or DuitNow QR — the payment methods most Malaysian guests prefer. Third, FareHarbor charges 6% on walk-in bookings (paid by operator), which is structurally punishing for the typical Malaysian operator with significant walk-in volume."
       }
     },
     {
@@ -222,7 +222,7 @@
       "name": "Can I use Kong if I'm not based in Malaysia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no subscription, no setup complexity, included digital waivers, included website builder, no booking caps, and OTA integrations all apply regardless of where you're based. This comparison leans Malaysian in some places (the Xendit-specific payment math, the local payment method support), but FareHarbor's 6% booking fee and walk-in fee structure affect FareHarbor operators globally. Outside Malaysia, the Xendit cost advantage shrinks, but the 6% vs 1.8% gap, the walk-in fee comparison, and the included website builder all hold globally."
+        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no subscription, no setup complexity, included digital waivers, included website builder, no booking caps all apply regardless of where you're based. This comparison leans Malaysian in some places (the local-gateway payment math, the local payment method support), but FareHarbor's 6% booking fee and walk-in fee structure affect FareHarbor operators globally. Outside Malaysia, the local-payment cost advantage shrinks, but the 6% vs 1.8% gap, the walk-in fee comparison, and the included website builder all hold globally."
       }
     },
     {
@@ -338,11 +338,11 @@
         <div class="kong-nav-dd">
           <button type="button" class="kong-nav-dd-trigger" aria-haspopup="true" aria-expanded="false">Products<i class="ti ti-chevron-down" aria-hidden="true"></i></button>
           <div class="kong-nav-dd-menu" role="menu">
-            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
+            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../booking-system" role="menuitem"><i class="ti ti-calendar-event" aria-hidden="true"></i>Booking System</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
             <a href="/ai" role="menuitem"><i class="ti ti-sparkles" aria-hidden="true"></i>AI</a>
           </div>
         </div>
-      <a class="kong-nav-item" href="/#pricing">Pricing</a>
+      <a class="kong-nav-item" href="/pricing">Pricing</a>
       <a class="kong-nav-item" href="../blog">Blog</a>
       <a class="kong-nav-item" href="../about">About</a>
       <a class="kong-nav-item" href="../contact-us">Contact</a>
@@ -367,10 +367,10 @@
     </div>
       <button class="kong-mobile-acc kong-mobile-acc-products" type="button" aria-expanded="false" aria-controls="kong-mobile-products"><span>Products</span><i class="ti ti-chevron-down kong-mobile-acc-chev" aria-hidden="true"></i></button>
       <div class="kong-mobile-acc-panel" id="kong-mobile-products">
-        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
+        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../booking-system">Booking System</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
         <a class="kong-mobile-item kong-mobile-sub" href="/ai">AI</a>
       </div>
-    <a class="kong-mobile-item" href="/#pricing">Pricing</a>
+    <a class="kong-mobile-item" href="/pricing">Pricing</a>
     <a class="kong-mobile-item" href="../blog">Blog</a>
     <a class="kong-mobile-item" href="../about">About</a>
     <a class="kong-mobile-item" href="../contact-us">Contact</a>
@@ -416,7 +416,7 @@
     <p>I spent six years at Rezdy, Checkfront, and Regiondo before co-founding Kong. I'm not neutral about this comparison, but I'll be honest about where FareHarbor genuinely wins — anything less would be useless to you as a buyer.</p>
 
     <div class="intl-callout">
-      <p><strong>For non-Malaysian operators:</strong> Kong serves operators globally. This comparison leans Malaysian where Kong's Xendit option and local payment method support matter most, but FareHarbor's 6% fee, walk-in fee structure, and paid website builder hold globally. Outside Malaysia, the payment-processing advantage shrinks; everything else still applies.</p>
+      <p><strong>For non-Malaysian operators:</strong> Kong serves operators globally. This comparison leans Malaysian where Kong's local payment method support matters most, but FareHarbor's 6% fee, walk-in fee structure, and paid website builder hold globally. Outside Malaysia, the payment-processing advantage shrinks; everything else still applies.</p>
     </div>
 
     <h2 id="tldr">TL;DR by operator type</h2>
@@ -436,7 +436,7 @@
           <li>You're Malaysian or Southeast Asian</li>
           <li>Average booking over RM 406 (where 6% creates real cart abandonment)</li>
           <li>You take meaningful walk-in or WhatsApp bookings (FareHarbor charges 6% on these; Kong charges nothing)</li>
-          <li>You need Malaysian payment methods (FPX, Touch 'n Go, GrabPay, ShopeePay, Boost, DuitNow QR)</li>
+          <li>You need Malaysian payment methods (FPX, Touch 'n Go, GrabPay, ShopeePay, DuitNow QR)</li>
           <li>You want a website builder included</li>
         </ul>
       </div>
@@ -452,11 +452,11 @@
           <tr><th scope="row">Subscription</th><td data-label="FareHarbor">RM 0/month</td><td class="col-kong" data-label="Kong">No monthly fee</td></tr>
           <tr><th scope="row">Booking fee model</th><td data-label="FareHarbor">6% added at checkout, paid by customers (sometimes 6–8% depending on region)</td><td class="col-kong win" data-label="Kong">1.8% on online direct bookings only, paid by guest or absorbed by you</td></tr>
           <tr><th scope="row">Fee on walk-ins / WhatsApp / phone bookings</th><td data-label="FareHarbor">6% paid by operator (for operators below FareHarbor's minimum threshold)</td><td class="col-kong win" data-label="Kong">Free — no fee to operator or guest</td></tr>
-          <tr><th scope="row">Payment processing</th><td data-label="FareHarbor">Included in the 6% fee</td><td class="col-kong" data-label="Kong">Operator pays the gateway's rates (Xendit or Stripe)</td></tr>
+          <tr><th scope="row">Payment processing</th><td data-label="FareHarbor">Included in the 6% fee</td><td class="col-kong" data-label="Kong">Operator pays the gateway's rates (Stripe, Airwallex or HitPay)</td></tr>
           <tr><th scope="row">Website builder</th><td data-label="FareHarbor">FareHarbor Sites — paid product at RM 2,026/month or RM 20,300/year</td><td class="col-kong win" data-label="Kong">Hosted booking page included</td></tr>
           <tr><th scope="row">Reseller marketplace</th><td data-label="FareHarbor">FareHarbor Distribution Network (FHDN) — auto-enrolled</td><td class="col-kong" data-label="Kong">Small, growing</td></tr>
-          <tr><th scope="row">OTA distribution</th><td data-label="FareHarbor">Viator, GetYourGuide, Tripadvisor, Booking.com (via parent), Expedia</td><td class="col-kong" data-label="Kong">GetYourGuide live; Viator and additional OTAs in development</td></tr>
-          <tr><th scope="row">Touch 'n Go / ShopeePay / Boost / DuitNow QR</th><td data-label="FareHarbor">Not supported (US-centric payment infrastructure)</td><td class="col-kong win" data-label="Kong">Supported via Xendit</td></tr>
+          <tr><th scope="row">OTA distribution</th><td data-label="FareHarbor">Viator, GetYourGuide, Tripadvisor, Booking.com (via parent), Expedia</td><td class="col-kong" data-label="Kong">GetYourGuide and Viator in development</td></tr>
+          <tr><th scope="row">Touch 'n Go / ShopeePay / DuitNow QR</th><td data-label="FareHarbor">Not supported (US-centric payment infrastructure)</td><td class="col-kong win" data-label="Kong">Supported via HitPay or Airwallex</td></tr>
           <tr><th scope="row">Digital waivers</th><td data-label="FareHarbor">Available, separate add-on</td><td class="col-kong win" data-label="Kong">Included</td></tr>
           <tr><th scope="row">Mobile POS app</th><td data-label="FareHarbor">FareHarbor Dock (industry-leading per multiple reviews)</td><td class="col-kong" data-label="Kong">Yes</td></tr>
           <tr><th scope="row">Support model</th><td data-label="FareHarbor">24/7 phone-first; under-30-minute response in most cases</td><td class="col-kong" data-label="Kong">Founder-led WhatsApp in SEA business hours</td></tr>
@@ -518,15 +518,15 @@
         </thead>
         <tbody>
           <tr><th scope="row">Online direct (Kong-hosted website, embedded widget)</th><td>No monthly fee</td><td>1.8%, paid by guest at checkout or absorbed by you</td></tr>
-          <tr><th scope="row">OTA bookings (GetYourGuide today, more in development)</th><td>Free</td><td>Currently no Kong fee — see note below</td></tr>
+          <tr><th scope="row">OTA bookings (GetYourGuide and Viator)</th><td>Not available yet</td><td>In development — see note below</td></tr>
           <tr><th scope="row">Walk-ins, phone bookings, WhatsApp bookings</th><td>Free</td><td>Free — no fee to operator or guest</td></tr>
           <tr><th scope="row">Digital waivers</th><td>No extra cost</td><td>Included as built-in feature</td></tr>
           <tr><th scope="row">Website builder</th><td>No extra cost</td><td>Included as built-in feature</td></tr>
         </tbody>
       </table>
     </div>
-    <p>No tiers, no monthly subscription, no setup fee, no contract, no booking caps.</p>
-    <p><strong>On OTA bookings:</strong> Kong currently doesn't charge an additional booking fee on bookings that come through OTA integrations. Kong's leadership hasn't finalized a long-term OTA fee structure and may introduce one in future. For now, operators using Kong's OTA integrations pay the OTA's commission and nothing additional to Kong.</p>
+    <p>The Free plan has no monthly subscription, no setup fee, no contract and no booking caps.</p>
+    <p><strong>On OTA bookings:</strong> Kong's GetYourGuide and Viator integrations are still in development. The fee for OTA bookings will be confirmed when they launch. Until then, your OTA listings run outside Kong and you pay the OTA's own commission as usual.</p>
     <p>The 1.8% fee applies only to bookings that flow through Kong's online checkout. It does not apply to walk-ins, phone bookings, or anything handled outside Kong's online flow. The Kong figures on this page assume your guest pays the 1.8%. If you choose to absorb it, that amount is your cost instead.</p>
 
     <h3>Worked scenarios at real operator volumes</h3>
@@ -541,7 +541,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 0</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 2,000)</th><td>6% × RM 2,000 = RM 120 (paid by guests)</td><td class="col-kong">1.8% × RM 2,000 = RM 36 (paid by guests)</td></tr>
-          <tr><th scope="row">Fee on OTA bookings (~2)</th><td>~2% × RM 500 = RM 10 (paid by operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on OTA bookings (~2)</th><td>~2% × RM 500 = RM 10 (paid by operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on walk-in/WhatsApp (~25 bookings, RM 2,500)</th><td><strong>6% × RM 2,500 = RM 150 (paid by operator)</strong></td><td class="col-kong"><strong>RM 0 — Kong charges nothing on walk-ins</strong></td></tr>
           <tr><th scope="row">Website builder (if needed)</th><td>RM 2,030/month (USD $500)</td><td class="col-kong">Included</td></tr>
           <tr><th scope="row">Total monthly operator cost</th><td><strong>RM 160 (or RM 2,190 with website builder)</strong></td><td class="col-kong"><strong>RM 0</strong></td></tr>
@@ -553,7 +553,7 @@
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
     <p>The operator-cost difference is significant — RM 160/month flows to FareHarbor just from walk-in fees and OTA fees, while Kong costs the operator nothing. Add the website builder and FareHarbor jumps to RM 2,190/month before bookings are even counted.</p>
     <p>Just as importantly, the guest-cost difference matters: FareHarbor's 6% fee on online direct adds RM 120 to your customers' checkout, while Kong's 1.8% adds RM 36. That RM 84/month difference is felt directly in your customers' experience — and the 6% is consistently cited in operator reviews as causing cart abandonment, particularly on higher-value bookings.</p>
-    <p>The Malaysian payment processing problem also compounds: FareHarbor's payment infrastructure doesn't support Touch 'n Go, ShopeePay, Boost, or DuitNow QR. Kong with Xendit accepts the full Malaysian local payment stack. For operators serving local Malaysian guests, this is a conversion concern entirely separate from the fee comparison.</p>
+    <p>The Malaysian payment processing problem also compounds: FareHarbor's payment infrastructure doesn't support Touch 'n Go, ShopeePay, or DuitNow QR. Kong with HitPay or Airwallex accepts the full Malaysian local payment stack. For operators serving local Malaysian guests, this is a conversion concern entirely separate from the fee comparison.</p>
 
     <h4>Scenario B: Mid-size operator, diversified channels</h4>
     <p>An established operator running multiple tour products, RM 50,000/month in total revenue. Channel mix: 30% walk-in (RM 15,000, ~75 bookings at avg RM 200), 45% online direct (RM 22,500, ~75 bookings at avg RM 300), 25% OTA (RM 12,500, ~50 bookings).</p>
@@ -565,7 +565,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 0</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 22,500)</th><td>6% × RM 22,500 = RM 1,350 (paid by guests)</td><td class="col-kong">1.8% × RM 22,500 = RM 405 (paid by guests)</td></tr>
-          <tr><th scope="row">Fee on OTA bookings (~50)</th><td>~2% × RM 12,500 = RM 250 (paid by operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on OTA bookings (~50)</th><td>~2% × RM 12,500 = RM 250 (paid by operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on walk-ins (~75 bookings, RM 15,000)</th><td><strong>6% × RM 15,000 = RM 900 (paid by operator)</strong></td><td class="col-kong"><strong>RM 0 — Kong charges nothing on walk-ins</strong></td></tr>
           <tr><th scope="row">Website builder (if needed)</th><td>RM 2,030/month</td><td class="col-kong">Included</td></tr>
           <tr><th scope="row">Total monthly operator cost</th><td><strong>RM 1,150 (or RM 3,180 with website builder)</strong></td><td class="col-kong"><strong>RM 0</strong></td></tr>
@@ -587,7 +587,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 0</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 60,000)</th><td>6% × RM 60,000 = RM 3,600 (paid by guests)</td><td class="col-kong">1.8% × RM 60,000 = RM 1,080 (paid by guests)</td></tr>
-          <tr><th scope="row">Fee on OTA bookings (~225)</th><td>~2% × RM 67,500 = RM 1,350 (paid by operator)</td><td class="col-kong">RM 0 on GetYourGuide. Viator: not applicable, Kong doesn't yet have Viator integration</td></tr>
+          <tr><th scope="row">Fee on OTA bookings (~225)</th><td>~2% × RM 67,500 = RM 1,350 (paid by operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on walk-ins (~90 bookings, RM 22,500)</th><td>6% × RM 22,500 = RM 1,350 (paid by operator)</td><td class="col-kong">RM 0 — Kong charges nothing on walk-ins</td></tr>
           <tr><th scope="row">Website builder (if needed)</th><td>RM 2,030/month</td><td class="col-kong">Included</td></tr>
           <tr><th scope="row">Total monthly operator cost</th><td><strong>RM 2,700 (or RM 4,730 with website builder)</strong></td><td class="col-kong"><strong>RM 0</strong> (on the bookings Kong can process)</td></tr>
@@ -651,7 +651,7 @@
           <tr><th scope="row">One-third the customer-facing booking fee</th><td data-label="Why it matters">Kong: 1.8%, paid by guest or absorbed; FareHarbor: 6% paid by guest</td><td data-label="The honest detail">The most consistent operator criticism of FareHarbor in 2026 reviews is the 6% checkout fee creating cart abandonment, particularly on higher-value bookings. Kong's 1.8% is materially smaller — RM 9 vs RM 30 on a RM 500 booking.</td></tr>
           <tr><th scope="row">Free walk-in and WhatsApp bookings</th><td data-label="Why it matters">Kong charges nothing on bookings the operator generates themselves through their own customer relationships</td><td data-label="The honest detail">FareHarbor charges 6% on walk-in, phone, and WhatsApp bookings (paid by the operator) for operators below their threshold. For a Malaysian operator running 50% walk-in volume, this is structurally punishing. Kong charges zero.</td></tr>
           <tr><th scope="row">Website builder included vs paid add-on</th><td data-label="Why it matters">Operators without a website get a hosted booking page included; FareHarbor offers a similar product but charges separately</td><td data-label="The honest detail">Both platforms have website-building products. FareHarbor's (FareHarbor Sites) is RM 2,026/month or RM 20,300/year as a separate paid add-on. Kong's is included. For operators who need a website, this is roughly RM 2,030/month in difference.</td></tr>
-          <tr><th scope="row">Choice of payment gateway with Xendit option</th><td data-label="Why it matters">Operators pick Stripe OR Xendit at setup; Xendit unlocks materially cheaper Malaysian payment processing and supports the full local payment method stack</td><td data-label="The honest detail">FareHarbor's payment processing is bundled (you don't choose) and doesn't support Touch 'n Go, ShopeePay, Boost, or DuitNow QR. Malaysian operators serving local guests lose 30–40% of payment methods on FareHarbor.</td></tr>
+          <tr><th scope="row">Choice of payment gateway, including local ones</th><td data-label="Why it matters">Operators pick Stripe, Airwallex or HitPay at setup; the local gateways unlock cheaper Malaysian payment processing and support the full local payment method stack</td><td data-label="The honest detail">FareHarbor's payment processing is bundled (you don't choose) and doesn't support Touch 'n Go, ShopeePay, or DuitNow QR. Malaysian operators serving local guests lose 30–40% of payment methods on FareHarbor.</td></tr>
           <tr><th scope="row">Independent from a public-company parent</th><td data-label="Why it matters">No quarterly earnings calls; no shareholder pressure to extract more value from operators</td><td data-label="The honest detail">FareHarbor is owned by Booking Holdings (NASDAQ: BKNG, RM 585B market cap). Public companies optimize for shareholder returns over time. As of January 2025, FareHarbor migrated all operators previously on free websites to paid website packages (RM 2,026/month or RM 20,300/yr) — a move consistent with public-company economics, and the kind of pricing shift Kong operators won't face.</td></tr>
           <tr><th scope="row">No checkout sticker shock, no abandoned carts from surprise fees</th><td data-label="Why it matters">A 1.8% fee on a RM 500 booking is RM 9 — most guests don't notice. A 6% fee is RM 30 — guests do notice, particularly in markets like Malaysia where inclusive pricing is the norm</td><td data-label="The honest detail">Malaysian guests are trained by Shopee, Lazada, Klook, and Traveloka to expect inclusive pricing. A surprise 6% line item at checkout reads as suspicious rather than expected. North American guests are conditioned to checkout fees by Ticketmaster and Eventbrite and largely ignore them. For Malaysian operators, the cart-abandonment cost of FareHarbor's 6% likely exceeds the explicit-fee cost.</td></tr>
           <tr><th scope="row">Built for Southeast Asian operators</th><td data-label="Why it matters">Founder team based in Malaysia, product designed for local market dynamics, support during SEA business hours</td><td data-label="The honest detail">FareHarbor is built for North American operators with global teams in Denver, Amsterdam, and Sydney. The product reflects different ICP assumptions.</td></tr>
@@ -667,7 +667,7 @@
         <tbody>
           <tr><th scope="row">Founder-led support on WhatsApp in SEA timezone</th><td data-label="Why it matters">WhatsApp access to founders, response times in minutes during Malaysian business hours</td><td data-label="The honest detail">FareHarbor's 24/7 phone support is genuinely best-in-class globally, but the founder-led model gives Kong operators direct contact with people who can make product decisions. Different model, different speed at different things.</td></tr>
           <tr><th scope="row">Variable pricing aligned with revenue</th><td data-label="Why it matters">Zero operator cost when bookings are slow; small guest fee only when bookings happen</td><td data-label="The honest detail">FareHarbor's RM 0 monthly is also variable on the operator side — but the walk-in fees, OTA fees, and website builder costs create operator expenses that don't move with revenue the way Kong's do.</td></tr>
-          <tr><th scope="row">Active OTA integration roadmap</th><td data-label="Why it matters">GetYourGuide live; Viator and additional OTAs in development</td><td data-label="The honest detail">FareHarbor's OTA portfolio is broader today (Viator, GetYourGuide, Tripadvisor, Booking.com via parent, Expedia). For operators whose growth strategy is OTA-centric, FareHarbor's distribution today is stronger. Kong's roadmap is closing the gap.</td></tr>
+          <tr><th scope="row">Active OTA integration roadmap</th><td data-label="Why it matters">GetYourGuide and Viator in development</td><td data-label="The honest detail">FareHarbor's OTA portfolio is broader today (Viator, GetYourGuide, Tripadvisor, Booking.com via parent, Expedia). For operators whose growth strategy is OTA-centric, FareHarbor's distribution today is stronger. Kong's roadmap is closing the gap.</td></tr>
           <tr><th scope="row">Higher booking-value tolerance</th><td data-label="Why it matters">Kong's 1.8% scales gracefully to RM 1,000+ bookings; FareHarbor's 6% becomes visible friction at higher values</td><td data-label="The honest detail">For operators selling premium experiences (private tours, multi-day expeditions, high-value charters), Kong's lower-fee model is structurally better.</td></tr>
         </tbody>
       </table>
@@ -676,30 +676,29 @@
     <h2 id="payments">Payment processing — the Malaysian payment gateway problem</h2>
     <p>This is a deep cost and conversion difference between FareHarbor and Kong for Malaysian operators specifically.</p>
     <p><strong>FareHarbor's payment infrastructure is built for North American card payments.</strong> Their bundled processing supports US and international cards through their own gateway. Outside North America, the support varies; in Malaysia specifically, FareHarbor's payment processing doesn't natively support the local payment method stack that Malaysian guests use most.</p>
-    <p><strong>Kong supports both Stripe AND Xendit.</strong> Operators choose which gateway to use at setup. Through Xendit, Kong accepts the full Malaysian local payment stack including methods that FareHarbor cannot process at all.</p>
+    <p><strong>Kong supports Stripe, Airwallex and HitPay.</strong> Operators choose which gateway to use at setup. Through HitPay and Airwallex, Kong accepts the full Malaysian local payment stack including methods that FareHarbor cannot process at all.</p>
 
     <h3>Payment method support comparison</h3>
     <div class="table-wrap">
       <table class="cmp numeric">
         <thead>
-          <tr><th scope="col">Payment method</th><th scope="col">FareHarbor</th><th scope="col" class="col-kong">Kong (with Xendit option)</th></tr>
+          <tr><th scope="col">Payment method</th><th scope="col">FareHarbor</th><th scope="col" class="col-kong">Kong (with HitPay or Airwallex)</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">FPX (online banking)</th><td>Limited support</td><td class="col-kong">Yes — <strong>RM 1.20 flat per transaction</strong></td></tr>
-          <tr><th scope="row">Local credit card</th><td>Yes (included in 6% fee)</td><td class="col-kong">Yes — 2.00%</td></tr>
-          <tr><th scope="row">Local debit card</th><td>Yes (included in 6% fee)</td><td class="col-kong">Yes — 1.20%</td></tr>
-          <tr><th scope="row">GrabPay</th><td>Limited support</td><td class="col-kong">Yes — ~1.0%–1.7%</td></tr>
-          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Boost</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
+          <tr><th scope="row">FPX (online banking)</th><td>Limited support</td><td class="col-kong">Yes — RM 2.50 flat</td></tr>
+          <tr><th scope="row">Local credit card</th><td>Yes (included in 6% fee)</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">Local debit card</th><td>Yes (included in 6% fee)</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">GrabPay</th><td>Limited support</td><td class="col-kong">Yes — 2%</td></tr>
+          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.9%</td></tr>
+          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 2.2%</td></tr>
+          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.2%</td></tr>
+          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes</td></tr>
           <tr><th scope="row">International cards</th><td>Yes (included in 6% fee)</td><td class="col-kong">Yes (varies by method)</td></tr>
         </tbody>
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
-    <p class="table-foot">Source: <a href="https://help.xendit.co/hc/en-us/articles/360039086452-What-are-the-pricing-for-Xendit-products" target="_blank" rel="noopener noreferrer">Xendit Malaysia pricing</a>, FareHarbor's payment processing documentation, operator reviews.</p>
+    <p class="table-foot">Source: <a href="https://hitpayapp.com/my/pricing" target="_blank" rel="noopener noreferrer">HitPay Malaysia pricing</a> (checked December 2026), FareHarbor's payment processing documentation, operator reviews.</p>
     <p><strong>The conversion implication:</strong> A Malaysian guest landing on a FareHarbor checkout page who wants to pay with Touch 'n Go (the largest e-wallet in Malaysia) cannot complete the booking. They either fall back to card payment (which they may not have set up for online use), abandon the booking, or look for an alternative provider that accepts their preferred payment method. This isn't a cost concern — it's a "did the booking happen at all" concern.</p>
     <p>For Malaysian operators with meaningful local guest volume, the payment method support gap is more significant than the fee difference.</p>
 
@@ -721,7 +720,7 @@
           <tr><th scope="row">Small-to-mid North American tour operator with RM 203–304 average bookings</th><td class="choose" data-label="Choose"><span class="pick">FareHarbor</span></td><td data-label="Why">The 6% checkout fee is culturally normalized in US markets, and the absolute fee on lower-value bookings is small. FareHarbor's support and POS app are genuine strengths</td></tr>
           <tr class="kong-row"><th scope="row">Malaysian operator with meaningful walk-in or WhatsApp volume</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">FareHarbor charges 6% on walk-in bookings paid by you; Kong charges nothing. For a 30–50% walk-in operator, the difference is substantial monthly cost</td></tr>
           <tr class="kong-row"><th scope="row">Operator selling premium experiences (RM 400+ average booking)</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">The 6% fee becomes visible friction at higher booking values; cart abandonment is a documented concern. Kong's 1.8% is small enough to be invisible</td></tr>
-          <tr class="kong-row"><th scope="row">Operator with significant local Malaysian payment volume (FPX, e-wallets)</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">FareHarbor doesn't support Touch 'n Go, ShopeePay, Boost, or DuitNow QR. This is a conversion concern beyond cost</td></tr>
+          <tr class="kong-row"><th scope="row">Operator with significant local Malaysian payment volume (FPX, e-wallets)</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">FareHarbor doesn't support Touch 'n Go, ShopeePay, or DuitNow QR. This is a conversion concern beyond cost</td></tr>
           <tr class="kong-row"><th scope="row">Operator who needs a website builder included</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">FareHarbor charges RM 2,026/month or RM 20,300/year for theirs; Kong includes it</td></tr>
           <tr><th scope="row">Operator who values phone-first 24/7 support above all else</th><td class="choose" data-label="Choose"><span class="pick">FareHarbor</span></td><td data-label="Why">This is FareHarbor's signature strength. If your operation needs middle-of-the-night support and you weight this heavily, FareHarbor delivers</td></tr>
           <tr><th scope="row">Operator whose growth strategy depends heavily on Viator distribution today</th><td class="choose" data-label="Choose"><span class="pick">FareHarbor</span></td><td data-label="Why">Kong's Viator integration isn't shipped. For Viator-dependent operators, FareHarbor today is the safer choice on distribution. Reassess in 12 months</td></tr>
@@ -746,8 +745,8 @@
         <div class="faq-answer"><p>For most Malaysian operators, dramatically so. Kong has no subscription fee, no walk-in fees, no website builder cost, and a 1.8% fee that's one-third of FareHarbor's 6%. Across the three operator profiles we modeled, the annual operator-cost difference is RM 1,920 (Scenario A), RM 13,800 (Scenario B), and RM 32,400 (Scenario C) — and the annual guest-cost difference is even larger. The exception is the specific operator profile FareHarbor is built for: small-to-mid North American operators with low-value bookings where the 6% feels culturally normal. For that profile, FareHarbor is reasonably competitive.</p></div>
       </details>
       <details>
-        <summary>Does FareHarbor support Touch 'n Go, ShopeePay, or Boost? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>No. FareHarbor's payment infrastructure is built primarily for North American card payments, with limited support for Malaysian payment methods. Touch 'n Go, ShopeePay, Boost, DuitNow QR, and Malaysian BNPL are not supported on FareHarbor's checkout. Kong's Xendit option supports the full Malaysian payment method stack.</p></div>
+        <summary>Does FareHarbor support Touch 'n Go or ShopeePay? <span class="faq-icon"></span></summary>
+        <div class="faq-answer"><p>No. FareHarbor's payment infrastructure is built primarily for North American card payments, with limited support for Malaysian payment methods. Touch 'n Go, ShopeePay, DuitNow QR, and Malaysian BNPL are not supported on FareHarbor's checkout. Kong's HitPay and Airwallex options support the full Malaysian payment method stack.</p></div>
       </details>
       <details>
         <summary>Does FareHarbor charge for the website builder? <span class="faq-icon"></span></summary>
@@ -759,11 +758,11 @@
       </details>
       <details>
         <summary>Is FareHarbor a good fit for Malaysian operators? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>For most Malaysian operators, no — three structural reasons make it a poor fit. First, the 6% checkout fee creates cart abandonment in markets where inclusive pricing is the cultural norm. Malaysian consumers are conditioned by Shopee, Lazada, Klook, GrabFood, and Traveloka to expect the price they see to be the price they pay. A surprise 6% line item at checkout reads as suspicious, not expected. North American guests are conditioned by Ticketmaster and Eventbrite to ignore checkout surcharges; Malaysian guests aren't. The cost of using FareHarbor isn't the 6% itself — it's the bookings you lose because guests abandoned at checkout, which on meaningful volume likely exceeds the explicit-fee cost. Second, FareHarbor doesn't support Touch 'n Go, ShopeePay, Boost, or DuitNow QR — the payment methods most Malaysian guests prefer. Third, FareHarbor charges 6% on walk-in bookings (paid by operator), which is structurally punishing for the typical Malaysian operator with significant walk-in volume. FareHarbor is genuinely built for North American operators; Malaysian operators are better served by platforms designed for Southeast Asian market dynamics.</p></div>
+        <div class="faq-answer"><p>For most Malaysian operators, no — three structural reasons make it a poor fit. First, the 6% checkout fee creates cart abandonment in markets where inclusive pricing is the cultural norm. Malaysian consumers are conditioned by Shopee, Lazada, Klook, GrabFood, and Traveloka to expect the price they see to be the price they pay. A surprise 6% line item at checkout reads as suspicious, not expected. North American guests are conditioned by Ticketmaster and Eventbrite to ignore checkout surcharges; Malaysian guests aren't. The cost of using FareHarbor isn't the 6% itself — it's the bookings you lose because guests abandoned at checkout, which on meaningful volume likely exceeds the explicit-fee cost. Second, FareHarbor doesn't support Touch 'n Go, ShopeePay, or DuitNow QR — the payment methods most Malaysian guests prefer. Third, FareHarbor charges 6% on walk-in bookings (paid by operator), which is structurally punishing for the typical Malaysian operator with significant walk-in volume. FareHarbor is genuinely built for North American operators; Malaysian operators are better served by platforms designed for Southeast Asian market dynamics.</p></div>
       </details>
       <details>
         <summary>Can I use Kong if I'm not based in Malaysia? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no subscription, no setup complexity, included digital waivers, included website builder, no booking caps, and OTA integrations all apply regardless of where you're based. This comparison leans Malaysian in some places (the Xendit-specific payment math, the local payment method support), but FareHarbor's 6% booking fee and walk-in fee structure affects FareHarbor operators globally. Outside Malaysia, the Xendit cost advantage shrinks (since Kong on Stripe processes international cards at similar rates to FareHarbor's bundled processing), but the 6% vs 1.8% gap, the walk-in fee comparison, and the included website builder all hold globally.</p></div>
+        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no walk-in fees, no subscription, no setup complexity, included digital waivers, included website builder, no booking caps all apply regardless of where you're based. This comparison leans Malaysian in some places (the local-gateway payment math, the local payment method support), but FareHarbor's 6% booking fee and walk-in fee structure affects FareHarbor operators globally. Outside Malaysia, the local-payment cost advantage shrinks (since Kong on Stripe processes international cards at similar rates to FareHarbor's bundled processing), but the 6% vs 1.8% gap, the walk-in fee comparison, and the included website builder all hold globally.</p></div>
       </details>
       <details>
         <summary>Can I switch from FareHarbor to Kong? <span class="faq-icon"></span></summary>
@@ -779,7 +778,7 @@
 
     <div class="post-cta">
       <div class="post-cta-eyebrow">Get started</div>
-      <h2>Kong has no monthly fee. Get started in an afternoon.</h2>
+      <h2>Kong's Free plan has no monthly fee. Get started in an afternoon.</h2>
       <p>No subscription, no setup fee, no contract, no walk-in fees, website and waivers included — just a 1.8% booking fee when an online booking actually happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is FareHarbor.</p>
       <div class="post-cta-actions">
         <a class="post-cta-primary" href="https://app.bookwithkong.com" target="_blank" rel="noopener">
@@ -844,6 +843,7 @@
       <h4>Products</h4>
       <ul>
         <li><a href="../website-builder">Website Builder</a></li>
+        <li><a href="../booking-system">Booking System</a></li>
         <li><a href="../live-chat">Live Chat &amp; AI Chatbot</a></li>
         <li><a href="../booking-widget-for-website">Website Booking Widget</a></li>
         <li><a href="../class-booking-system">Class Booking System</a></li>
@@ -854,7 +854,7 @@
       <h4>Company</h4>
       <ul>
         <li><a href="../about">About</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="../blog">Blog</a></li>
         <li><a href="../malaysia">Kong Malaysia</a></li>
         <li><a href="../australia">Kong Australia</a></li>

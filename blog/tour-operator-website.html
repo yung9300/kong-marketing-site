@@ -102,7 +102,7 @@
       "name": "What is the best website builder for a tour company?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For most small tour companies, a website builder made for tours is the best fit, because availability, booking and payment are built in. Kong has no monthly fee and charges 1.8% per online booking. FareHarbor has no monthly fee either, because your guests pay its booking fee of up to 6%. Bokun starts at $49 a month plus 1.5% and is the stronger choice if you sell mostly through Viator."
+        "text": "For most small tour companies, a website builder made for tours is the best fit, because availability, booking and payment are built in. Kong's Free plan has no monthly fee and charges 1.8% per online booking. FareHarbor has no monthly fee either, because your guests pay its booking fee of up to 6%. Bokun starts at $49 a month plus 1.5% and is the stronger choice if you sell mostly through Viator."
       }
     },
     {
@@ -158,7 +158,7 @@
       "name": "What is the best website builder for tour operators in Malaysia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Start with payment methods, because many Malaysian guests pay by FPX or e-wallet. Kong is based in Kuala Lumpur, has no monthly fee, and connects to Stripe, Xendit and HitPay. If you sell heavily through Viator, compare it with Bokun first."
+        "text": "Start with payment methods, because many Malaysian guests pay by FPX or e-wallet. Kong is based in Kuala Lumpur, is free to start, and connects to Stripe, Airwallex and HitPay. If you sell heavily through Viator, compare it with Bokun first."
       }
     }
   ]
@@ -1274,7 +1274,7 @@ body {
   .pay-math-row > div { padding: 13px 16px; }
   .pay-math-row .pm-case { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
   .pay-math-row .pm-kong, .pay-math-row .pm-stripe { display: flex; align-items: baseline; justify-content: space-between; }
-  .pay-math-row .pm-kong::before { content: 'Kong · Xendit'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--purple); letter-spacing: 0.3px; }
+  .pay-math-row .pm-kong::before { content: 'Kong'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--purple); letter-spacing: 0.3px; }
   .pay-math-row .pm-stripe::before { content: 'Any other · Stripe'; font-family: 'Inter'; font-size: 12px; font-weight: 700; color: var(--ink-60); letter-spacing: 0.3px; }
   .pay-math-row .pm-kong small, .pay-math-row .pm-stripe small { margin-top: 0; }
   .dt-item { grid-template-columns: 1fr; gap: 14px; }
@@ -1471,11 +1471,11 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
         <div class="kong-nav-dd">
           <button type="button" class="kong-nav-dd-trigger" aria-haspopup="true" aria-expanded="false">Products<i class="ti ti-chevron-down" aria-hidden="true"></i></button>
           <div class="kong-nav-dd-menu" role="menu">
-            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
+            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../booking-system" role="menuitem"><i class="ti ti-calendar-event" aria-hidden="true"></i>Booking System</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
             <a href="/ai" role="menuitem"><i class="ti ti-sparkles" aria-hidden="true"></i>AI</a>
           </div>
         </div>
-      <a class="kong-nav-item" href="/#pricing">Pricing</a>
+      <a class="kong-nav-item" href="/pricing">Pricing</a>
       <a class="kong-nav-item" href="../blog">Blog</a>
       <a class="kong-nav-item" href="../about">About</a>
       <a class="kong-nav-item" href="../contact-us">Contact</a>
@@ -1500,10 +1500,10 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
     </div>
       <button class="kong-mobile-acc kong-mobile-acc-products" type="button" aria-expanded="false" aria-controls="kong-mobile-products"><span>Products</span><i class="ti ti-chevron-down kong-mobile-acc-chev" aria-hidden="true"></i></button>
       <div class="kong-mobile-acc-panel" id="kong-mobile-products">
-        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
+        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../booking-system">Booking System</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
         <a class="kong-mobile-item kong-mobile-sub" href="/ai">AI</a>
       </div>
-    <a class="kong-mobile-item" href="/#pricing">Pricing</a>
+    <a class="kong-mobile-item" href="/pricing">Pricing</a>
     <a class="kong-mobile-item" href="../blog">Blog</a>
     <a class="kong-mobile-item" href="../about">About</a>
     <a class="kong-mobile-item" href="../contact-us">Contact</a>
@@ -1603,7 +1603,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 <tr>
 <th scope="row">Most of your bookings come from Viator</th>
 <td data-label="What to pick">Bokun or Rezdy today, not Kong</td>
-<td data-label="Why">Your availability has to stay in step everywhere you sell. Kong connects to GetYourGuide but not to Viator yet.</td>
+<td data-label="Why">Your availability has to stay in step everywhere you sell. Kong's GetYourGuide and Viator connections are still in development.</td>
 </tr>
 <tr>
 <th scope="row">Several activities, staff and vehicles</th>
@@ -1807,7 +1807,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 </tr>
 <tr>
 <th scope="row">Kong</th>
-<td data-label="What's in the figure">No monthly fee, 1.8%</td>
+<td data-label="What's in the figure">Free to start, 1.8%</td>
 <td data-label="You pay">$720</td>
 <td data-label="Your guests pay">Nothing extra</td>
 </tr>
@@ -1853,7 +1853,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 </tr>
 <tr>
 <th scope="row">Keep Wix, add Kong</th>
-<td data-label="What's in the figure">No monthly fee, 1.8%</td>
+<td data-label="What's in the figure">Free to start, 1.8%</td>
 <td data-label="You pay">$1,920</td>
 <td data-label="Your guests pay">Nothing extra</td>
 </tr>
@@ -1915,7 +1915,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 </tr>
 <tr>
 <th scope="row">Kong</th>
-<td data-label="What's in the figure">No monthly fee, 1.8%</td>
+<td data-label="What's in the figure">Free to start, 1.8%</td>
 <td data-label="You pay">$12,000</td>
 <td data-label="Your guests pay">Nothing extra</td>
 </tr>
@@ -2110,7 +2110,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 <tr>
 <th scope="row">Bokun and Rezdy: selling through other sites and agents</th>
 <td data-label="Why it matters">More places to sell your tours</td>
-<td data-label="The detail">Kong connects to GetYourGuide today. Viator and Klook are in development, with no date I can give you</td>
+<td data-label="The detail">Kong's GetYourGuide and Viator connections are in development, with no date I can give you</td>
 </tr>
 <tr>
 <th scope="row">Rezdy and Checkfront: track record</th>
@@ -2131,7 +2131,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 </table></div>
 <p>For a wider look, see our <a href="best-booking-software-malaysia">roundup of the best booking software for tour operators</a>, and our comparisons with <a href="../compare/kong-vs-bokun">Bokun</a>, <a href="../compare/kong-vs-rezdy">Rezdy</a>, <a href="../compare/kong-vs-checkfront">Checkfront</a> and <a href="../compare/kong-vs-fareharbor">FareHarbor</a>.</p>
 <h3>If you run tours in Malaysia</h3>
-<p>Check payment methods before anything else. Many Malaysian guests pay by FPX online banking or an e-wallet, and not every builder or payment provider offers those. Kong connects to Stripe, Xendit and HitPay and its checkout takes FPX and GrabPay alongside cards, Apple Pay and Google Pay.</p>
+<p>Check payment methods before anything else. Many Malaysian guests pay by FPX online banking or an e-wallet, and not every builder or payment provider offers those. Kong connects to Stripe, Airwallex and HitPay and its checkout takes FPX and GrabPay alongside cards, Apple Pay and Google Pay.</p>
 <p>Local developers also charge less than the US prices above: about RM 1,000 to RM 3,500 for a freelancer and RM 3,000 to RM 8,000 for a small agency. For everything else, multiply the dollar figures by about 4.1.</p>
 <h2 id="what-happens-if-you-want-to-leave">What happens if you want to leave</h2>
 <p>Before you build on any platform, ask three questions: do I keep my domain, can I get my bookings and guest details out, and can I take the website with me?</p>
@@ -2208,7 +2208,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 <div class="faq-accordion">
   <details open>
     <summary><h3>What is the best website builder for a tour company?</h3><span class="faq-icon"><i class="ti ti-plus"></i></span></summary>
-    <div class="faq-answer"><p>For most small tour companies, a website builder made for tours is the best fit, because availability, booking and payment are built in. Kong has no monthly fee and charges 1.8% per online booking. FareHarbor has no monthly fee either, because your guests pay its booking fee of up to 6%. Bokun starts at $49 a month plus 1.5% and is the stronger choice if you sell mostly through Viator.</p></div>
+    <div class="faq-answer"><p>For most small tour companies, a website builder made for tours is the best fit, because availability, booking and payment are built in. Kong's Free plan has no monthly fee and charges 1.8% per online booking. FareHarbor has no monthly fee either, because your guests pay its booking fee of up to 6%. Bokun starts at $49 a month plus 1.5% and is the stronger choice if you sell mostly through Viator.</p></div>
   </details>
   <details>
     <summary><h3>Should I use Wix or WordPress for my tour business?</h3><span class="faq-icon"><i class="ti ti-plus"></i></span></summary>
@@ -2236,7 +2236,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
   </details>
   <details>
     <summary><h3>What is the best website builder for tour operators in Malaysia?</h3><span class="faq-icon"><i class="ti ti-plus"></i></span></summary>
-    <div class="faq-answer"><p>Start with payment methods, because many Malaysian guests pay by FPX or e-wallet. Kong is based in Kuala Lumpur, has no monthly fee, and connects to Stripe, Xendit and HitPay. If you sell heavily through Viator, compare it with Bokun first.</p></div>
+    <div class="faq-answer"><p>Start with payment methods, because many Malaysian guests pay by FPX or e-wallet. Kong is based in Kuala Lumpur, is free to start, and connects to Stripe, Airwallex and HitPay. If you sell heavily through Viator, compare it with Bokun first.</p></div>
   </details>
 </div>
 <h2 id="where-these-prices-come-from">Where these prices come from</h2>
@@ -2248,7 +2248,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
 
     <div class="post-cta">
       <h2>Ready to build yours?</h2>
-      <p>No monthly fee. 1.8% per online booking, paid by you, your guests, or split.</p>
+      <p>Free to start. 1.8% per online booking, paid by you, your guests, or split.</p>
       <div class="post-cta-actions">
         <a class="post-cta-primary" href="https://app.bookwithkong.com" target="_blank" rel="noopener">
           Get started free <i class="ti ti-arrow-right"></i>
@@ -2305,6 +2305,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
       <h4>Products</h4>
       <ul>
         <li><a href="../website-builder">Website Builder</a></li>
+        <li><a href="../booking-system">Booking System</a></li>
         <li><a href="../live-chat">Live Chat &amp; AI Chatbot</a></li>
         <li><a href="../booking-widget-for-website">Website Booking Widget</a></li>
         <li><a href="../class-booking-system">Class Booking System</a></li>
@@ -2315,7 +2316,7 @@ mark.todo{ background: #FFF1B8; color: #5a3d00; padding: 1px 6px; border-radius:
       <h4>Company</h4>
       <ul>
         <li><a href="../about">About</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="../blog">Blog</a></li>
         <li><a href="../malaysia">Kong Malaysia</a></li>
         <li><a href="../australia">Kong Australia</a></li>

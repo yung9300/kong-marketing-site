@@ -186,15 +186,15 @@
       "name": "Is Kong cheaper than Bokun?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For most Malaysian operators, yes — meaningfully so. Kong has no monthly subscription, no setup fees, and currently no fees on OTA bookings. Bokun charges RM 199–2,026/month plus 1–1.5% on non-Viator bookings. On platform fees alone, Kong is cheaper than Bokun for every operator profile we've modeled. The single exception: operators heavily dependent on Viator for distribution. Bokun's 0% Viator fee plus Viator workflow on a single platform is a real Viator-specific advantage, and Kong doesn't yet have Viator integration. For those operators, Bokun is the right choice — not because Bokun is cheaper overall, but because Kong can't yet handle the Viator workflow."
+        "text": "For most Malaysian operators, yes — meaningfully so. Kong's Free plan has no monthly subscription and no setup fees. Bokun charges RM 199–2,026/month plus 1–1.5% on non-Viator bookings. On platform fees alone, Kong is cheaper than Bokun for every operator profile we've modeled. The single exception: operators heavily dependent on Viator for distribution. Bokun's 0% Viator fee plus Viator workflow on a single platform is a real Viator-specific advantage, and Kong doesn't yet have Viator integration. For those operators, Bokun is the right choice — not because Bokun is cheaper overall, but because Kong can't yet handle the Viator workflow."
       }
     },
     {
       "@type": "Question",
-      "name": "Can Bokun accept Touch 'n Go, ShopeePay, or Boost?",
+      "name": "Can Bokun accept Touch 'n Go or ShopeePay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Bokun uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, Boost, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe and Xendit; the Xendit option supports the full Malaysian payment method stack."
+        "text": "No. Bokun uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe, Airwallex and HitPay, which between them support the full Malaysian payment method stack."
       }
     },
     {
@@ -202,7 +202,7 @@
       "name": "Does Kong have OTA distribution?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, partially. Kong recently shipped GetYourGuide integration, which is the first major OTA Kong connects to. Viator and additional OTAs are in development. Bokun has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator specifically or on being on three or more OTAs immediately, Bokun is the right choice today. If GetYourGuide is your primary OTA channel — or you don't yet rely heavily on OTAs — Kong is a genuine option now."
+        "text": "Yes, partially. Kong's GetYourGuide and Viator integrations are in development and not live yet. Viator and additional OTAs are in development. Bokun has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator specifically or on being on three or more OTAs immediately, Bokun is the right choice today. If you don't yet rely heavily on OTAs, Kong is a genuine option now."
       }
     },
     {
@@ -218,7 +218,7 @@
       "name": "Can I use Kong if I'm not based in Malaysia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no booking caps, founder-led support, structural independence from Tripadvisor, included digital waivers, and OTA integrations all apply regardless of where you're based. This comparison leans Malaysian in some places (the local payment method support, the Xendit-on-Stripe processing math), but Bokun's core structural concern — being owned by Tripadvisor, who also owns Viator — affects Bokun operators globally. Outside Malaysia, the Xendit-specific cost advantage shrinks (since Kong on Stripe processes international cards at similar rates to Bokun), but the strategic concerns about Tripadvisor ownership and Kong's no-monthly-fee pricing model still apply."
+        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no booking caps, founder-led support, structural independence from Tripadvisor, included digital waivers all apply regardless of where you're based. This comparison leans Malaysian in some places (the local payment method support, the local-gateway versus Stripe processing math), but Bokun's core structural concern — being owned by Tripadvisor, who also owns Viator — affects Bokun operators globally. Outside Malaysia, the local-gateway cost advantage shrinks (since Kong on Stripe processes international cards at similar rates to Bokun), but the strategic concerns about Tripadvisor ownership and Kong's no-monthly-fee pricing model still apply."
       }
     },
     {
@@ -350,11 +350,11 @@
         <div class="kong-nav-dd">
           <button type="button" class="kong-nav-dd-trigger" aria-haspopup="true" aria-expanded="false">Products<i class="ti ti-chevron-down" aria-hidden="true"></i></button>
           <div class="kong-nav-dd-menu" role="menu">
-            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
+            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../booking-system" role="menuitem"><i class="ti ti-calendar-event" aria-hidden="true"></i>Booking System</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
             <a href="/ai" role="menuitem"><i class="ti ti-sparkles" aria-hidden="true"></i>AI</a>
           </div>
         </div>
-      <a class="kong-nav-item" href="/#pricing">Pricing</a>
+      <a class="kong-nav-item" href="/pricing">Pricing</a>
       <a class="kong-nav-item" href="../blog">Blog</a>
       <a class="kong-nav-item" href="../about">About</a>
       <a class="kong-nav-item" href="../contact-us">Contact</a>
@@ -379,10 +379,10 @@
     </div>
       <button class="kong-mobile-acc kong-mobile-acc-products" type="button" aria-expanded="false" aria-controls="kong-mobile-products"><span>Products</span><i class="ti ti-chevron-down kong-mobile-acc-chev" aria-hidden="true"></i></button>
       <div class="kong-mobile-acc-panel" id="kong-mobile-products">
-        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
+        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../booking-system">Booking System</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
         <a class="kong-mobile-item kong-mobile-sub" href="/ai">AI</a>
       </div>
-    <a class="kong-mobile-item" href="/#pricing">Pricing</a>
+    <a class="kong-mobile-item" href="/pricing">Pricing</a>
     <a class="kong-mobile-item" href="../blog">Blog</a>
     <a class="kong-mobile-item" href="../about">About</a>
     <a class="kong-mobile-item" href="../contact-us">Contact</a>
@@ -423,13 +423,13 @@
   <article class="post-body">
 
     <!-- Opening verdict -->
-    <p class="lead">Here's the honest answer up front: <strong>Bokun is the better choice if Viator drives most of your bookings.</strong> <strong>Kong is the better choice for almost everyone else</strong> — particularly Malaysian operators, operators trying to reduce OTA dependency, and operators who'd benefit from the no-monthly-fee pricing model. Kong handles international guests just as well as Bokun does; Malaysian operators get an additional advantage through Kong's Xendit option.</p>
+    <p class="lead">Here's the honest answer up front: <strong>Bokun is the better choice if Viator drives most of your bookings.</strong> <strong>Kong is the better choice for almost everyone else</strong> — particularly Malaysian operators, operators trying to reduce OTA dependency, and operators who'd benefit from the no-monthly-fee pricing model. Kong handles international guests just as well as Bokun does; Malaysian operators get an additional advantage through Kong's local gateways.</p>
 
     <p>I spent six years at Rezdy, Checkfront, and Regiondo before co-founding Kong. I'm not neutral about this comparison, but I'll be honest about where Bokun wins — anything less would be useless to you as a buyer.</p>
 
     <!-- Non-Malaysian operator callout -->
     <div class="intl-callout">
-      <p><strong>For operators outside Malaysia:</strong> Kong serves operators globally. This comparison leans Malaysian where Kong's Xendit option and local payment methods matter most, but the bigger point — Bokun is owned by Tripadvisor, who also owns Viator, your largest distribution competitor — applies everywhere. Outside Malaysia, the payment processing advantage shrinks; everything else still holds.</p>
+      <p><strong>For operators outside Malaysia:</strong> Kong serves operators globally. This comparison leans Malaysian where Kong's local payment methods matter most, but the bigger point — Bokun is owned by Tripadvisor, who also owns Viator, your largest distribution competitor — applies everywhere. Outside Malaysia, the payment processing advantage shrinks; everything else still holds.</p>
     </div>
 
     <!-- TL;DR by operator type -->
@@ -451,7 +451,7 @@
           <li>You're trying to reduce dependency on OTA-owned platforms</li>
           <li>You don't yet have a website (Kong's website builder is included)</li>
           <li>You want founder-led support in Southeast Asian business hours</li>
-          <li>You take Malaysian payments — FPX, Touch 'n Go, GrabPay, ShopeePay, Boost, DuitNow QR (Bokun on Stripe can't accept several of these)</li>
+          <li>You take Malaysian payments — FPX, Touch 'n Go, GrabPay, ShopeePay, DuitNow QR (Bokun on Stripe can't accept several of these)</li>
           <li>Your booking volume is under RM 100,000/month and you'd benefit from Kong's no-monthly-fee pricing model</li>
         </ul>
       </div>
@@ -471,9 +471,9 @@
         <tbody>
           <tr><th scope="row">Subscription</th><td data-label="Bokun">RM 199–2,026/month across three tiers</td><td class="col-kong win" data-label="Kong">No monthly fee</td></tr>
           <tr><th scope="row">Booking fee model</th><td data-label="Bokun">1.0%–1.5% (0% on Viator)</td><td class="col-kong" data-label="Kong">1.8%, paid by guest at checkout or absorbed by you</td></tr>
-          <tr><th scope="row">Payment gateway choice</th><td data-label="Bokun">Stripe (default)</td><td class="col-kong win" data-label="Kong">Stripe <strong>or</strong> Xendit (operator picks)</td></tr>
-          <tr><th scope="row">Touch 'n Go / ShopeePay / Boost / DuitNow QR</th><td data-label="Bokun">Not supported</td><td class="col-kong win" data-label="Kong">Supported via Xendit</td></tr>
-          <tr><th scope="row">OTA distribution</th><td data-label="Bokun">Viator (deepest), GetYourGuide, Klook, and others</td><td class="col-kong" data-label="Kong">GetYourGuide (recently shipped); Viator and additional OTAs in development</td></tr>
+          <tr><th scope="row">Payment gateway choice</th><td data-label="Bokun">Stripe (default)</td><td class="col-kong win" data-label="Kong">Stripe, Airwallex <strong>or</strong> HitPay (operator picks)</td></tr>
+          <tr><th scope="row">Touch 'n Go / ShopeePay / DuitNow QR</th><td data-label="Bokun">Not supported</td><td class="col-kong win" data-label="Kong">Supported via HitPay or Airwallex</td></tr>
+          <tr><th scope="row">OTA distribution</th><td data-label="Bokun">Viator (deepest), GetYourGuide, Klook, and others</td><td class="col-kong" data-label="Kong">GetYourGuide and Viator in development</td></tr>
           <tr><th scope="row">Reseller marketplace</th><td data-label="Bokun">27,000+ partners</td><td class="col-kong" data-label="Kong">Small, growing</td></tr>
           <tr><th scope="row">Website builder</th><td data-label="Bokun">Included on TripAdvisor-owned infrastructure</td><td class="col-kong win" data-label="Kong">Included, operator retains URL control</td></tr>
           <tr><th scope="row">Mobile app</th><td data-label="Bokun">Limited (check-in features lacking per reviews)</td><td class="col-kong win" data-label="Kong">Yes</td></tr>
@@ -526,14 +526,14 @@
         </thead>
         <tbody>
           <tr><th scope="row">Online direct (Kong-hosted website, embedded widget)</th><td>No monthly fee</td><td>1.8%, paid by guest at checkout or absorbed by you</td></tr>
-          <tr><th scope="row">OTA bookings (GetYourGuide today, more in development)</th><td>Free</td><td>Currently no Kong fee — see note below</td></tr>
+          <tr><th scope="row">OTA bookings (GetYourGuide and Viator)</th><td>Not available yet</td><td>In development — see note below</td></tr>
           <tr><th scope="row">Walk-ins, phone bookings, off-platform sales</th><td>Free</td><td>Not applicable — handled outside Kong</td></tr>
         </tbody>
       </table>
     </div>
-    <p>No tiers, no monthly subscription, no setup fee, no contract, no booking caps.</p>
-    <p><strong>One honest note on OTA bookings:</strong> Kong currently doesn't charge an additional booking fee on bookings that come through OTA integrations (the OTA takes its own commission, and Kong doesn't add to it). This is genuinely the current state of the product — Kong's leadership hasn't finalized a long-term OTA fee structure and may introduce one in future. For now, operators who use Kong's OTA integrations pay the OTA's commission and nothing additional to Kong.</p>
-    <p>For comparison, Bokun charges 1–1.5% on most OTA bookings (0% specifically on Viator). So for operators whose primary OTAs are GetYourGuide, Klook, or others outside Viator, Kong's current no-OTA-fee position is a real cost advantage — though one worth noting may change.</p>
+    <p>The Free plan has no monthly subscription, no setup fee, no contract and no booking caps.</p>
+    <p><strong>One honest note on OTA bookings:</strong> Kong's GetYourGuide and Viator integrations are still in development. The fee for OTA bookings will be confirmed when they launch. Until then, your OTA listings run outside Kong and you pay the OTA's own commission as usual.</p>
+    <p>For comparison, Bokun charges 1–1.5% on most OTA bookings (0% specifically on Viator).</p>
     <p>The 1.8% fee applies only to bookings that flow through Kong's online checkout. It does not apply to walk-ins, phone bookings, or any sales handled outside Kong's platform. The Kong figures on this page assume your guest pays the 1.8%. If you choose to absorb it, that amount is your cost instead.</p>
 
     <h3>Worked scenarios at real operator volumes</h3>
@@ -549,7 +549,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 199</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 2,000)</th><td>1.5% × RM 2,000 = RM 30 (operator)</td><td class="col-kong">1.8% × RM 2,000 = RM 36 (paid by guest)</td></tr>
-          <tr><th scope="row">Fee on GetYourGuide booking (RM 500)</th><td>1.5% × RM 500 = RM 7.50 (operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on GetYourGuide booking (RM 500)</th><td>1.5% × RM 500 = RM 7.50 (operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on walk-in (RM 2,500)</th><td>RM 0 — outside Bokun</td><td class="col-kong">RM 0 — outside Kong</td></tr>
           <tr><th scope="row">Total monthly cost to operator</th><td><strong>RM 236.50</strong></td><td class="col-kong"><strong>RM 0</strong></td></tr>
           <tr><th scope="row">Who pays</th><td>Operator</td><td class="col-kong">Guests pay RM 36 spread across online bookings</td></tr>
@@ -558,7 +558,7 @@
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
     <p>Kong is decisively cheaper for the operator at this volume. The RM 236.50 Bokun cost doesn't move with whether bookings happen — it lands the same in a slow month as a busy one.</p>
-    <p>Also worth noting: Bokun's Stripe-only payment processing means this operator's guests cannot pay with Touch 'n Go, ShopeePay, Boost, or DuitNow QR — they're limited to FPX, GrabPay, and card payments. Kong's Xendit option supports the full local payment stack. For a Malaysian operator at this scale, that conversion difference likely matters more than the subscription cost.</p>
+    <p>Also worth noting: Bokun's Stripe-only payment processing means this operator's guests cannot pay with Touch 'n Go, ShopeePay, or DuitNow QR — they're limited to FPX, GrabPay, and card payments. Kong's HitPay and Airwallex options support the full local payment stack. For a Malaysian operator at this scale, that conversion difference likely matters more than the subscription cost.</p>
 
     <h4>Scenario B: Mid-size operator, diversified channels</h4>
     <p>An established operator running multiple tour products, RM 50,000/month in total revenue. Channel mix: 30% walk-in/in-person (RM 15,000), 45% online direct via their website (RM 22,500), 25% OTA distribution — split between GetYourGuide and Viator (RM 12,500). Assuming the RM 12,500 OTA is split RM 6,000 Viator + RM 6,500 GetYourGuide:</p>
@@ -570,7 +570,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 199</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 22,500)</th><td>1.5% × RM 22,500 = RM 337.50 (operator)</td><td class="col-kong">1.8% × RM 22,500 = RM 405 (paid by guests)</td></tr>
-          <tr><th scope="row">Fee on GetYourGuide bookings (RM 6,500)</th><td>1.5% × RM 6,500 = RM 97.50 (operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on GetYourGuide bookings (RM 6,500)</th><td>1.5% × RM 6,500 = RM 97.50 (operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on Viator bookings (RM 6,000)</th><td>0% — Bokun's Viator advantage</td><td class="col-kong">Not applicable — Kong doesn't yet have Viator integration, so these bookings can't flow through Kong at all</td></tr>
           <tr><th scope="row">Fee on walk-in (RM 15,000)</th><td>RM 0 — outside Bokun</td><td class="col-kong">RM 0 — outside Kong</td></tr>
           <tr><th scope="row">Total monthly cost to operator</th><td><strong>RM 634</strong></td><td class="col-kong"><strong>RM 0</strong> (on the bookings Kong can process)</td></tr>
@@ -579,9 +579,9 @@
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
-    <p>At this volume, the operator pays Bokun RM 634/month from their own cash flow; on Kong, with the fee passed to guests, the operator pays nothing and guests pay RM 405 across the online direct bookings. Kong's no-OTA-fee position on GetYourGuide saves the operator another RM 97.50/month vs Bokun.</p>
+    <p>At this volume, the operator pays Bokun RM 634/month from their own cash flow; on Kong, with the fee passed to guests, the operator pays nothing and guests pay RM 405 across the online direct bookings.</p>
     <p>The Viator caveat is the real consideration for this operator: 12% of their revenue (RM 6,000/month) currently can't flow through Kong because Kong's Viator integration isn't shipped yet. That operator would either route Viator bookings through a separate Bokun account, or accept losing that distribution channel for now, or wait for Kong's Viator integration to ship.</p>
-    <p>The payment gateway difference also matters: this operator's local FPX and e-wallet bookings flow through Stripe on Bokun at 3% + RM 1 per transaction, vs. RM 1.20 flat per FPX transaction on Kong-with-Xendit. On hundreds of transactions per month, that's a meaningful additional cost gap on top of the platform fee comparison.</p>
+    <p>The payment gateway difference also matters: this operator's local FPX and e-wallet bookings flow through Stripe on Bokun at 3% + RM 1 per transaction, vs. RM 2.50 flat per FPX transaction on Kong with HitPay. On hundreds of transactions per month, that's a meaningful additional cost gap on top of the platform fee comparison.</p>
 
     <h4>Scenario C: Tourist-heavy operator, Viator-driven</h4>
     <p>A larger operator dependent on Viator for inbound tourism, RM 100,000/month in total revenue. Channel mix: 10% walk-in (RM 10,000), 30% online direct (RM 30,000), 60% OTA — heavily Viator with some GetYourGuide (RM 60,000). Assuming the RM 60,000 OTA is RM 50,000 Viator + RM 10,000 GetYourGuide:</p>
@@ -593,7 +593,7 @@
         <tbody>
           <tr><th scope="row">Monthly subscription</th><td>RM 199</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Fee on online direct (RM 30,000)</th><td>1.5% × RM 30,000 = RM 450 (operator)</td><td class="col-kong">1.8% × RM 30,000 = RM 540 (paid by guests)</td></tr>
-          <tr><th scope="row">Fee on GetYourGuide bookings (RM 10,000)</th><td>1.5% × RM 10,000 = RM 150 (operator)</td><td class="col-kong">RM 0 — Kong currently doesn't charge for OTA bookings</td></tr>
+          <tr><th scope="row">Fee on GetYourGuide bookings (RM 10,000)</th><td>1.5% × RM 10,000 = RM 150 (operator)</td><td class="col-kong">Not through Kong yet (in development)</td></tr>
           <tr><th scope="row">Fee on Viator bookings (RM 50,000)</th><td>0% — Bokun's Viator advantage</td><td class="col-kong">Not applicable — Kong doesn't yet have Viator integration, so these bookings can't flow through Kong at all</td></tr>
           <tr><th scope="row">Fee on walk-in (RM 10,000)</th><td>RM 0</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Total monthly cost on platform fees</th><td><strong>RM 799</strong></td><td class="col-kong"><strong>RM 0</strong> (on the bookings Kong can process)</td></tr>
@@ -605,7 +605,7 @@
     <p>The picture here is more nuanced than the numbers alone suggest. On platform fees for the bookings each platform actually handles, Kong is cheaper — but Kong can't handle Viator at all today, which is the core 60% of this operator's distribution. For an operator at this scale and channel mix, the practical answer is:</p>
     <ul>
       <li><strong>Choose Bokun</strong> if Viator is essential to operations today and you want everything on one platform</li>
-      <li><strong>Choose Kong + Bokun in parallel</strong> if you want Kong for online direct and GetYourGuide (where the cost savings are real) and use Bokun specifically for Viator distribution</li>
+      <li><strong>Choose Kong + Bokun in parallel</strong> if you want Kong for online direct (where the cost savings are real) and use Bokun for OTA distribution</li>
       <li><strong>Wait for Kong's Viator integration</strong> if you can defer the decision</li>
     </ul>
     <p>This is the operator profile where Bokun's Viator advantage is genuinely worth choosing — not because Bokun is cheaper on the bookings both platforms can handle (it isn't), but because Kong's Viator integration isn't yet shipped.</p>
@@ -618,7 +618,7 @@
         </thead>
         <tbody>
           <tr><th scope="row">Scenario A (small, mostly local, light OTA)</th><td>RM 236.50</td><td class="col-kong">RM 0</td><td><strong>Kong</strong> clearly cheaper</td></tr>
-          <tr><th scope="row">Scenario B (mid, mixed channels)</th><td>RM 634</td><td class="col-kong">RM 0</td><td><strong>Kong</strong> clearly cheaper on platform fees, with caveat that Viator can't flow through Kong today</td></tr>
+          <tr><th scope="row">Scenario B (mid, mixed channels)</th><td>RM 634</td><td class="col-kong">RM 0</td><td><strong>Kong</strong> clearly cheaper on platform fees, with caveat that OTA bookings can't flow through Kong today</td></tr>
           <tr><th scope="row">Scenario C (large, Viator-driven)</th><td>RM 799</td><td class="col-kong">RM 0 on platform fees</td><td><strong>Bokun</strong> for Viator workflow today, or split workflow</td></tr>
         </tbody>
       </table>
@@ -653,8 +653,8 @@
           <tr><th scope="col">Bokun's advantage</th><th scope="col">Why it matters</th><th scope="col">The honest detail</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Viator integration depth and 0% Viator fee</th><td data-label="Why it matters">Two-way data sync, zero booking fees on Viator reservations</td><td data-label="The honest detail">The Viator advantage is real — both the depth (years of refinement) and the cost (0% fee). Kong recently shipped GetYourGuide but hasn't shipped Viator yet. For operators where Viator drives most inbound bookings, this is the single most important Bokun advantage.</td></tr>
-          <tr><th scope="row">Broader OTA breadth shipped today</th><td data-label="Why it matters">Viator, GetYourGuide, Klook, and a long list of regional OTAs</td><td data-label="The honest detail">Kong recently shipped GetYourGuide. Bokun has a wider OTA portfolio refined over years. If you need to be on three or more OTAs immediately, Bokun's portfolio is meaningfully broader.</td></tr>
+          <tr><th scope="row">Viator integration depth and 0% Viator fee</th><td data-label="Why it matters">Two-way data sync, zero booking fees on Viator reservations</td><td data-label="The honest detail">The Viator advantage is real — both the depth (years of refinement) and the cost (0% fee). Kong hasn't shipped GetYourGuide or Viator yet. For operators where Viator drives most inbound bookings, this is the single most important Bokun advantage.</td></tr>
+          <tr><th scope="row">Broader OTA breadth shipped today</th><td data-label="Why it matters">Viator, GetYourGuide, Klook, and a long list of regional OTAs</td><td data-label="The honest detail">Kong's GetYourGuide integration is in development. Bokun has a wider OTA portfolio refined over years. If you need to be on three or more OTAs immediately, Bokun's portfolio is meaningfully broader.</td></tr>
           <tr><th scope="row">Reseller marketplace scale</th><td data-label="Why it matters">27,000+ partner connections in their B2B network</td><td data-label="The honest detail">Most won't be relevant to any specific operator, but for operators whose growth strategy depends on B2B distribution, the network is meaningfully larger than Kong's.</td></tr>
           <tr><th scope="row">Platform maturity</th><td data-label="Why it matters">10+ years operating, millions of bookings processed, edge cases documented</td><td data-label="The honest detail">Kong is new (founded 2025) and hasn't been through the same volume of edge cases. Operators who weight platform maturity heavily are choosing Bokun honestly.</td></tr>
           <tr><th scope="row">Onboarding support</th><td data-label="Why it matters">Dedicated setup person walks new operators through configuration</td><td data-label="The honest detail">Multiple Capterra and G2 reviewers specifically praise Bokun's onboarding. Kong's onboarding is faster (under a day typical) but more self-serve.</td></tr>
@@ -676,8 +676,7 @@
         <tbody>
           <tr><th scope="row">Independent from OTAs</th><td data-label="Why it matters">No parent company that owns Viator, Booking.com, or any other OTA</td><td data-label="The honest detail">Kong's incentives are aligned with operator success on direct bookings, not OTA flow. Bokun is owned by Tripadvisor (which owns Viator).</td></tr>
           <tr><th scope="row">No monthly fee, pricing that scales with revenue</th><td data-label="Why it matters">Zero operator cost when bookings are slow, small fee only when bookings happen</td><td data-label="The honest detail">Bokun's RM 199–RM 2,026/month subscription doesn't move with bookings. In low season or shock-prone periods (which are most tour operators' reality), Kong's variable model is structurally aligned with cash flow.</td></tr>
-          <tr><th scope="row">Currently no fee on OTA bookings</th><td data-label="Why it matters">Bookings through Kong's GetYourGuide integration (and future OTAs) currently carry no additional Kong fee — only the OTA's own commission</td><td data-label="The honest detail">Kong's leadership hasn't finalized a long-term OTA fee structure and may introduce one in future. For now, this is a real cost advantage over Bokun's 1.5% on non-Viator OTA bookings.</td></tr>
-          <tr><th scope="row">Choice of payment gateway</th><td data-label="Why it matters">Operators pick Stripe OR Xendit at setup based on their booking mix</td><td data-label="The honest detail">Bokun is Stripe-only. Kong's Xendit option unlocks FPX at RM 1.20 flat (vs Stripe's 3% + RM 1) and accepts Touch 'n Go, ShopeePay, Boost, and DuitNow QR — payment methods Stripe Malaysia doesn't support at all.</td></tr>
+          <tr><th scope="row">Choice of payment gateway</th><td data-label="Why it matters">Operators pick Stripe, Airwallex or HitPay at setup based on their booking mix</td><td data-label="The honest detail">Bokun is Stripe-only. Kong with HitPay takes FPX at RM 2.50 flat (vs Stripe's 3% + RM 1) and accepts Touch 'n Go, ShopeePay, and DuitNow QR — payment methods Stripe Malaysia doesn't support at all.</td></tr>
           <tr><th scope="row">Built for Southeast Asian operators</th><td data-label="Why it matters">Founder team based in Malaysia, product designed for local market dynamics</td><td data-label="The honest detail">Bokun is built for global tour operators with Viator-distributed inventory. Different ICP, different design assumptions.</td></tr>
         </tbody>
       </table>
@@ -701,11 +700,11 @@
     <h2 id="payments">Payment processing — where the math gets striking</h2>
     <p>This section is the deepest cost difference between Bokun and Kong for Malaysian operators specifically. It deserves its own treatment because the numbers are striking enough that they often change which platform wins on cost overall.</p>
     <p><strong>Bokun uses Stripe for payment processing.</strong> Stripe is a genuinely excellent payment infrastructure company — reliable, brand-recognized at checkout, well-built for cross-border card transactions. For operators serving primarily international tourists paying with foreign cards, Stripe is a sensible default and the Stripe brand at checkout carries real trust signal.</p>
-    <p>But Stripe Malaysia has structural limitations. Its product only supports FPX, GrabPay, and card payments. <strong>Touch 'n Go (the country's most widely-used e-wallet), ShopeePay, Boost, DuitNow QR, and Malaysian BNPL are not available through Stripe's Malaysia offering.</strong> And Stripe Malaysia charges a flat 3% + RM 1 per transaction across every payment method — including FPX bank transfers that are structurally much cheaper to process than card payments. International cards add another 1.5% on top.</p>
-    <p><strong>Kong supports both Stripe AND Xendit.</strong> Operators choose which gateway to use at setup based on their actual booking mix:</p>
+    <p>But Stripe Malaysia has structural limitations. Its product only supports FPX, GrabPay, and card payments. <strong>Touch 'n Go (the country's most widely-used e-wallet), ShopeePay, DuitNow QR, and Malaysian BNPL are not available through Stripe's Malaysia offering.</strong> And Stripe Malaysia charges a flat 3% + RM 1 per transaction across every payment method — including FPX bank transfers that are structurally much cheaper to process than card payments. International cards add another 1.5% on top.</p>
+    <p><strong>Kong supports Stripe, Airwallex and HitPay.</strong> Operators choose which gateway to use at setup based on their actual booking mix:</p>
     <ul>
       <li><strong>Pick Stripe if:</strong> your bookings are mostly international tourists paying with foreign cards.</li>
-      <li><strong>Pick Xendit if:</strong> your bookings are mostly Malaysian guests, you want to accept Touch 'n Go / ShopeePay / Boost / DuitNow QR, and you want payment processing priced per method rather than card economics applied to everything.</li>
+      <li><strong>Pick HitPay or Airwallex if:</strong> your bookings are mostly Malaysian guests, you want to accept Touch 'n Go / ShopeePay / DuitNow QR, and you want payment processing priced per method rather than card economics applied to everything.</li>
     </ul>
     <p>Bokun doesn't offer this choice. Bokun operators are on Stripe regardless of their booking mix.</p>
 
@@ -713,44 +712,43 @@
     <div class="table-wrap">
       <table class="cmp numeric">
         <thead>
-          <tr><th scope="col">Payment method</th><th scope="col">Bokun (Stripe Malaysia)</th><th scope="col" class="col-kong">Kong (with Xendit option)</th></tr>
+          <tr><th scope="col">Payment method</th><th scope="col">Bokun (Stripe Malaysia)</th><th scope="col" class="col-kong">Kong (with HitPay or Airwallex)</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">FPX (online banking)</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — <strong>RM 1.20 flat</strong></td></tr>
-          <tr><th scope="row">Local credit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 2.00%</td></tr>
-          <tr><th scope="row">Local debit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.20%</td></tr>
-          <tr><th scope="row">GrabPay</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — ~1.0%–1.7%</td></tr>
-          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Boost</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
+          <tr><th scope="row">FPX (online banking)</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — RM 2.50 flat</td></tr>
+          <tr><th scope="row">Local credit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">Local debit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">GrabPay</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 2%</td></tr>
+          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.9%</td></tr>
+          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 2.2%</td></tr>
+          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.2%</td></tr>
+          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes</td></tr>
           <tr><th scope="row">International cards</th><td>Yes — 3% + RM 1 + 1.5% surcharge</td><td class="col-kong">Yes (varies by method)</td></tr>
         </tbody>
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
-    <p class="table-foot">Source: <a href="https://help.xendit.co/hc/en-us/articles/360039086452-What-are-the-pricing-for-Xendit-products" target="_blank" rel="noopener noreferrer">Xendit Malaysia pricing</a>, Stripe Malaysia published rates.</p>
+    <p class="table-foot">Source: <a href="https://hitpayapp.com/my/pricing" target="_blank" rel="noopener noreferrer">HitPay Malaysia pricing</a> (checked December 2026), Stripe Malaysia published rates.</p>
 
     <h3>The math at a single booking</h3>
     <div class="table-wrap">
       <table class="cmp numeric">
         <thead>
-          <tr><th scope="col">Booking amount</th><th scope="col">Payment method</th><th scope="col">Bokun (Stripe) cost</th><th scope="col" class="col-kong">Kong (Xendit) cost</th><th scope="col">Savings per booking</th></tr>
+          <tr><th scope="col">Booking amount</th><th scope="col">Payment method</th><th scope="col">Bokun (Stripe) cost</th><th scope="col" class="col-kong">Kong (HitPay) cost</th><th scope="col">Savings per booking</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">RM 500</th><td>FPX</td><td>RM 16 (3% + RM 1)</td><td class="col-kong">RM 1.20 flat</td><td><strong>RM 14.80</strong></td></tr>
-          <tr><th scope="row">RM 1,000</th><td>FPX</td><td>RM 31 (3% + RM 1)</td><td class="col-kong">RM 1.20 flat</td><td><strong>RM 29.80</strong></td></tr>
-          <tr><th scope="row">RM 2,500</th><td>FPX</td><td>RM 76 (3% + RM 1)</td><td class="col-kong">RM 1.20 flat</td><td><strong>RM 74.80</strong></td></tr>
-          <tr><th scope="row">RM 500</th><td>Touch 'n Go</td><td>Cannot be processed</td><td class="col-kong">RM 5–8.50 (1.0–1.7%)</td><td><strong>Bookings completed vs lost</strong></td></tr>
+          <tr><th scope="row">RM 500</th><td>FPX</td><td>RM 16 (3% + RM 1)</td><td class="col-kong">RM 2.50 flat</td><td>RM 13.50</td></tr>
+          <tr><th scope="row">RM 1,000</th><td>FPX</td><td>RM 31 (3% + RM 1)</td><td class="col-kong">RM 2.50 flat</td><td>RM 28.50</td></tr>
+          <tr><th scope="row">RM 2,500</th><td>FPX</td><td>RM 76 (3% + RM 1)</td><td class="col-kong">RM 2.50 flat</td><td>RM 73.50</td></tr>
+          <tr><th scope="row">RM 500</th><td>Touch 'n Go</td><td>Cannot be processed</td><td class="col-kong">RM 9.50 (1.9%)</td><td><strong>Bookings completed vs lost</strong></td></tr>
         </tbody>
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
-    <p>That's not a marginal difference — it's an order of magnitude on per-transaction processing costs, plus the conversion difference from accepting payment methods Stripe cannot.</p>
+    <p>That's not a marginal difference — it's several times lower on per-transaction FPX costs, plus the conversion difference from accepting payment methods Stripe cannot.</p>
     <p>FPX is the single most popular online payment method in Malaysia. Per Bank Negara's 2024 Annual Report, FPX processes tens of millions of transactions annually and remains the most widely-used e-payment mode in the country.</p>
-    <p><strong>The honest counter:</strong> if your guests are mostly Western tourists paying with international Visa or Mastercard from abroad, the Xendit cost advantage shrinks meaningfully. Kong with Stripe processes those bookings at the same rate Bokun does — so Kong still works fine for international-tourist operators, you just don't get the extra payment-processing savings that Malaysian guest payments unlock. Many Kong operators serve heavily international audiences and run on Stripe successfully. The Xendit option is a bonus for operators with local booking volume; it's not a requirement for choosing Kong.</p>
-    <p>For Malaysian operators serving Malaysian guests, Kong is materially cheaper to process bookings on than Bokun — not because Kong negotiated better rates, but because Kong offers Xendit as a payment gateway and Bokun doesn't. The choice is the differentiator.</p>
+    <p><strong>The honest counter:</strong> if your guests are mostly Western tourists paying with international Visa or Mastercard from abroad, the local-payment cost advantage shrinks meaningfully. Kong with Stripe processes those bookings at the same rate Bokun does — so Kong still works fine for international-tourist operators, you just don't get the extra payment-processing savings that Malaysian guest payments unlock. Many Kong operators serve heavily international audiences and run on Stripe successfully. The local gateways are a bonus for operators with local booking volume; it's not a requirement for choosing Kong.</p>
+    <p>For Malaysian operators serving Malaysian guests, Kong is materially cheaper to process bookings on than Bokun — not because Kong negotiated better rates, but because Kong offers local payment gateways (HitPay and Airwallex) and Bokun doesn't. The choice is the differentiator.</p>
 
     <!-- Decision tree -->
     <h2 id="decision">The honest decision tree</h2>
@@ -760,12 +758,11 @@
           <tr><th scope="col">Your situation</th><th scope="col">Choose</th><th scope="col">Why</th></tr>
         </thead>
         <tbody>
-          <tr class="kong-row"><th scope="row">New or growing Malaysian operator under RM 50,000/month</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">No monthly fee saves real money at this scale, Xendit unlocks payment methods Bokun can't accept, website builder included</td></tr>
+          <tr class="kong-row"><th scope="row">New or growing Malaysian operator under RM 50,000/month</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">No monthly fee saves real money at this scale, HitPay and Airwallex unlock payment methods Bokun can't accept, website builder included</td></tr>
           <tr class="kong-row"><th scope="row">Mid-to-large Malaysian operator with mostly local guests</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">Payment processing advantage compounds at higher volumes; structural FPX and e-wallet cost gap pays for itself</td></tr>
           <tr><th scope="row">Operator dependent on Viator for most bookings</th><td class="choose" data-label="Choose"><span class="pick">Bokun</span></td><td data-label="Why">Kong doesn't yet have Viator integration. Bokun has deep Viator integration plus 0% Viator fees. For Viator-driven operators, Bokun is the right choice today</td></tr>
-          <tr class="kong-row"><th scope="row">Need GetYourGuide distribution working today</th><td class="choose" data-label="Choose"><span class="pick kong">Kong edge on cost</span></td><td data-label="Why">Both platforms connect to GetYourGuide. Bokun charges 1.5% on GetYourGuide bookings; Kong currently doesn't charge any OTA fee. Bokun has more years of refinement on the integration. For most operators starting with GetYourGuide, the cost difference favors Kong</td></tr>
           <tr><th scope="row">Need Viator working today</th><td class="choose" data-label="Choose"><span class="pick">Bokun</span></td><td data-label="Why">Kong's Viator integration is in development but not yet shipped. If Viator is essential immediately, Bokun is the honest answer</td></tr>
-          <tr><th scope="row">Need multiple OTAs (3+) working today</th><td class="choose" data-label="Choose"><span class="pick">Bokun</span></td><td data-label="Why">Bokun has a broader OTA portfolio refined over years. Kong currently connects to GetYourGuide with additional OTAs in development</td></tr>
+          <tr><th scope="row">Need multiple OTAs (3+) working today</th><td class="choose" data-label="Choose"><span class="pick">Bokun</span></td><td data-label="Why">Bokun has a broader OTA portfolio refined over years. Kong's GetYourGuide and Viator integrations are in development</td></tr>
           <tr><th scope="row">Primarily international tourists paying with foreign cards</th><td class="choose" data-label="Choose"><span class="pick">Either</span></td><td data-label="Why">Both platforms run on Stripe for international cards at similar rates. The payment processing comparison is roughly even for this booking mix. Decide based on OTA needs, ownership comfort, support hours, or pricing model preference</td></tr>
           <tr class="kong-row"><th scope="row">No website yet</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">Website builder included, URL control retained, booking page and system in one move</td></tr>
           <tr><th scope="row">Small operator who specifically wants Stripe brand at checkout</th><td class="choose" data-label="Choose"><span class="pick">Either</span></td><td data-label="Why">Both can run Stripe. Decision comes down to other factors</td></tr>
@@ -784,18 +781,18 @@
       <details>
         <summary>Is Kong cheaper than Bokun? <span class="faq-icon"></span></summary>
         <div class="faq-answer">
-          <p>For most Malaysian operators, yes — meaningfully so. Kong has no monthly subscription, no setup fees, and currently no fees on OTA bookings. Bokun charges RM 199–2,026/month plus 1–1.5% on non-Viator bookings. On platform fees alone, Kong is cheaper than Bokun for every operator profile we've modeled — small (Bokun RM 236 vs Kong RM 0), mid (Bokun RM 634 vs Kong RM 0), or large (Bokun RM 799 vs Kong RM 0 on platform fees).</p>
+          <p>For most Malaysian operators, yes — meaningfully so. Kong's Free plan has no monthly subscription and no setup fees. Bokun charges RM 199–2,026/month plus 1–1.5% on non-Viator bookings. On platform fees alone, Kong is cheaper than Bokun for every operator profile we've modeled — small (Bokun RM 236 vs Kong RM 0), mid (Bokun RM 634 vs Kong RM 0), or large (Bokun RM 799 vs Kong RM 0 on platform fees).</p>
           <p>The single exception: operators heavily dependent on Viator for distribution. Bokun's 0% Viator fee plus the Viator workflow being on a single platform is a real Viator-specific advantage, and Kong doesn't yet have Viator integration. For those operators, Bokun is the right choice — not because Bokun is cheaper overall, but because Kong can't yet handle the Viator workflow.</p>
-          <p>The Xendit option also gives Malaysian operators meaningfully cheaper payment processing on FPX, Touch 'n Go, GrabPay, ShopeePay, Boost, and DuitNow QR transactions than Bokun's Stripe-only setup can provide.</p>
+          <p>The local gateways also give Malaysian operators meaningfully cheaper payment processing on FPX, Touch 'n Go, GrabPay, ShopeePay, and DuitNow QR transactions than Bokun's Stripe-only setup can provide.</p>
         </div>
       </details>
       <details>
-        <summary>Can Bokun accept Touch 'n Go, ShopeePay, or Boost? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>No. Bokun uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, Boost, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe and Xendit; the Xendit option supports the full Malaysian payment method stack.</p></div>
+        <summary>Can Bokun accept Touch 'n Go or ShopeePay? <span class="faq-icon"></span></summary>
+        <div class="faq-answer"><p>No. Bokun uses Stripe for payment processing in Malaysia, and Stripe Malaysia's product doesn't support Touch 'n Go, ShopeePay, DuitNow QR, or Malaysian BNPL. Kong lets operators pick between Stripe, Airwallex and HitPay, which between them support the full Malaysian payment method stack.</p></div>
       </details>
       <details>
         <summary>Does Kong have OTA distribution? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Yes, partially. Kong recently shipped GetYourGuide integration, which is the first major OTA Kong connects to. Viator and additional OTAs are in development. Bokun has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator specifically or on being on three or more OTAs immediately, Bokun is the right choice today. If GetYourGuide is your primary OTA channel — or you don't yet rely heavily on OTAs — Kong is a genuine option now.</p></div>
+        <div class="faq-answer"><p>Yes, partially. Kong's GetYourGuide and Viator integrations are in development and not live yet. Viator and additional OTAs are in development. Bokun has a broader OTA portfolio (Viator, GetYourGuide, Klook, and others) refined over more than a decade. If your business depends on Viator specifically or on being on three or more OTAs immediately, Bokun is the right choice today. If you don't yet rely heavily on OTAs, Kong is a genuine option now.</p></div>
       </details>
       <details>
         <summary>Which platform has better customer support for Malaysian operators? <span class="faq-icon"></span></summary>
@@ -803,7 +800,7 @@
       </details>
       <details>
         <summary>Can I use Kong if I'm not based in Malaysia? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no booking caps, founder-led support, structural independence from Tripadvisor, included digital waivers, and OTA integrations all apply regardless of where you're based. This comparison leans Malaysian in some places (the local payment method support, the Xendit-on-Stripe processing math), but Bokun's core structural concern — being owned by Tripadvisor, who also owns Viator — affects Bokun operators globally. Outside Malaysia, the Xendit-specific cost advantage shrinks (since Kong on Stripe processes international cards at similar rates to Bokun), but the strategic concerns about Tripadvisor ownership and Kong's no-monthly-fee pricing model still apply.</p></div>
+        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, no booking caps, founder-led support, structural independence from Tripadvisor, included digital waivers all apply regardless of where you're based. This comparison leans Malaysian in some places (the local payment method support, the local-gateway versus Stripe processing math), but Bokun's core structural concern — being owned by Tripadvisor, who also owns Viator — affects Bokun operators globally. Outside Malaysia, the local-gateway cost advantage shrinks (since Kong on Stripe processes international cards at similar rates to Bokun), but the strategic concerns about Tripadvisor ownership and Kong's no-monthly-fee pricing model still apply.</p></div>
       </details>
       <details>
         <summary>Can I switch from Bokun to Kong? <span class="faq-icon"></span></summary>
@@ -828,8 +825,8 @@
 
     <div class="post-cta">
       <div class="post-cta-eyebrow">Get started</div>
-      <h2>Kong has no monthly fee. Get started in an afternoon.</h2>
-      <p>No subscription, no setup fee, no contract — just a 1.8% booking fee when a booking actually happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is Bokun.</p>
+      <h2>Kong's Free plan has no monthly fee. Get started in an afternoon.</h2>
+      <p>No setup fee, no contract, just a 1.8% booking fee when a booking actually happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is Bokun.</p>
       <div class="post-cta-actions">
         <a class="post-cta-primary" href="https://app.bookwithkong.com" target="_blank" rel="noopener">
           Get started free <i class="ti ti-arrow-right"></i>
@@ -893,6 +890,7 @@
       <h4>Products</h4>
       <ul>
         <li><a href="../website-builder">Website Builder</a></li>
+        <li><a href="../booking-system">Booking System</a></li>
         <li><a href="../live-chat">Live Chat &amp; AI Chatbot</a></li>
         <li><a href="../booking-widget-for-website">Website Booking Widget</a></li>
         <li><a href="../class-booking-system">Class Booking System</a></li>
@@ -903,7 +901,7 @@
       <h4>Company</h4>
       <ul>
         <li><a href="../about">About</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="../blog">Blog</a></li>
         <li><a href="../malaysia">Kong Malaysia</a></li>
         <li><a href="../australia">Kong Australia</a></li>

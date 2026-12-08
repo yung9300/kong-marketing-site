@@ -147,7 +147,7 @@
             "price": "0.00",
             "priceCurrency": "USD",
             "billingDuration": "P1M",
-            "description": "No monthly fee. 1.8% booking fee on online direct bookings only, paid by your guest or absorbed by you. Currently no fee on OTA bookings. No fee on walk-ins or WhatsApp bookings. Hosting, security, updates, digital waivers, and website builder all included. No booking caps."
+            "description": "No monthly fee. 1.8% booking fee on online direct bookings only, paid by your guest or absorbed by you. No fee on walk-ins or WhatsApp bookings. Hosting, security, updates, digital waivers, and website builder all included. No booking caps."
           }
         }
       }
@@ -183,15 +183,15 @@
       "name": "Is Kong cheaper than Amelia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — once you add up everything you actually pay. Kong has no license fee, no hosting cost, no setup cost, and no maintenance burden. Amelia's 'no booking fees' pitch is real, but you still need WordPress hosting, theme, setup, and usually some ongoing developer help. Across the three scenarios in this article, over 24 months Kong cost between RM 1,200 and RM 19,800 in payment processing; Amelia cost between RM 13,494 and RM 119,531 once hosting and developer time were included. The exception is operators who already maintain a WordPress site with in-house technical help — for them, Amelia's added cost is closer to Kong's."
+        "text": "Yes — once you add up everything you actually pay. Kong has no license fee, no hosting cost, no setup cost, and no maintenance burden. Amelia's 'no booking fees' pitch is real, but you still need WordPress hosting, theme, setup, and usually some ongoing developer help. Across the three scenarios in this article, over 24 months Kong cost between RM 2,200 and RM 33,800 in payment processing; Amelia cost between RM 13,494 and RM 119,531 once hosting and developer time were included. The exception is operators who already maintain a WordPress site with in-house technical help — for them, Amelia's added cost is closer to Kong's."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Amelia support Touch 'n Go, ShopeePay, or Boost?",
+      "name": "Does Amelia support Touch 'n Go or ShopeePay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Amelia integrates with Stripe, PayPal, Mollie, Razorpay, WooCommerce, and Square — but none of these support Touch 'n Go, ShopeePay, Boost, DuitNow QR, or Malaysian BNPL in their Malaysian configurations. Kong's Xendit option supports the full Malaysian payment method stack."
+        "text": "No. Amelia integrates with Stripe, PayPal, Mollie, Razorpay, WooCommerce, and Square — but none of these support Touch 'n Go, ShopeePay, DuitNow QR, or Malaysian BNPL in their Malaysian configurations. Kong's HitPay and Airwallex options support the full Malaysian payment method stack."
       }
     },
     {
@@ -199,7 +199,7 @@
       "name": "Does Amelia have a channel manager for OTAs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not natively. Amelia doesn't include a built-in channel manager for Klook, Viator, GetYourGuide, or other OTAs. Operators wanting to distribute through OTAs need to either manually update inventory across platforms or build a developer-led integration. Kong's GetYourGuide integration is native and live; Viator and additional OTAs are in development."
+        "text": "Not natively. Amelia doesn't include a built-in channel manager for Klook, Viator, GetYourGuide, or other OTAs. Operators wanting to distribute through OTAs need to either manually update inventory across platforms or build a developer-led integration. Kong's GetYourGuide and Viator integrations are in development."
       }
     },
     {
@@ -215,7 +215,7 @@
       "name": "Can I use Kong if I'm not based in Malaysia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, hosted setup (no WordPress to maintain), digital waivers, website builder, no booking caps, and OTA connections all apply regardless of where you're based. This comparison leans Malaysian in some places (the payment methods, the Xendit math), but the bigger argument — Amelia is built for appointment businesses, Kong is built for tours — applies everywhere."
+        "text": "Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, hosted setup (no WordPress to maintain), digital waivers, website builder, no booking caps, and OTA connections all apply regardless of where you're based. This comparison leans Malaysian in some places (the payment methods, the local gateway math), but the bigger argument — Amelia is built for appointment businesses, Kong is built for tours — applies everywhere."
       }
     },
     {
@@ -331,11 +331,11 @@
         <div class="kong-nav-dd">
           <button type="button" class="kong-nav-dd-trigger" aria-haspopup="true" aria-expanded="false">Products<i class="ti ti-chevron-down" aria-hidden="true"></i></button>
           <div class="kong-nav-dd-menu" role="menu">
-            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
+            <a href="../website-builder" role="menuitem"><i class="ti ti-layout" aria-hidden="true"></i>Website Builder</a><a href="../booking-system" role="menuitem"><i class="ti ti-calendar-event" aria-hidden="true"></i>Booking System</a><a href="../live-chat" role="menuitem"><i class="ti ti-message-chatbot" aria-hidden="true"></i>Live Chat &amp; AI Chatbot</a>
             <a href="/ai" role="menuitem"><i class="ti ti-sparkles" aria-hidden="true"></i>AI</a>
           </div>
         </div>
-      <a class="kong-nav-item" href="/#pricing">Pricing</a>
+      <a class="kong-nav-item" href="/pricing">Pricing</a>
       <a class="kong-nav-item" href="../blog">Blog</a>
       <a class="kong-nav-item" href="../about">About</a>
       <a class="kong-nav-item" href="../contact-us">Contact</a>
@@ -360,10 +360,10 @@
     </div>
       <button class="kong-mobile-acc kong-mobile-acc-products" type="button" aria-expanded="false" aria-controls="kong-mobile-products"><span>Products</span><i class="ti ti-chevron-down kong-mobile-acc-chev" aria-hidden="true"></i></button>
       <div class="kong-mobile-acc-panel" id="kong-mobile-products">
-        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
+        <a class="kong-mobile-item kong-mobile-sub" href="../website-builder">Website Builder</a><a class="kong-mobile-item kong-mobile-sub" href="../booking-system">Booking System</a><a class="kong-mobile-item kong-mobile-sub" href="../live-chat">Live Chat &amp; AI Chatbot</a>
         <a class="kong-mobile-item kong-mobile-sub" href="/ai">AI</a>
       </div>
-    <a class="kong-mobile-item" href="/#pricing">Pricing</a>
+    <a class="kong-mobile-item" href="/pricing">Pricing</a>
     <a class="kong-mobile-item" href="../blog">Blog</a>
     <a class="kong-mobile-item" href="../about">About</a>
     <a class="kong-mobile-item" href="../contact-us">Contact</a>
@@ -430,7 +430,7 @@
           <li>You don't have a WordPress site (and don't want to build and maintain one)</li>
           <li>Your tours are group-based — multiple guests sharing seats on the same departure</li>
           <li>You want to start taking bookings within a day, not in a few weeks</li>
-          <li>You take Malaysian payment methods (Touch 'n Go, FPX, ShopeePay, GrabPay, Boost, DuitNow QR)</li>
+          <li>You take Malaysian payment methods (Touch 'n Go, FPX, ShopeePay, GrabPay, DuitNow QR)</li>
           <li>You'd rather pay no monthly fee than buy a license plus pay for hosting and maintenance</li>
           <li>You want to list your tours on OTAs like GetYourGuide later</li>
         </ul>
@@ -454,10 +454,10 @@
           <tr><th scope="row">Hosting &amp; maintenance</th><td data-label="Amelia">You handle it (or pay someone)</td><td class="col-kong win" data-label="Kong">We handle it (included)</td></tr>
           <tr><th scope="row">Built for</th><td data-label="Amelia">Appointment businesses — salons, clinics, gyms, coaches</td><td class="col-kong" data-label="Kong">Tour and activity operators</td></tr>
           <tr><th scope="row">Group bookings (multiple seats per tour)</th><td data-label="Amelia">Possible but requires setup work; not the default</td><td class="col-kong win" data-label="Kong">Built in from the start — it's how tours work on Kong</td></tr>
-          <tr><th scope="row">Payment gateways</th><td data-label="Amelia">Stripe, PayPal, Mollie, Razorpay, WooCommerce, Square</td><td class="col-kong" data-label="Kong">Stripe OR Xendit (operator picks)</td></tr>
-          <tr><th scope="row">Touch 'n Go / ShopeePay / Boost / DuitNow QR</th><td data-label="Amelia">Not supported</td><td class="col-kong win" data-label="Kong">Supported via Xendit</td></tr>
+          <tr><th scope="row">Payment gateways</th><td data-label="Amelia">Stripe, PayPal, Mollie, Razorpay, WooCommerce, Square</td><td class="col-kong" data-label="Kong">Stripe, Airwallex or HitPay (operator picks)</td></tr>
+          <tr><th scope="row">Touch 'n Go / ShopeePay / DuitNow QR</th><td data-label="Amelia">Not supported</td><td class="col-kong win" data-label="Kong">Supported via HitPay or Airwallex</td></tr>
           <tr><th scope="row">Digital waivers</th><td data-label="Amelia">Need to install separately and configure</td><td class="col-kong win" data-label="Kong">Included, ready to use</td></tr>
-          <tr><th scope="row">OTA connections (GetYourGuide, Klook, Viator)</th><td data-label="Amelia">Manual or developer-built</td><td class="col-kong" data-label="Kong">GetYourGuide live; more in development</td></tr>
+          <tr><th scope="row">OTA connections (GetYourGuide, Klook, Viator)</th><td data-label="Amelia">Manual or developer-built</td><td class="col-kong" data-label="Kong">GetYourGuide and Viator in development</td></tr>
           <tr><th scope="row">Mobile app</th><td data-label="Amelia">None</td><td class="col-kong win" data-label="Kong">Yes</td></tr>
           <tr><th scope="row">Support</th><td data-label="Amelia">Email tickets and community forums</td><td class="col-kong" data-label="Kong">Founder-led WhatsApp in Malaysian business hours</td></tr>
           <tr><th scope="row">Public operator rating</th><td data-label="Amelia">WordPress.org 4.6/5 (761), Capterra 4.9/5 (245), Trustpilot 3.6/5 (232)</td><td class="col-kong" data-label="Kong">Google Business Profile: 5/5</td></tr>
@@ -492,7 +492,7 @@
       <li><strong>Setting up a tour is harder than it should be.</strong> You're navigating menus designed for "service" and "employee" rather than "tour" and "departure." Operators have to translate their actual business into Amelia's language before they can start.</li>
       <li><strong>The employee concept doesn't fit tours.</strong> Amelia assumes each booking is tied to a specific staff member. Tours usually aren't. Operators end up creating fake "employees" just to make the software work, or accept that the booking flow shows information that doesn't apply to their tour.</li>
       <li><strong>Cancellations don't always reopen the slot properly.</strong> Multiple operators have reported that when a guest cancels, the seat doesn't always become available again the way you'd expect. This is documented in Amelia's user feedback forum and is a known issue.</li>
-      <li><strong>No way to list on OTAs without a developer.</strong> Amelia doesn't connect to Klook, Viator, or GetYourGuide automatically. You'd need to either manage inventory manually across each OTA (error-prone, time-consuming) or hire a developer to build an integration. Kong's GetYourGuide connection is already built in.</li>
+      <li><strong>No way to list on OTAs without a developer.</strong> Amelia doesn't connect to Klook, Viator, or GetYourGuide automatically. You'd need to either manage inventory manually across each OTA (error-prone, time-consuming) or hire a developer to build an integration. Kong's GetYourGuide and Viator connections are in development.</li>
     </ul>
     <p>The honest reality: <strong>tour operators on Amelia are using a tool designed for a different kind of business.</strong> It works, but you're always nudging it to behave the way you need it to. For appointment-style operations within tours — like a private fishing charter where one guide takes one party out — Amelia fits more naturally. For the typical Malaysian tour (group experiences, shared capacity, fixed departures), it's harder than it needs to be.</p>
 
@@ -547,7 +547,7 @@
         </thead>
         <tbody>
           <tr><th scope="row">Online direct (Kong-hosted website, embedded widget)</th><td>No monthly fee</td><td>1.8%, paid by guest at checkout or absorbed by you</td></tr>
-          <tr><th scope="row">OTA bookings (GetYourGuide today, more in development)</th><td>Free</td><td>Currently no Kong fee — see note below</td></tr>
+          <tr><th scope="row">OTA bookings (GetYourGuide and Viator)</th><td>Not available yet</td><td>In development — see note below</td></tr>
           <tr><th scope="row">Walk-ins, phone bookings, WhatsApp bookings</th><td>Free</td><td>Free — no fee to operator or guest</td></tr>
           <tr><th scope="row">Digital waivers</th><td>No extra cost</td><td>Included as built-in feature</td></tr>
           <tr><th scope="row">Website builder</th><td>No extra cost</td><td>Included as built-in feature</td></tr>
@@ -555,8 +555,8 @@
         </tbody>
       </table>
     </div>
-    <p>No tiers, no monthly subscription, no setup fee, no contract, no booking caps.</p>
-    <p><strong>On OTA bookings:</strong> Kong currently doesn't charge an additional booking fee on bookings that come through OTA integrations. Kong's leadership hasn't finalized a long-term OTA fee structure and may introduce one in future. For now, operators using Kong's OTA integrations pay the OTA's commission and nothing additional to Kong.</p>
+    <p>The Free plan has no monthly subscription, no setup fee, no contract and no booking caps.</p>
+    <p><strong>On OTA bookings:</strong> Kong's GetYourGuide and Viator integrations are still in development. The fee for OTA bookings will be confirmed when they launch. Until then, your OTA listings run outside Kong and you pay the OTA's own commission as usual.</p>
     <p>The 1.8% fee applies only to bookings that flow through Kong's online checkout. It does not apply to walk-ins, phone bookings, or anything handled outside Kong's online flow. The Kong figures on this page assume your guest pays the 1.8%. If you choose to absorb it, that amount is your cost instead.</p>
 
     <h3>Worked scenarios at real operator volumes</h3>
@@ -575,9 +575,9 @@
           <tr><th scope="row">Domain name (2 years)</th><td>~RM 102</td><td class="col-kong">RM 0 (Kong subdomain) or your own</td></tr>
           <tr><th scope="row">WordPress theme</th><td>~RM 325 once</td><td class="col-kong">RM 0 (included)</td></tr>
           <tr><th scope="row">Setting up the site (web developer)</th><td>~RM 6,090 once</td><td class="col-kong">RM 0 (we help via WhatsApp)</td></tr>
-          <tr><th scope="row">Payment processing (Stripe vs Xendit) on ~888 bookings over 24 months</th><td>Stripe: ~RM 4,300</td><td class="col-kong">Xendit blended: ~RM 1,200</td></tr>
+          <tr><th scope="row">Payment processing (Stripe vs HitPay) on ~888 bookings over 24 months</th><td>Stripe: ~RM 4,300</td><td class="col-kong">HitPay blended: ~RM 2,200</td></tr>
           <tr><th scope="row">Kong's 1.8% fee (paid by your guests) over 24 months</th><td>N/A</td><td class="col-kong">~RM 864 paid by guests</td></tr>
-          <tr><th scope="row">Your total cost over 24 months</th><td><strong>~RM 13,494</strong></td><td class="col-kong"><strong>~RM 1,200</strong> (in payment processing)</td></tr>
+          <tr><th scope="row">Your total cost over 24 months</th><td><strong>~RM 13,494</strong></td><td class="col-kong"><strong>~RM 2,200</strong> (in payment processing)</td></tr>
         </tbody>
       </table>
     </div>
@@ -596,14 +596,14 @@
           <tr><th scope="row">Hosting</th><td>Already paying</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Setting up Amelia (web developer)</th><td>~RM 6,090 once</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Ongoing developer help when things break (over 24 months)</th><td>~RM 812/mo × 24 ≈ RM 19,488</td><td class="col-kong">RM 0</td></tr>
-          <tr><th scope="row">Payment processing on ~4,800 transactions over 24 months</th><td>Stripe: ~RM 19,200</td><td class="col-kong">Xendit blended: ~RM 6,600</td></tr>
+          <tr><th scope="row">Payment processing on ~4,800 transactions over 24 months</th><td>Stripe: ~RM 19,200</td><td class="col-kong">HitPay blended: ~RM 11,300</td></tr>
           <tr><th scope="row">Kong's 1.8% fee over 24 months</th><td>N/A</td><td class="col-kong">~RM 9,720 paid by guests</td></tr>
-          <tr><th scope="row">Your total cost over 24 months</th><td><strong>~RM 46,804</strong></td><td class="col-kong"><strong>~RM 6,600</strong> (in payment processing)</td></tr>
+          <tr><th scope="row">Your total cost over 24 months</th><td><strong>~RM 46,804</strong></td><td class="col-kong"><strong>~RM 11,300</strong> (in payment processing)</td></tr>
         </tbody>
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
-    <p>The big assumption here is ongoing developer help — about RM 800/month. Some operators don't pay this (they've got someone in-house, or they just live with things breaking sometimes). If you take that out, Amelia's 24-month cost drops to about RM 27,316 — still substantially more than Kong's RM 6,600. The Stripe vs Xendit difference alone (RM 19,200 vs RM 6,600) is enough to cover Kong's guest fee multiple times over.</p>
+    <p>The big assumption here is ongoing developer help — about RM 800/month. Some operators don't pay this (they've got someone in-house, or they just live with things breaking sometimes). If you take that out, Amelia's 24-month cost drops to about RM 27,316 — still substantially more than Kong's RM 11,300. The Stripe vs HitPay difference alone (RM 19,200 vs RM 11,300) covers most of Kong's guest fee.</p>
 
     <h4>Scenario C: Larger operator, around 600 bookings/month</h4>
     <p>An operator doing RM 150,000/month, around 600 bookings monthly. At this volume, a WordPress-based booking system needs more attention — better hosting, faster pages, more reliable backups, more developer time when things go wrong.</p>
@@ -616,9 +616,9 @@
           <tr><th scope="row">Software license (paid once)</th><td>RM 5,409</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Managed WordPress hosting (higher tier needed)</th><td>~RM 325/mo × 24 ≈ RM 7,802</td><td class="col-kong">RM 0</td></tr>
           <tr><th scope="row">Developer maintenance (more critical at this scale)</th><td>~RM 2,030/mo × 24 ≈ RM 48,720</td><td class="col-kong">RM 0</td></tr>
-          <tr><th scope="row">Payment processing on ~14,400 transactions over 24 months</th><td>Stripe: ~RM 57,600</td><td class="col-kong">Xendit blended: ~RM 19,800</td></tr>
+          <tr><th scope="row">Payment processing on ~14,400 transactions over 24 months</th><td>Stripe: ~RM 57,600</td><td class="col-kong">HitPay blended: ~RM 33,800</td></tr>
           <tr><th scope="row">Kong's 1.8% fee over 24 months</th><td>N/A</td><td class="col-kong">~RM 25,920 paid by guests</td></tr>
-          <tr><th scope="row">Your total cost over 24 months</th><td><strong>~RM 119,531</strong></td><td class="col-kong"><strong>~RM 19,800</strong> (in payment processing)</td></tr>
+          <tr><th scope="row">Your total cost over 24 months</th><td><strong>~RM 119,531</strong></td><td class="col-kong"><strong>~RM 33,800</strong> (in payment processing)</td></tr>
         </tbody>
       </table>
     </div>
@@ -633,9 +633,9 @@
           <tr><th scope="col">Operator profile</th><th scope="col">Amelia cost over 24 months</th><th scope="col" class="col-kong">Kong cost over 24 months</th><th scope="col">What your guests pay (Kong)</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Scenario A (small, no website)</th><td>~RM 13,494</td><td class="col-kong">~RM 1,200</td><td>RM 864 over 24mo</td></tr>
-          <tr><th scope="row">Scenario B (mid, has website)</th><td>~RM 46,804</td><td class="col-kong">~RM 6,600</td><td>RM 9,720 over 24mo</td></tr>
-          <tr><th scope="row">Scenario C (large, 600 bookings/mo)</th><td>~RM 119,531</td><td class="col-kong">~RM 19,800</td><td>RM 25,920 over 24mo</td></tr>
+          <tr><th scope="row">Scenario A (small, no website)</th><td>~RM 13,494</td><td class="col-kong">~RM 2,200</td><td>RM 864 over 24mo</td></tr>
+          <tr><th scope="row">Scenario B (mid, has website)</th><td>~RM 46,804</td><td class="col-kong">~RM 11,300</td><td>RM 9,720 over 24mo</td></tr>
+          <tr><th scope="row">Scenario C (large, 600 bookings/mo)</th><td>~RM 119,531</td><td class="col-kong">~RM 33,800</td><td>RM 25,920 over 24mo</td></tr>
         </tbody>
       </table>
     </div>
@@ -658,7 +658,7 @@
           <tr><th scope="row">Strong Capterra and WordPress.org ratings</th><td data-label="Why it matters">4.9/5 on Capterra across 245 reviews; 4.6/5 on WordPress.org across 761 reviews — established user base with mostly positive feedback</td><td data-label="The honest detail">Kong's Google Business Profile rating is 5/5 but on a smaller (and different) review base. Amelia's track record is more established.</td></tr>
           <tr><th scope="row">Active development through v9 release</th><td data-label="Why it matters">Despite ownership transition concerns, Amelia continues active development with consistent point releases</td><td data-label="The honest detail">The v9 launch in December 2025 had documented bugs and ongoing bugfix cadence through early 2026, but the platform is actively maintained. Operators choosing Amelia today aren't picking an abandoned plugin.</td></tr>
           <tr><th scope="row">Full control over branding and booking flow</th><td data-label="Why it matters">The booking widget lives inside your WordPress site, on your domain, in your theme. No "powered by [vendor]" footer</td><td data-label="The honest detail">For operators who weight brand control heavily, this is a real advantage. Kong's hosted booking pages can be branded extensively but still live on infrastructure operators don't own.</td></tr>
-          <tr><th scope="row">Multiple payment gateway support</th><td data-label="Why it matters">Stripe, PayPal, Mollie, Razorpay, WooCommerce, Stripe Connect, Square — flexibility across markets</td><td data-label="The honest detail">Kong supports Stripe and Xendit. For operators with specific gateway requirements outside Malaysian context, Amelia's broader gateway list might matter.</td></tr>
+          <tr><th scope="row">Multiple payment gateway support</th><td data-label="Why it matters">Stripe, PayPal, Mollie, Razorpay, WooCommerce, Stripe Connect, Square — flexibility across markets</td><td data-label="The honest detail">Kong supports Stripe, Airwallex and HitPay. For operators with specific gateway requirements outside Malaysian context, Amelia's broader gateway list might matter.</td></tr>
         </tbody>
       </table>
     </div>
@@ -676,8 +676,8 @@
         <tbody>
           <tr><th scope="row">Built specifically for tour and activity operations</th><td data-label="Why it matters">Group bookings (multiple seats per departure) work the way you'd expect from day one</td><td data-label="The honest detail">Amelia is built for one-on-one appointments; you can set up tours but it takes configuration work. For a typical Malaysian tour ("8 seats on a 9am snorkel trip"), Kong handles this naturally.</td></tr>
           <tr><th scope="row">No WordPress maintenance burden</th><td data-label="Why it matters">Hosting, security, updates, plugin compatibility, theme integration are all handled by Kong</td><td data-label="The honest detail">Amelia operators carry ongoing WordPress operational responsibilities. For most tour operators (who didn't sign up to maintain a WordPress site), this is real overhead.</td></tr>
-          <tr><th scope="row">Choice of payment gateway (Stripe or Xendit)</th><td data-label="Why it matters">Operators pick Stripe OR Xendit when they sign up; Xendit is much cheaper for Malaysian payments and accepts more local methods</td><td data-label="The honest detail">Amelia operators use Stripe (or PayPal, Mollie, etc.) but can't use Xendit. Malaysian guests on Amelia can't pay with Touch 'n Go, ShopeePay, Boost, or DuitNow QR.</td></tr>
-          <tr><th scope="row">Native channel manager and OTA integrations</th><td data-label="Why it matters">GetYourGuide live today; Viator and additional OTAs in development</td><td data-label="The honest detail">Amelia doesn't have a native channel manager. Operators wanting to distribute through OTAs need to manually update inventory across platforms or build developer-led integrations.</td></tr>
+          <tr><th scope="row">Choice of payment gateway (Stripe, Airwallex or HitPay)</th><td data-label="Why it matters">Operators pick Stripe, Airwallex or HitPay when they sign up; the local gateways are cheaper for Malaysian payments and accept more local methods</td><td data-label="The honest detail">Amelia operators use Stripe (or PayPal, Mollie, etc.). Malaysian guests on Amelia can't pay with Touch 'n Go, ShopeePay, or DuitNow QR.</td></tr>
+          <tr><th scope="row">Native channel manager and OTA integrations</th><td data-label="Why it matters">GetYourGuide and Viator in development</td><td data-label="The honest detail">Amelia doesn't have a native channel manager. Operators wanting to distribute through OTAs need to manually update inventory across platforms or build developer-led integrations.</td></tr>
           <tr><th scope="row">Free walk-in and WhatsApp bookings, no platform fee</th><td data-label="Why it matters">Bookings the operator generates themselves cost nothing through Kong</td><td data-label="The honest detail">Amelia doesn't charge per-booking fees either, but it doesn't naturally model walk-in workflows the way Kong does. Manual entry of walk-ins works but isn't designed for.</td></tr>
           <tr><th scope="row">Founder-led support in SEA business hours</th><td data-label="Why it matters">WhatsApp access to founders, response times in minutes during Malaysian business hours</td><td data-label="The honest detail">Amelia's support is email/ticket-based with community forums. Different model — neither is inherently better, but the speed differs significantly for SEA operators with operational questions.</td></tr>
           <tr><th scope="row">Independent platform</th><td data-label="Why it matters">Single product, single team, single roadmap</td><td data-label="The honest detail">Amelia transitioned ownership from TMS to Suspended Networks in recent years. The platform remains active but the strategic direction is set by the new owner. Operators making multi-year commitments are tied to that strategic direction.</td></tr>
@@ -701,31 +701,30 @@
 
     <h2 id="payments">Payment processing — the Malaysian payment gateway problem</h2>
     <p>This is a deep cost and conversion difference between Amelia and Kong for Malaysian operators specifically.</p>
-    <p><strong>Amelia operators must run payments through their chosen gateway</strong> — typically Stripe, PayPal, Mollie, Razorpay, or Square. For Malaysian operators, this almost always means Stripe (the most widely supported option in Amelia's gateway list with Malaysian merchant support). Stripe Malaysia charges 3% + RM 1 per transaction across all methods, and doesn't support Touch 'n Go, ShopeePay, Boost, DuitNow QR, or Malaysian BNPL.</p>
-    <p><strong>Kong supports both Stripe AND Xendit.</strong> Operators choose which gateway to use when they sign up. Through Xendit, Kong accepts the full range of Malaysian payment methods that Amelia (via Stripe) can't process at all.</p>
+    <p><strong>Amelia operators must run payments through their chosen gateway</strong> — typically Stripe, PayPal, Mollie, Razorpay, or Square. For Malaysian operators, this almost always means Stripe (the most widely supported option in Amelia's gateway list with Malaysian merchant support). Stripe Malaysia charges 3% + RM 1 per transaction across all methods, and doesn't support Touch 'n Go, ShopeePay, DuitNow QR, or Malaysian BNPL.</p>
+    <p><strong>Kong supports Stripe, Airwallex and HitPay.</strong> Operators choose which gateway to use when they sign up. Through HitPay and Airwallex, Kong accepts the full range of Malaysian payment methods that Amelia (via Stripe) can't process at all.</p>
 
     <h3>Payment method support comparison</h3>
     <div class="table-wrap">
       <table class="cmp numeric">
         <thead>
-          <tr><th scope="col">Payment method</th><th scope="col">Amelia (Stripe Malaysia)</th><th scope="col" class="col-kong">Kong (with Xendit option)</th></tr>
+          <tr><th scope="col">Payment method</th><th scope="col">Amelia (Stripe Malaysia)</th><th scope="col" class="col-kong">Kong (with HitPay or Airwallex)</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">FPX (online banking)</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — <strong>RM 1.20 flat per transaction</strong></td></tr>
-          <tr><th scope="row">Local credit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 2.00%</td></tr>
-          <tr><th scope="row">Local debit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.20%</td></tr>
-          <tr><th scope="row">GrabPay</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — ~1.0%–1.7%</td></tr>
-          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Boost</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
-          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (Xendit)">Yes</td></tr>
+          <tr><th scope="row">FPX (online banking)</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — RM 2.50 flat</td></tr>
+          <tr><th scope="row">Local credit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">Local debit card</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 1.2% + RM 1</td></tr>
+          <tr><th scope="row">GrabPay</th><td>Yes — 3% + RM 1</td><td class="col-kong">Yes — 2%</td></tr>
+          <tr><th scope="row">Touch 'n Go</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.9%</td></tr>
+          <tr><th scope="row">ShopeePay</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 2.2%</td></tr>
+          <tr><th scope="row">DuitNow QR</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes — 1.2%</td></tr>
+          <tr><th scope="row">Malaysian BNPL</th><td>Not supported</td><td class="col-kong win" data-label="Kong (HitPay)">Yes</td></tr>
           <tr><th scope="row">International cards</th><td>Yes — 3% + RM 1 + 1.5% surcharge</td><td class="col-kong">Yes (varies by method)</td></tr>
         </tbody>
       </table>
     </div>
     <div class="swipe-hint"><i class="ti ti-arrows-horizontal"></i> Swipe the table sideways to see every column</div>
-    <p class="table-foot">Source: <a href="https://help.xendit.co/hc/en-us/articles/360039086452-What-are-the-pricing-for-Xendit-products" target="_blank" rel="noopener noreferrer">Xendit Malaysia pricing</a>, Stripe Malaysia published rates, Amelia gateway documentation.</p>
+    <p class="table-foot">Source: <a href="https://hitpayapp.com/my/pricing" target="_blank" rel="noopener noreferrer">HitPay Malaysia pricing</a> (checked December 2026), Stripe Malaysia published rates, Amelia gateway documentation.</p>
     <p><strong>The conversion implication:</strong> A Malaysian guest landing on an Amelia checkout page who wants to pay with Touch 'n Go (the largest e-wallet in Malaysia) cannot complete the booking. They either fall back to card payment (which they may not have set up for online use), abandon the booking, or look for an alternative provider that accepts their preferred payment method. This isn't a cost concern — it's a "did the booking happen at all" concern.</p>
     <p>For Malaysian tour operators with meaningful local guest volume, the payment method support gap is more significant than the fee difference.</p>
 
@@ -753,8 +752,8 @@
           <tr class="kong-row"><th scope="row">Your tours have shared seats (multiple guests per departure)</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">This is what Kong was designed for; Amelia works against this kind of setup</td></tr>
           <tr><th scope="row">You have a developer you can call when things break</th><td class="choose" data-label="Choose"><span class="pick">Either</span></td><td data-label="Why">Both work; the maintenance side of Amelia is manageable with technical help</td></tr>
           <tr class="kong-row"><th scope="row">You don't want to deal with WordPress when something breaks</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">We handle everything for you; one number to call when you need help</td></tr>
-          <tr class="kong-row"><th scope="row">You need OTA connections (Klook, Viator, GetYourGuide)</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">GetYourGuide is built in; more in development. Amelia needs a developer to set this up</td></tr>
-          <tr class="kong-row"><th scope="row">You take Malaysian payments (Touch 'n Go, FPX, ShopeePay)</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">Amelia can't accept these payments; Kong does via Xendit</td></tr>
+          <tr><th scope="row">You need OTA connections (Klook, Viator, GetYourGuide)</th><td class="choose" data-label="Choose"><span class="pick">Either</span></td><td data-label="Why">Kong's GetYourGuide and Viator connections are in development. Amelia needs a developer to set this up</td></tr>
+          <tr class="kong-row"><th scope="row">You take Malaysian payments (Touch 'n Go, FPX, ShopeePay)</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">Amelia can't accept these payments; Kong does via HitPay or Airwallex</td></tr>
           <tr><th scope="row">You specifically want to own your website and booking system</th><td class="choose" data-label="Choose"><span class="pick">Amelia</span></td><td data-label="Why">A legitimate preference; Amelia lives entirely inside your WordPress site</td></tr>
           <tr class="kong-row"><th scope="row">You want to be taking bookings within a day</th><td class="choose" data-label="Choose"><span class="pick kong">Kong</span></td><td data-label="Why">Kong setup is hours; Amelia setup involves building/configuring a WordPress site first</td></tr>
           <tr><th scope="row">You run different kinds of services (appointments + tours + classes)</th><td class="choose" data-label="Choose"><span class="pick">Amelia</span></td><td data-label="Why">Amelia's one tool covers multiple types of services</td></tr>
@@ -774,15 +773,15 @@
       </details>
       <details>
         <summary>Is Kong cheaper than Amelia? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Yes — once you add up everything you actually pay. Kong has no license fee, no hosting cost, no setup cost, and no maintenance burden. Amelia's "no booking fees" pitch is real, but you still need WordPress hosting, theme, setup, and usually some ongoing developer help. Across the three scenarios in this article, over 24 months Kong cost between RM 1,200 and RM 19,800 in payment processing; Amelia cost between RM 13,494 and RM 119,531 once hosting and developer time were included. The exception is operators who already maintain a WordPress site with in-house technical help — for them, Amelia's added cost is closer to Kong's.</p></div>
+        <div class="faq-answer"><p>Yes — once you add up everything you actually pay. Kong has no license fee, no hosting cost, no setup cost, and no maintenance burden. Amelia's "no booking fees" pitch is real, but you still need WordPress hosting, theme, setup, and usually some ongoing developer help. Across the three scenarios in this article, over 24 months Kong cost between RM 2,200 and RM 33,800 in payment processing; Amelia cost between RM 13,494 and RM 119,531 once hosting and developer time were included. The exception is operators who already maintain a WordPress site with in-house technical help — for them, Amelia's added cost is closer to Kong's.</p></div>
       </details>
       <details>
-        <summary>Does Amelia support Touch 'n Go, ShopeePay, or Boost? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>No. Amelia integrates with Stripe, PayPal, Mollie, Razorpay, WooCommerce, and Square — but none of these support Touch 'n Go, ShopeePay, Boost, DuitNow QR, or Malaysian BNPL in their Malaysian configurations. Kong's Xendit option accepts all of these Malaysian payment methods.</p></div>
+        <summary>Does Amelia support Touch 'n Go or ShopeePay? <span class="faq-icon"></span></summary>
+        <div class="faq-answer"><p>No. Amelia integrates with Stripe, PayPal, Mollie, Razorpay, WooCommerce, and Square — but none of these support Touch 'n Go, ShopeePay, DuitNow QR, or Malaysian BNPL in their Malaysian configurations. Kong's HitPay and Airwallex options accept all of these Malaysian payment methods.</p></div>
       </details>
       <details>
         <summary>Does Amelia have a channel manager for OTAs? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Not natively. Amelia doesn't include a built-in channel manager for Klook, Viator, GetYourGuide, or other OTAs. Operators wanting to distribute through OTAs need to either manually update inventory across platforms or build a developer-led integration. Kong's GetYourGuide integration is native and live; Viator and additional OTAs are in development.</p></div>
+        <div class="faq-answer"><p>Not natively. Amelia doesn't include a built-in channel manager for Klook, Viator, GetYourGuide, or other OTAs. Operators wanting to distribute through OTAs need to either manually update inventory across platforms or build a developer-led integration. Kong's GetYourGuide and Viator integrations are in development.</p></div>
       </details>
       <details>
         <summary>Is Amelia still actively developed after the ownership change? <span class="faq-icon"></span></summary>
@@ -790,7 +789,7 @@
       </details>
       <details>
         <summary>Can I use Kong if I'm not based in Malaysia? <span class="faq-icon"></span></summary>
-        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, hosted setup (no WordPress to maintain), digital waivers, website builder, no booking caps, and OTA connections all apply regardless of where you're based. This comparison leans Malaysian in some places (the payment methods, the Xendit math), but the bigger argument — Amelia is built for appointment businesses, Kong is built for tours — applies everywhere. Outside Malaysia, the payment processing savings shrink, but the "I don't have to maintain a WordPress site" advantage still holds.</p></div>
+        <div class="faq-answer"><p>Yes. Kong serves tour and activity operators globally — our current focus is Malaysia, but operators across Southeast Asia and beyond are on the platform. The no-monthly-fee pricing, hosted setup (no WordPress to maintain), digital waivers, website builder, no booking caps, and OTA connections all apply regardless of where you're based. This comparison leans Malaysian in some places (the payment methods, the local gateway math), but the bigger argument — Amelia is built for appointment businesses, Kong is built for tours — applies everywhere. Outside Malaysia, the payment processing savings shrink, but the "I don't have to maintain a WordPress site" advantage still holds.</p></div>
       </details>
       <details>
         <summary>Can I switch from Amelia to Kong? <span class="faq-icon"></span></summary>
@@ -806,7 +805,7 @@
 
     <div class="post-cta">
       <div class="post-cta-eyebrow">Get started</div>
-      <h2>Kong has no monthly fee. Get started in an afternoon.</h2>
+      <h2>Kong's Free plan has no monthly fee. Get started in an afternoon.</h2>
       <p>No license to buy, no WordPress site to build or maintain, no setup fee — hosting, waivers, and your booking page are all included, with a 1.8% fee only when an online booking happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is Amelia.</p>
       <div class="post-cta-actions">
         <a class="post-cta-primary" href="https://app.bookwithkong.com" target="_blank" rel="noopener">
@@ -871,6 +870,7 @@
       <h4>Products</h4>
       <ul>
         <li><a href="../website-builder">Website Builder</a></li>
+        <li><a href="../booking-system">Booking System</a></li>
         <li><a href="../live-chat">Live Chat &amp; AI Chatbot</a></li>
         <li><a href="../booking-widget-for-website">Website Booking Widget</a></li>
         <li><a href="../class-booking-system">Class Booking System</a></li>
@@ -881,7 +881,7 @@
       <h4>Company</h4>
       <ul>
         <li><a href="../about">About</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="../blog">Blog</a></li>
         <li><a href="../malaysia">Kong Malaysia</a></li>
         <li><a href="../australia">Kong Australia</a></li>
