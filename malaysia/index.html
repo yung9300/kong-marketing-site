@@ -7732,6 +7732,11 @@ body{background-color:#f8f5ef}
 .kong-nav{border-top:env(safe-area-inset-top,0px) solid transparent}
 @media (max-width:900px){.kong-footer{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}}
 @media (orientation:landscape) and (max-width:999px){body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}}
+/* phones: the soft glows in the hero were 110px blurs, which iPhones redraw on every scroll frame. The same glow drawn as a wider gradient looks the same and costs nothing */
+@media (max-width:999px),(pointer:coarse){.hero-glow{filter:none !important;transform:scale(1.5) !important;opacity:.85}}
+/* a thin strip at the top and bottom edge in the colour of whatever is there, so Safari's toolbar tint matches dark sections too (set by the script) */
+.ks-edge{position:fixed;left:0;right:0;height:4px;z-index:2147483000;pointer-events:none;background:#f7f4ee}
+.ks-edge.t{top:0}.ks-edge.b{bottom:0}
 </style>
 <style id="rg-css">
 .work-section.fo-work{position:relative;z-index:4;max-width:1320px;margin:0 auto;padding:0 40px 100px}
@@ -10381,6 +10386,32 @@ body{background-color:#f8f5ef}
   window.addEventListener('scroll', kick, { passive: true });
   if (q.addEventListener) q.addEventListener('change', function () { mzSync(); });
   mzSync();
+})();
+</script>
+<script id="ks-edge-js">
+/* Safari on iPhone colours its toolbar from what touches the top and bottom of the screen. Dark sections are drawn with gradients and pictures it cannot read,
+   so two thin strips at the edges take the colour of the section that is there right now */
+(function () {
+  if (!window.matchMedia || !matchMedia('(pointer: coarse)').matches) return;
+  var root = document.documentElement, T = document.createElement('div'), B = document.createElement('div'), lt = '', lb = '', tick = false, last = 0;
+  T.className = 'ks-edge t'; B.className = 'ks-edge b'; T.setAttribute('aria-hidden', 'true'); B.setAttribute('aria-hidden', 'true'); document.body.appendChild(T); document.body.appendChild(B);
+  var NIGHT = '#110c2e', CREAM = '#f7f4ee';
+  function solid(c) { var m = c.match(/rgba?\(([^)]+)\)/); if (!m) return null; var v = m[1].split(',').map(parseFloat); return (v.length < 4 || v[3] >= .9) ? c : null; }
+  function at(y) {
+    var e = document.elementFromPoint(innerWidth / 2, y); if (!e) return CREAM;
+    if (e.closest('.kong-footer')) return '#ffffff';
+    if (e.closest('.kc,.cta-section')) return '#0c1226';
+    var mzs = e.closest('.mz-stick'); if (mzs) return getComputedStyle(mzs).backgroundColor || CREAM;
+    if (root.classList.contains('is-night') && e.closest('.fl')) return NIGHT;
+    if (root.classList.contains('is-hn') && e.closest('.sx-hero,.hn-pin,.hn-stick')) return NIGHT;
+    for (var n = e; n && n !== document.body; n = n.parentElement) { if (n.offsetWidth >= innerWidth * .9) { var c = solid(getComputedStyle(n).backgroundColor); if (c) return c; } }
+    return CREAM;
+  }
+  function run() { tick = false; last = Date.now(); var t = at(2), b = at(innerHeight - 3); if (t !== lt) { lt = t; T.style.background = t; } if (b !== lb) { lb = b; B.style.background = b; } }
+  function on() { if (tick) return; tick = true; var wait = Math.max(0, 90 - (Date.now() - last)); setTimeout(function () { requestAnimationFrame(run); }, wait); }
+  window.addEventListener('scroll', on, { passive: true }); window.addEventListener('resize', on);
+  new MutationObserver(on).observe(root, { attributes: true, attributeFilter: ['class'] });   /* night and day switches */
+  run();
 })();
 </script>
 <script src="/assets/kong-modules.js?v=2" defer></script>
