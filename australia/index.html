@@ -18,7 +18,7 @@
     })(window, document, "clarity", "script", "w180kpzck2");
 </script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Tour Operator Software in Australia | Kong</title>
 <meta name="description" content="Tour operator software for Australian operators: a website builder, a booking system and an AI chatbot. Free to start. 1.8% per online booking.">
 
@@ -7654,8 +7654,8 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
 .mz-on .mz-stick{height:100lvh}
 .mz-on .mz-stick .hm-team,.mz-on .mz-stick .tv,.mz-on .mz-stick .tz-ind{bottom:auto;height:100svh}
 /* the words and photos are centred in what you can actually see: more room when the browser bars slide away, less when they show */
-@supports (height:100dvh){.mz-on .mz-stick .hm-team,.mz-on .mz-stick .tv,.mz-on .mz-stick .tz-ind{height:100dvh}.mz-on .mz-stick .mz-cue{bottom:calc(100lvh - 100dvh + 16px)}}
-.mz-on .mz-stick .mz-cue{bottom:calc(100lvh - 100svh + 16px)}
+.mz-on .mz-stick .mz-cue{bottom:calc(100lvh - 100svh + 16px + env(safe-area-inset-bottom,0px))}
+@supports (height:100dvh){.mz-on .mz-stick .hm-team,.mz-on .mz-stick .tv,.mz-on .mz-stick .tz-ind{height:100dvh}.mz-on .mz-stick .mz-cue{bottom:calc(100lvh - 100dvh + 16px + env(safe-area-inset-bottom,0px))}}
 }
 /* the photo row gives up height first when the screen is short, so the heading and the quote always fit */
 .mz-on .mz-stick .tv>.section-head,.mz-on .mz-stick .tv-foot{flex:none}
@@ -7664,7 +7664,8 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
 /* phones and tablets: no frosted-glass blur on things that sit over moving content (the menu bar, the agent cards, the photo tags). Re-blurring what is behind them on every frame made scrolling jittery; a near-solid background looks the same */
 @media (max-width:999px),(pointer:coarse){
 .kong-nav.kong-nav-scrolled{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(252,249,243,.96)}
-html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled{background:rgba(11,8,32,.94)}
+html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled,html.is-nightb .kong-nav.kong-nav-scrolled{background:rgba(11,8,32,.94)}
+body{background-attachment:scroll}
 .mz-on .mz-stick .rl-c{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff}
 .mz-on .mz-stick .rl-c:not(.is-work):not(.is-done){opacity:1}
 .mz-on .mz-stick .rl-c:not(.is-work):not(.is-done)>*{opacity:.5;transition:opacity .4s}
@@ -7673,6 +7674,12 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
 }
 /* bigger arrows on phones (easier to tap), and the photo rows only scroll the page up and down so a sideways swipe moves the row */
 @media (max-width:900px){.tv-ar{width:44px !important;height:44px !important}.tv-row,.mz-on .mz-stick .ic-grid{touch-action:pan-y}}
+/* Safari on iPhone (including the floating, see-through toolbar): the page reaches the screen edges, Safari tints its bars from the page colour, and nothing important sits under the notch, the status bar or the toolbar */
+html{background-color:#f7f4ee}
+body{background-color:#f8f5ef}
+.kong-nav{border-top:env(safe-area-inset-top,0px) solid transparent}
+@media (max-width:900px){.kong-footer{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}}
+@media (orientation:landscape) and (max-width:999px){body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}}
 </style>
 <style id="rg-nav-css">.kong-region-switch{white-space:nowrap}@media (max-width:1240px){.kong-nav-right{display:none}.kong-nav-burger{display:flex}}</style>
 <style id="pp-home-css">
@@ -9835,7 +9842,7 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
   }
   function update() {
     ticking = false;
-    if (!pinned) { var vh = window.innerHeight, dark = false; if (tv) { var tr = tv.getBoundingClientRect(); dark = tr.top < vh * .5 && tr.bottom - 190 > 60; } root.classList.toggle('is-nightb', dark); return; }
+    if (!pinned) { if (window.mzOn && mzOn()) return; var vh = window.innerHeight, dark = false; if (tv) { var tr = tv.getBoundingClientRect(); dark = tr.top < vh * .5 && tr.bottom - 190 > 60; } root.classList.toggle('is-nightb', dark); return; }
     var r = sec.getBoundingClientRect(); pt = cl(-r.top / (r.height - window.innerHeight));
     if (r.top < window.innerHeight * 2.5 && r.bottom > -window.innerHeight) load();
     if (r.top > 4) { p = 0; d = 0; passed = false; hold = false; passed2 = false; hold2 = false; render(); return; }                       /* not reached yet: the start */
@@ -10221,7 +10228,7 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
     prevD = 0; drewFx = true; size(); p = want(); shown = -1; lastU = -1; render(); kick();
   }
   /* each scroll value is written only onto the parts that use it, and only when it changes: writing it on the whole screen made the phone restyle everything inside it on every frame, which is what made scrolling jittery */
-  var C = {}, V = {}, O = {}, drewFx = false;
+  var C = {}, V = {}, O = {}, drewFx = false, lastBg = '', lastNight = null;
   function sv(k, v) { if (V[k] === v) return; V[k] = v; var L = C[k] || []; for (var i = 0; i < L.length; i++) if (L[i]) L[i].style.setProperty(k, v); }
   /* the big parts (the agents, the testimonials, the industries) get their fade written straight onto them, so nothing inside them has to be restyled */
   function so(k, v) { var sk = 'o' + k, x = v.toFixed(3); if (V[sk] === x) return; V[sk] = x; (O[k] || []).forEach(function (a) { if (!a[0]) return;
@@ -10229,7 +10236,7 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
   function unsv() { for (var k in C) C[k].forEach(function (e) { if (e) e.style.removeProperty(k); }); for (var j in O) O[j].forEach(function (a) { if (a[0]) a[0].style[a[1]] = ''; }); C = {}; O = {}; V = {}; }
   function leave() {
     if (raf) { cancelAnimationFrame(raf); raf = 0; }
-    unsv(); sec.classList.remove('is-ind'); mz.parentNode.insertBefore(team, mz); mz.parentNode.insertBefore(tv, mz); mz.parentNode.insertBefore(ind, mz); mz.parentNode.removeChild(mz); mz = null;
+    unsv(); st.style.backgroundColor = ''; lastBg = ''; lastNight = null; document.documentElement.classList.remove('is-nightb'); sec.classList.remove('is-ind'); mz.parentNode.insertBefore(team, mz); mz.parentNode.insertBefore(tv, mz); mz.parentNode.insertBefore(ind, mz); mz.parentNode.removeChild(mz); mz = null;
     document.documentElement.classList.remove('mz-on'); if (window.rlFree) rlFree(); if (window.tvLay) tvLay(); if (window.izLay) izLay();
   }
   function size() {
@@ -10268,6 +10275,9 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
     sv('--t', ease(t).toFixed(4)); sv('--t2', t2.toFixed(3));
     if (d > 0 && prevD === 0 && window.izSync && window.tvIdx) izSync(tvIdx());                       /* same photo, same place: only the words change */
     if (d === 0 && prevD > 0 && window.izOp && window.tvShow) { var op = izOp(); if (op >= 0) tvShow(op); }
+    var bg = d >= .5 ? '#f7f4ee' : (cl((p - .45) / .10) > .5 ? '#141036' : '#e8e2db'), nightNow = bg === '#141036';   /* Safari tints its toolbar from this colour, so it follows the scene */
+    if (bg !== lastBg) { lastBg = bg; st.style.backgroundColor = bg; }
+    if (nightNow !== lastNight) { lastNight = nightNow; document.documentElement.classList.toggle('is-nightb', nightNow); }   /* the menu bar goes dark with the night scene */
     prevD = d; so('d', d); st.classList.toggle('is-ind', d >= .5); sec.classList.toggle('is-ind', d >= .5);   /* hands over from the testimonials at the same point, so there is never a moment when neither set of arrows works */
     st.classList.toggle('is-tv', t2 > .9 && d < .5); cue.classList.toggle('is-on', p > .004 && p < .9); cue.classList.toggle('is-sm', p > .58);   /* over the testimonials it shrinks to a small arrow in the corner */
   }
