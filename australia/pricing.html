@@ -1175,6 +1175,7 @@ a { color: inherit; }
   .pp-card{padding:24px 22px 26px}.pp-price b{font-size:44px}
 }
 </style>
+<link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 </head>
 <body>
 
@@ -1360,15 +1361,24 @@ a { color: inherit; }
   <details class="pp-q"><summary>Are payment processing fees included?<i class="ti ti-plus" aria-hidden="true"></i></summary><p>No. Stripe, Airwallex or HitPay payment processing fees still apply. Payments go straight to your own payment account. Kong never holds your money.</p></details>
 </section>
 
-<section class="pp-end">
-  <h2 class="pp-h2">Start on Free today</h2>
-  <p>Set up your tours and take your first online booking. Move to Pro when you want your own domain, Cleo and Nora.</p>
-  <div class="pp-end-b"><a class="pp-cta" href="https://app.bookwithkong.com" target="_blank" rel="noopener">Get started free<i class="ti ti-arrow-right" aria-hidden="true"></i></a><a class="pp-cta pp-cta-alt" href="https://calendly.com/blake-bookwithkong/30min" target="_blank" rel="noopener">Book a demo call</a></div>
-  <p class="pp-reg">Prices on this page are in AUD. See prices for: <a href="/malaysia/pricing">Malaysia (RM)</a> &middot; <a href="/pricing">Global (US$)</a></p>
-</section>
+
 </main>
 
-<footer class="kong-footer">
+<!--kc--><section class="kc" id="get-started" data-screen-label="Closing">
+<i class="kc-stars" aria-hidden="true"></i>
+<div class="kc-in">
+<div class="kc-globe-wrap"><div class="gb" data-gb role="img" aria-label="A globe at night, with bookings travelling to Malaysia, Australia and the United States from around the world"><canvas></canvas><canvas></canvas></div><div class="kc-under" aria-hidden="true"><span class="kc-hint"><i class="ti ti-hand-move"></i>Drag to explore</span><ul class="kc-clocks"><li data-tz="Asia/Kuala_Lumpur"><b>Kuala Lumpur</b><span></span></li><li data-tz="Australia/Sydney"><b>Sydney</b><span></span></li><li data-tz="America/New_York"><b>New York</b><span></span></li></ul></div></div>
+<div class="kc-text">
+<h2 class="kc-h">Take bookings while you sleep</h2>
+<figure class="kc-proof"><span class="kc-phs" aria-hidden="true"><span class="kc-ph kc-ph-h"></span><span class="kc-ph"></span></span><div><blockquote>Bookings went up <strong>30%</strong> at Hafiz's Cherating Activities and at Let's Go Discovery.</blockquote><figcaption>Hafiz, Firefly Tours, Cherating &middot; Mr Satu, Jeep Tours, Cameron Highlands</figcaption></div></figure>
+<div class="kc-btns"><a href="https://app.bookwithkong.com" target="_blank" rel="noopener" class="kc-go">Get started free <i class="ti ti-arrow-right" aria-hidden="true"></i></a><a href="https://calendly.com/blake-bookwithkong/30min" target="_blank" rel="noopener" class="kc-demo">Book a demo call</a></div>
+<p class="kc-fine">No card needed to sign up.</p>
+<p class="kc-wa">Not sure? Message Blake on WhatsApp: <a href="https://wa.me/60124298159" target="_blank" rel="noopener">+60 12-429 8159</a></p>
+<p class="kc-more">Prices on this page are in AUD. See prices for: <a href="/malaysia/pricing">Malaysia (RM)</a> &middot; <a href="/pricing">Global (US$)</a></p>
+</div>
+</div>
+</section><!--/kc-->
+<footer class="kong-footer"><!--knf--><div class="kn-foot"><div class="kn-foot-t"><span class="kn-foot-h">The Co-Operator, our weekly newsletter</span><span class="kn-foot-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</span></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="footer"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form></div><!--/knf-->
   <div class="kong-footer-inner">
     <div class="kong-footer-col">
       <h4>Products</h4>
@@ -1485,5 +1495,6 @@ a { color: inherit; }
 /* Mobile menu: the Products group opens and closes like the Industries group */
 (function(){var b=document.querySelector('.kong-mobile-acc-products');if(!b)return;var p=document.getElementById('kong-mobile-products');b.addEventListener('click',function(e){e.stopImmediatePropagation();var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));p.setAttribute('data-open',String(!o));p.style.display=o?'none':'flex';},true);})();
 </script>
+<script src="/assets/kong-modules.js?v=2" defer></script>
 </body>
 </html>

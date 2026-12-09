@@ -319,6 +319,7 @@
 .kong-mobile-acc-panel[data-open="true"] { display: flex; }
 </style>
 <style id="kong-footer-cols">.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr 1.25fr 1.35fr;gap:40px}@media (max-width:1000px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr;gap:36px 32px}}@media (max-width:760px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr;gap:32px 24px}}</style>
+<link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 </head>
 <body>
 
@@ -823,7 +824,8 @@
 
     <p class="post-cta-lead">If you've read this far and Kong is the right answer for your operation, the next step is straightforward. And if you've read this far and Bokun is genuinely the right answer — most likely because Viator is your primary channel — go set up Bokun. The point of this page is helping you choose correctly, not winning every comparison.</p>
 
-    <div class="post-cta">
+    <!--kr--><nav class="kr" aria-label="Related on Kong"><p class="kr-h">Related on Kong</p><ul class="kr-l"><li><a href="/booking-system"><b>Online booking system</b><span>Take bookings and payments online, day and night.</span></a></li><li><a href="/pricing"><b>Pricing</b><span>Free to start. 1.8% per online booking.</span></a></li><li><a href="/compare"><b>Compare booking platforms</b><span>Kong next to Rezdy, FareHarbor, Bokun, Bookeo and more.</span></a></li></ul></nav><!--/kr-->
+<div class="post-cta">
       <div class="post-cta-eyebrow">Get started</div>
       <h2>Kong's Free plan has no monthly fee. Get started in an afternoon.</h2>
       <p>No setup fee, no contract, just a 1.8% booking fee when a booking actually happens. Not sure it's the right fit? Book a call and I'll tell you honestly — even if the answer is Bokun.</p>
@@ -836,7 +838,8 @@
         </a>
       </div>
       <p class="post-cta-note">If you're not sure which is right, message Blake directly on WhatsApp: <a href="https://wa.me/60124298159" target="_blank" rel="noopener noreferrer">+60 12-429 8159</a>. I've spent six years in this category. Happy to talk it through even if you end up on Bokun.</p>
-    </div>
+    </div><!--kn--><aside class="kn" aria-label="Newsletter signup"><div><p class="kn-k"><i class="ti ti-mail" aria-hidden="true"></i>Newsletter</p><h2 class="kn-h">The Co-Operator</h2><p class="kn-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</p></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="guide"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form><p class="kn-s">Free. One email a week.</p></aside><!--/kn-->
+
 
     <div class="post-author-card">
       <div class="post-author-avatar">
@@ -884,7 +887,7 @@
 </div>
 
 <!-- Footer -->
-<footer class="kong-footer">
+<footer class="kong-footer"><!--knf--><div class="kn-foot"><div class="kn-foot-t"><span class="kn-foot-h">The Co-Operator, our weekly newsletter</span><span class="kn-foot-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</span></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="footer"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form></div><!--/knf-->
   <div class="kong-footer-inner">
     <div class="kong-footer-col">
       <h4>Products</h4>
@@ -1004,5 +1007,6 @@
 /* Mobile menu: the Products group opens and closes like the Industries group */
 (function(){var b=document.querySelector('.kong-mobile-acc-products');if(!b)return;var p=document.getElementById('kong-mobile-products');b.addEventListener('click',function(e){e.stopImmediatePropagation();var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));p.setAttribute('data-open',String(!o));p.style.display=o?'none':'flex';},true);})();
 </script>
+<script src="/assets/kong-modules.js?v=2" defer></script>
 </body>
 </html>

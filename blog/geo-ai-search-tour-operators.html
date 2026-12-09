@@ -859,6 +859,7 @@ body {
 .kong-footer-subscribe input{ min-width: 0; width: 100%; }
 </style>
 <style id="kong-footer-cols">.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr 1.25fr 1.35fr;gap:40px}@media (max-width:1000px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr;gap:36px 32px}}@media (max-width:760px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr;gap:32px 24px}}</style>
+<link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 </head>
 <body>
 
@@ -969,7 +970,7 @@ body {
 
 <p>They call it GEO, short for Generative Engine Optimisation. It's the biggest buzzword in digital marketing right now, and if you run a tour or activity business, someone has probably already tried to sell you some GEO snake oil package. My goal with this article is to help you tell the snake oil from the real thing before you spend money on it.</p>
 
-<p>Before I tell you why most of it is a trap, here's why my take is worth your time. I spent six years at Rezdy as a product marketing manager, leading their SEO for a good part of that run, so tours and activities search is home turf for me. These days I'm building Kong, a booking platform for operators, bootstrapped by choice: no investors telling us how to price the product or which regions to chase for their ROI. To fund it, I run SEO and GEO for enterprise tech clients. One already had a solid SEO agency before I arrived, but we still grew their organic leads by 80% in 12 months, right through all the mixed signals about AI, GEO and where search is going.</p>
+<p>Before I tell you why most of it is a trap, here's why my take is worth your time. I spent six years at Rezdy as a product marketing manager, leading their SEO for a good part of that run, so tours and activities search is home turf for me. These days I'm building Kong, a <a data-kl="1" href="/booking-system">booking platform</a> for operators, bootstrapped by choice: no investors telling us how to price the product or which regions to chase for their ROI. To fund it, I run SEO and GEO for enterprise tech clients. One already had a solid SEO agency before I arrived, but we still grew their organic leads by 80% in 12 months, right through all the mixed signals about AI, GEO and where search is going.</p>
 
 <p>That's where this take comes from. A playbook built through years of SEO and GEO work across multiple industries, and I'm giving it away:</p>
 
@@ -1069,7 +1070,8 @@ body {
       </div>
     </div>
 
-    <div class="post-related">
+    <!--kr--><nav class="kr" aria-label="Related on Kong"><p class="kr-h">Related on Kong</p><ul class="kr-l"><li><a href="/ai"><b>Kong for ChatGPT and Claude</b><span>Run your bookings from your AI assistant.</span></a></li><li><a href="/website-builder"><b>Website builder</b><span>A tour website guests can book from.</span></a></li><li><a href="/live-chat"><b>Live chat and AI chatbot</b><span>Nora answers guests, even at 2am.</span></a></li></ul></nav><!--/kr-->
+<div class="post-related">
       <h3>Continue reading</h3>
       <a class="post-related-card" href="google-business-profile-local-seo-tour-operators">
         <div class="post-related-thumb">
@@ -1104,15 +1106,16 @@ body {
         <a class="post-cta-secondary" href="../contact-us">
           <i class="ti ti-calendar-event"></i> Book a demo call
         </a>
-      </div>
-    </div>
+      <a class="post-cta-secondary" href="https://calendly.com/blake-bookwithkong/30min" target="_blank" rel="noopener noreferrer"><i class="ti ti-calendar-event"></i> Book a demo call</a></div>
+    </div><!--kn--><aside class="kn" aria-label="Newsletter signup"><div><p class="kn-k"><i class="ti ti-mail" aria-hidden="true"></i>Newsletter</p><h2 class="kn-h">The Co-Operator</h2><p class="kn-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</p></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="guide"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form><p class="kn-s">Free. One email a week.</p></aside><!--/kn-->
+
 
   </section>
 
 </div>
 
 <!-- Footer -->
-<footer class="kong-footer">
+<footer class="kong-footer"><!--knf--><div class="kn-foot"><div class="kn-foot-t"><span class="kn-foot-h">The Co-Operator, our weekly newsletter</span><span class="kn-foot-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</span></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="footer"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form></div><!--/knf-->
   <div class="kong-footer-inner">
     <div class="kong-footer-col">
       <h4>Products</h4>
@@ -1232,5 +1235,6 @@ body {
 /* Mobile menu: the Products group opens and closes like the Industries group */
 (function(){var b=document.querySelector('.kong-mobile-acc-products');if(!b)return;var p=document.getElementById('kong-mobile-products');b.addEventListener('click',function(e){e.stopImmediatePropagation();var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));p.setAttribute('data-open',String(!o));p.style.display=o?'none':'flex';},true);})();
 </script>
+<script src="/assets/kong-modules.js?v=2" defer></script>
 </body>
 </html>

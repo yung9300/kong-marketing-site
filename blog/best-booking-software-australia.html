@@ -1427,6 +1427,7 @@ body {
 .kong-footer-subscribe input{ min-width: 0; width: 100%; }
 </style>
 <style id="kong-footer-cols">.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr 1.25fr 1.35fr;gap:40px}@media (max-width:1000px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr;gap:36px 32px}}@media (max-width:760px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr;gap:32px 24px}}</style>
+<link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 </head>
 <body>
 
@@ -1572,7 +1573,7 @@ body {
 
     <section class="tldr" id="tldr">
       <div class="tldr-head"><i class="ti ti-bolt"></i><h2>TL;DR — the honest verdict</h2></div>
-      <p class="tldr-intro">For <strong>most Australian tour and activity operators, the right answer is Rezdy or FareHarbor</strong> — the choice comes down to predictable subscriptions vs commission-only pricing. Here's the one-line version for each:</p>
+      <p class="tldr-intro">For <strong>most Australian tour and activity operators, the right answer is Rezdy or <a data-kl="1" href="/compare/kong-vs-fareharbor">FareHarbor</a></strong> — the choice comes down to predictable subscriptions vs commission-only pricing. Here's the one-line version for each:</p>
       <ul class="tldr-list">
         <li><span class="cond"><strong>Established operator with significant reseller / OTA distribution?</strong> Sydney-built, strong AU/NZ reseller network — with real strategic uncertainty after the 2023 PE sale and merger.</span><span class="pick">Rezdy</span></li>
         <li><span class="cond"><strong>Want no subscription and best-in-class 24/7 support?</strong> Free monthly, but guests pay up to 6% at checkout — real conversion friction at higher booking values.</span><span class="pick">FareHarbor</span></li>
@@ -1846,7 +1847,8 @@ body {
       </div>
     </div>
 
-    <div class="post-related">
+    <!--kr--><nav class="kr" aria-label="Related on Kong"><p class="kr-h">Related on Kong</p><ul class="kr-l"><li><a href="/australia"><b>Kong in Australia</b><span>Booking software for Australian tour operators.</span></a></li><li><a href="/compare/kong-vs-rezdy"><b>Kong vs Rezdy</b><span>The two side by side, with real prices.</span></a></li><li><a href="/booking-system"><b>Online booking system</b><span>Take bookings and payments online, day and night.</span></a></li></ul></nav><!--/kr-->
+<div class="post-related">
       <h3>Continue reading</h3>
       <a class="post-related-card" href="best-booking-software-malaysia">
         <div class="post-related-thumb">
@@ -1890,14 +1892,15 @@ body {
           <i class="ti ti-calendar-event"></i> Book a demo call
         </a>
       </div>
-    </div>
+    </div><!--kn--><aside class="kn" aria-label="Newsletter signup"><div><p class="kn-k"><i class="ti ti-mail" aria-hidden="true"></i>Newsletter</p><h2 class="kn-h">The Co-Operator</h2><p class="kn-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</p></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="guide"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form><p class="kn-s">Free. One email a week.</p></aside><!--/kn-->
+
 
   </section>
 
 </div>
 
 <!-- Footer -->
-<footer class="kong-footer">
+<footer class="kong-footer"><!--knf--><div class="kn-foot"><div class="kn-foot-t"><span class="kn-foot-h">The Co-Operator, our weekly newsletter</span><span class="kn-foot-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</span></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="footer"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form></div><!--/knf-->
   <div class="kong-footer-inner">
     <div class="kong-footer-col">
       <h4>Products</h4>
@@ -2017,5 +2020,6 @@ body {
 /* Mobile menu: the Products group opens and closes like the Industries group */
 (function(){var b=document.querySelector('.kong-mobile-acc-products');if(!b)return;var p=document.getElementById('kong-mobile-products');b.addEventListener('click',function(e){e.stopImmediatePropagation();var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));p.setAttribute('data-open',String(!o));p.style.display=o?'none':'flex';},true);})();
 </script>
+<script src="/assets/kong-modules.js?v=2" defer></script>
 </body>
 </html>

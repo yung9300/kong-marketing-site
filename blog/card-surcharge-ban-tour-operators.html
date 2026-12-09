@@ -109,6 +109,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="au-post.css">
 <style id="kong-footer-cols">.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr 1.25fr 1.35fr;gap:40px}@media (max-width:1000px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr 1fr;gap:36px 32px}}@media (max-width:760px){.kong-footer .kong-footer-inner{grid-template-columns:1fr 1fr;gap:32px 24px}}</style>
+<link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 </head>
 <body>
 <nav class="kong-nav">
@@ -268,7 +269,7 @@
 
     <p><strong>Restructure your fees.</strong> If you genuinely need a separate fee, for example a booking fee that funds free rescheduling or covers admin on every order, make it payment-method-blind, apply it to every booking, disclose it up front and fold it into the advertised total where it is unavoidable. A percentage fee can pass the same test as a flat one; what matters is that the trigger is the booking, never the payment method. One adjacent case to think through with your adviser: a fee charged on online bookings but not phone or walk-up bookings is channel-conditional rather than card-conditional, which raises pricing-display questions more than surcharge ones. Structure every fee around what it is for, not how the guest pays.</p>
 
-    <p>Whichever you choose, know what your booking software does at checkout on your behalf. If your platform adds a percentage to card payments under any label and you cannot switch it off or restructure it, that is a conversation to have with them now, not on 30 September. Fee structures vary widely across platforms and each platform can best explain its own; our <a href="rezdy-pricing">Rezdy pricing breakdown</a> walks through the published fees of one of the category's most established platforms, and the same checkout questions apply everywhere.</p>
+    <p>Whichever you choose, know what your <a data-kl="1" href="/booking-system">booking software</a> does at checkout on your behalf. If your platform adds a percentage to card payments under any label and you cannot switch it off or restructure it, that is a conversation to have with them now, not on 30 September. Fee structures vary widely across platforms and each platform can best explain its own; our <a href="rezdy-pricing">Rezdy pricing breakdown</a> walks through the published fees of one of the category's most established platforms, and the same checkout questions apply everywhere.</p>
 
     <p>Kong does not get a pass on its own test. Kong's <a href="../australia">Australian pricing</a> is a 1.8% booking fee on online bookings, which you can charge to the guest or absorb. The fee's trigger is the booking, not the payment method. That answers the surcharge test. It is not the whole story. The single-price rules this article just walked through apply to that fee too: if you run the guest-paid plan, the fee is mandatory for your guests, so it belongs in the total your guest sees up front, not a surprise at the final screen. And the channel question above applies to us as well: ask how the fee treats a booking you key in by phone, the same question you should put to every platform. Check how it all displays on your own checkout before October, hold us to that standard, and ask us the hard questions.</p>
 
@@ -309,7 +310,8 @@
 
   <section class="post-after">
 
-    <div class="post-related">
+    <!--kr--><nav class="kr" aria-label="Related on Kong"><p class="kr-h">Related on Kong</p><ul class="kr-l"><li><a href="/booking-system"><b>Online booking system</b><span>Take bookings and payments online, day and night.</span></a></li><li><a href="/australia"><b>Kong in Australia</b><span>Booking software for Australian tour operators.</span></a></li><li><a href="/australia/pricing"><b>Pricing in Australia</b><span>Free to start. 1.8% per online booking.</span></a></li></ul></nav><!--/kr-->
+<div class="post-related">
       <h3>Continue reading</h3>
       <a class="post-related-card" href="ota-commission-rates-australia">
         <div class="post-related-thumb">
@@ -345,13 +347,14 @@
           <i class="ti ti-calendar-event"></i> Book a demo call
         </a>
       </div>
-    </div>
+    </div><!--kn--><aside class="kn" aria-label="Newsletter signup"><div><p class="kn-k"><i class="ti ti-mail" aria-hidden="true"></i>Newsletter</p><h2 class="kn-h">The Co-Operator</h2><p class="kn-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</p></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="guide"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form><p class="kn-s">Free. One email a week.</p></aside><!--/kn-->
+
 
   </section>
 
 </div>
 
-<footer class="kong-footer">
+<footer class="kong-footer"><!--knf--><div class="kn-foot"><div class="kn-foot-t"><span class="kn-foot-h">The Co-Operator, our weekly newsletter</span><span class="kn-foot-p">Every Tuesday: the AI tools worth a tour operator&rsquo;s attention, each one marked keep, dump or not yet.</span></div><form class="kn-f" action="https://bookwithkong.beehiiv.com/subscribe" method="get" target="_blank" data-place="footer"><input type="email" name="email" placeholder="you@yourbusiness.com" required aria-label="Email address" autocomplete="email"><button type="submit">Subscribe</button></form></div><!--/knf-->
   <div class="kong-footer-inner">
     <div class="kong-footer-col">
       <h4>Products</h4>
@@ -455,5 +458,6 @@
 /* Mobile menu: the Products group opens and closes like the Industries group */
 (function(){var b=document.querySelector('.kong-mobile-acc-products');if(!b)return;var p=document.getElementById('kong-mobile-products');b.addEventListener('click',function(e){e.stopImmediatePropagation();var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));p.setAttribute('data-open',String(!o));p.style.display=o?'none':'flex';},true);})();
 </script>
+<script src="/assets/kong-modules.js?v=2" defer></script>
 </body>
 </html>
