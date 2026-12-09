@@ -7750,6 +7750,8 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
 @supports (height:100lvh){
 .mz-on .mz-stick{height:100lvh}
 .mz-on .mz-stick .hm-team,.mz-on .mz-stick .tv,.mz-on .mz-stick .tz-ind{bottom:auto;height:100svh}
+/* the words and photos are centred in what you can actually see: more room when the browser bars slide away, less when they show */
+@supports (height:100dvh){.mz-on .mz-stick .hm-team,.mz-on .mz-stick .tv,.mz-on .mz-stick .tz-ind{height:100dvh}.mz-on .mz-stick .mz-cue{bottom:calc(100lvh - 100dvh + 16px)}}
 .mz-on .mz-stick .mz-cue{bottom:calc(100lvh - 100svh + 16px)}
 }
 /* the photo row gives up height first when the screen is short, so the heading and the quote always fit */
@@ -7766,6 +7768,8 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
 .fo-tag{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(15,8,25,.8)}
 .fz-cue-p,.fz-cue-s{-webkit-backdrop-filter:none;backdrop-filter:none}
 }
+/* bigger arrows on phones (easier to tap), and the photo rows only scroll the page up and down so a sideways swipe moves the row */
+@media (max-width:900px){.tv-ar{width:44px !important;height:44px !important}.tv-row,.mz-on .mz-stick .ic-grid{touch-action:pan-y}}
 </style>
 <link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 </head>
@@ -10249,7 +10253,7 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
     sv('--t', ease(t).toFixed(4)); sv('--t2', t2.toFixed(3));
     if (d > 0 && prevD === 0 && window.izSync && window.tvIdx) izSync(tvIdx());                       /* same photo, same place: only the words change */
     if (d === 0 && prevD > 0 && window.izOp && window.tvShow) { var op = izOp(); if (op >= 0) tvShow(op); }
-    prevD = d; so('d', d); st.classList.toggle('is-ind', d > .6); sec.classList.toggle('is-ind', d > .6);
+    prevD = d; so('d', d); st.classList.toggle('is-ind', d >= .5); sec.classList.toggle('is-ind', d >= .5);   /* hands over from the testimonials at the same point, so there is never a moment when neither set of arrows works */
     st.classList.toggle('is-tv', t2 > .9 && d < .5); cue.classList.toggle('is-on', p > .004 && p < .9); cue.classList.toggle('is-sm', p > .58);   /* over the testimonials it shrinks to a small arrow in the corner */
   }
   function step(now) {
@@ -10260,6 +10264,20 @@ html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled
   }
   function kick() { if (mz && !raf) raf = requestAnimationFrame(step); }
   window.mzOn = function () { return !!mz; };
+  /* swipe left or right on the photos to move the row, on phones and tablets (the arrows still work too) */
+  var sx0 = 0, sy0 = 0, sOn = false;
+  sec.addEventListener('touchstart', function (e) { if (e.touches.length !== 1) { sOn = false; return; } sOn = true; sx0 = e.touches[0].clientX; sy0 = e.touches[0].clientY; }, { passive: true });
+  sec.addEventListener('touchend', function (e) {
+    if (!sOn) return; sOn = false; var t = e.changedTouches[0], dx = t.clientX - sx0, dy = t.clientY - sy0;
+    if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    var box = null;
+    if (mz) box = st.classList.contains('is-ind') ? ind : (st.classList.contains('is-tv') ? tv : null);
+    else box = e.target.closest && e.target.closest('.tv-row') ? tv : null;   /* outside the held screen the industries already scroll sideways on their own */
+    if (!box) return;
+    if (mz && !(e.target.closest && e.target.closest('.tv-row,.ic-grid'))) return;
+    var b = box === tv ? box.querySelector(dx < 0 ? '[data-tv-next]' : '[data-tv-prev]') : box.querySelector('.iz-nav .tv-ar:' + (dx < 0 ? 'last-child' : 'first-child'));
+    if (b) b.click();
+  }, { passive: true });
   window.mzSync = function () { var on = ok && q.matches; if (on && !mz) enter(); else if (!on && mz) leave(); else if (mz) { size(); force = true; render(); kick(); } };
   window.addEventListener('load', function () { if (mz) { size(); force = true; render(); } });
   setInterval(function () { if (mz && !raf) { force = true; render(); } }, 1500);   /* the wide layout's script can hand the example back to its timer; take it back */
