@@ -7756,6 +7756,16 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
 .mz-on .mz-stick .tv>.section-head,.mz-on .mz-stick .tv-foot{flex:none}
 .mz-on .mz-stick .tv-wrap{flex:0 1 min(400px,46vh);flex-basis:min(400px,46svh);min-height:140px}
 .mz-on .mz-stick .tv-row{height:100%}
+/* phones and tablets: no frosted-glass blur on things that sit over moving content (the menu bar, the agent cards, the photo tags). Re-blurring what is behind them on every frame made scrolling jittery; a near-solid background looks the same */
+@media (max-width:999px),(pointer:coarse){
+.kong-nav.kong-nav-scrolled{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(252,249,243,.96)}
+html.is-night .kong-nav.kong-nav-scrolled,html.is-hn .kong-nav.kong-nav-scrolled{background:rgba(11,8,32,.94)}
+.mz-on .mz-stick .rl-c{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff}
+.mz-on .mz-stick .rl-c:not(.is-work):not(.is-done){opacity:1}
+.mz-on .mz-stick .rl-c:not(.is-work):not(.is-done)>*{opacity:.5;transition:opacity .4s}
+.fo-tag{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(15,8,25,.8)}
+.fz-cue-p,.fz-cue-s{-webkit-backdrop-filter:none;backdrop-filter:none}
+}
 </style>
 <link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 </head>
@@ -9394,7 +9404,8 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
 (function () {
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var root = document.documentElement, tick = false;
-  function set() { tick = false; root.style.setProperty('--dusk', Math.max(0, Math.min(1, window.scrollY / 640)).toFixed(3)); }
+  var scn = document.querySelector('.hm-scene') || root, lastDk = '';
+  function set() { tick = false; var v = Math.max(0, Math.min(1, window.scrollY / 640)).toFixed(3); if (v !== lastDk) { lastDk = v; scn.style.setProperty('--dusk', v); } }
   window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(set); } }, { passive: true });
   set();
 })();
@@ -9616,7 +9627,8 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
   window.flDone = function () { resetWb(true); resetLc(true); resetBk(true); }; window.flNow = function () { return step; };
   window.flDone = function () { resetWb(true); resetLc(true); resetBk(true); };
   resetWb(calm || !bigQ.matches); resetLc(calm || !bigQ.matches); resetBk(calm || !bigQ.matches); lay(); where();
-  window.addEventListener('scroll', on, { passive: true });
+  var flVis = true; if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { flVis = es[0].isIntersecting; on(); }, { rootMargin: '300px 0px' }).observe(sec);
+  window.addEventListener('scroll', function () { if (flVis) on(); }, { passive: true });
   window.addEventListener('resize', function () { lay(); on(); });
   window.addEventListener('load', function () { lay(); on(); });
 })();
@@ -9692,7 +9704,8 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
   var pin = document.querySelector('.hn-pin'), stick = document.querySelector('.hn-stick');
   function top() { if (pin) root.style.setProperty('--hn-top', Math.max(0, Math.round(pin.getBoundingClientRect().top + window.scrollY)) + 'px'); }
   function st0() { return stick ? parseFloat(getComputedStyle(stick).top) || 0 : 0; }
-  var tDone = 0;
+  var tDone = 0, lastHn = '', lastRel = '', scn = document.querySelector('.hm-scene');
+  function setRel(x) { if (x === lastRel) return; lastRel = x; (scn || root).style.setProperty('--hn-rel', x); }
   /* for the scroll guard: the wheel cannot take the page past the hero until the night and the underline have finished */
   function rel() { var gap = pin && stick ? pin.offsetHeight - stick.offsetHeight : 0; return gap > 40 ? window.scrollY + pin.getBoundingClientRect().top - (st0() - gap) : -1; }   /* the scroll position at which the hero lets go */
   window.hnGate = function () { var r = rel(); if (r < 0 || (tDone && performance.now() - tDone > 700)) return Infinity; return r - 160; };
@@ -9703,15 +9716,16 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
     else v = (window.scrollY - 20) / 200;
     v = Math.max(0, Math.min(1, v));
     var b = (stick || hero).getBoundingClientRect().bottom;
-    (stick || hero).style.setProperty('--hn', v.toFixed(3));
+    var hv = v.toFixed(3); if (hv !== lastHn) { lastHn = hv; (stick || hero).style.setProperty('--hn', hv); }
     if (v >= 1) { if (!tDone) tDone = performance.now(); } else tDone = 0;
     root.classList.toggle('is-hn', v > .45 && b > 150);
     /* the drawn background (hills, clouds, sun) sits outside the hero, so hold it still too while the hero is locked */
     if (gap > 40) { var pt = pin.getBoundingClientRect().top, st = parseFloat(getComputedStyle(stick).top) || 0, lock = pt > st - gap;
-      root.classList.toggle('hn-lock', lock); root.style.setProperty('--hn-rel', Math.max(0, Math.round(pt + window.scrollY - (st - gap))) + 'px'); }
-    else { root.classList.remove('hn-lock'); root.style.setProperty('--hn-rel', '0px'); }
+      root.classList.toggle('hn-lock', lock); setRel(Math.max(0, Math.round(pt + window.scrollY - (st - gap))) + 'px'); }
+    else { root.classList.remove('hn-lock'); setRel('0px'); }
   }
-  window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(set); } }, { passive: true });
+  var hnVis = true; if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { hnVis = es[0].isIntersecting; set(); }, { rootMargin: '300px 0px' }).observe(pin || hero);
+  window.addEventListener('scroll', function () { if (hnVis && !tick) { tick = true; requestAnimationFrame(set); } }, { passive: true });
   window.addEventListener('resize', function () { top(); set(); }); window.addEventListener('load', function () { top(); set(); }); top(); set();
 })();
 </script>
@@ -9996,6 +10010,11 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
     if (!raf) raf = requestAnimationFrame(loop);
   }
   host._frame = frame;
+  /* build the Earth picture while the page is idle, so it is not built mid-scroll when the globe comes into view */
+  var pre = function () { if (!ready) { paint(); ready = true; if (!initGL()) host.classList.add('is-flat'); } };
+  var lastSc = 0; window.addEventListener('scroll', function () { lastSc = Date.now(); }, { passive: true });
+  var tryPre = function () { if (ready) return; if (Date.now() - lastSc < 900) { setTimeout(tryPre, 1000); return; } if ('requestIdleCallback' in window) requestIdleCallback(function () { if (Date.now() - lastSc < 900) setTimeout(tryPre, 1000); else pre(); }); else pre(); };   /* only while the page is still, never mid-scroll */
+  window.addEventListener('load', function () { setTimeout(tryPre, 2500); });
   window.addEventListener('resize', function () { if (ready && size()) frame(performance.now()); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { on = es[0].isIntersecting && !document.hidden; if (on) start(); }, { rootMargin: '160px' }).observe(host); else { on = true; start(); }
   document.addEventListener('visibilitychange', function () { if (document.hidden) on = false; else { var r = host.getBoundingClientRect(); on = r.bottom > -160 && r.top < window.innerHeight + 160; if (on) start(); } });
@@ -10176,11 +10195,22 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
     team.parentNode.insertBefore(mz, team); st.appendChild(hcv); st.appendChild(el('div', 'mz-night')); st.appendChild(fx); st.appendChild(el('div', 'mz-day')); st.appendChild(team); st.appendChild(tv); st.appendChild(ind); st.appendChild(cue);
     document.documentElement.classList.add('mz-on'); if (!spr) sprite();
     if (!F.length) for (var i = 0; i <= LAST; i++) { var im = new Image(); im.decoding = 'async'; im.onload = function () { shown = -1; render(); }; im.src = 'images/hm-hands/v/' + (i < 10 ? '0' : '') + i + '.webp'; F.push(im); }
-    prevD = 0; size(); p = want(); shown = -1; lastU = -1; render(); kick();
+    var hd = tv.querySelector('.section-head'), ft = tv.querySelector('.tv-foot'), tps = [].slice.call(tv.querySelectorAll('.tv-p'));
+    C = { '--t': tps, '--t2': tps.concat([hd, ft]) }; V = {};
+    O = { c: [[team, 'opacity', 0]], n: [[st.querySelector('.mz-night'), 'opacity', 0]],
+          d: [[tv, 'opacity', 1], [fx, 'opacity', 1], [st.querySelector('.mz-day'), 'opacity', 0], [ind, 'opacity', 0], [ind.querySelector('.section-head'), 'transform', 2]] };
+    prevD = 0; drewFx = true; size(); p = want(); shown = -1; lastU = -1; render(); kick();
   }
+  /* each scroll value is written only onto the parts that use it, and only when it changes: writing it on the whole screen made the phone restyle everything inside it on every frame, which is what made scrolling jittery */
+  var C = {}, V = {}, O = {}, drewFx = false;
+  function sv(k, v) { if (V[k] === v) return; V[k] = v; var L = C[k] || []; for (var i = 0; i < L.length; i++) if (L[i]) L[i].style.setProperty(k, v); }
+  /* the big parts (the agents, the testimonials, the industries) get their fade written straight onto them, so nothing inside them has to be restyled */
+  function so(k, v) { var sk = 'o' + k, x = v.toFixed(3); if (V[sk] === x) return; V[sk] = x; (O[k] || []).forEach(function (a) { if (!a[0]) return;
+    a[0].style[a[1]] = a[2] === 2 ? 'translateY(' + ((1 - v) * 14).toFixed(1) + 'px)' : String(a[2] === 1 ? +(1 - v).toFixed(3) : +x); }); }
+  function unsv() { for (var k in C) C[k].forEach(function (e) { if (e) e.style.removeProperty(k); }); for (var j in O) O[j].forEach(function (a) { if (a[0]) a[0].style[a[1]] = ''; }); C = {}; O = {}; V = {}; }
   function leave() {
     if (raf) { cancelAnimationFrame(raf); raf = 0; }
-    sec.classList.remove('is-ind'); mz.parentNode.insertBefore(team, mz); mz.parentNode.insertBefore(tv, mz); mz.parentNode.insertBefore(ind, mz); mz.parentNode.removeChild(mz); mz = null;
+    unsv(); sec.classList.remove('is-ind'); mz.parentNode.insertBefore(team, mz); mz.parentNode.insertBefore(tv, mz); mz.parentNode.insertBefore(ind, mz); mz.parentNode.removeChild(mz); mz = null;
     document.documentElement.classList.remove('mz-on'); if (window.rlFree) rlFree(); if (window.tvLay) tvLay(); if (window.izLay) izLay();
   }
   function size() {
@@ -10195,8 +10225,9 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
   function want() { var r = mz.getBoundingClientRect(); return cl(-r.top / Math.max(1, r.height - H)); }
   function draw(n) { for (var k = n; k >= 0; k--) { var im = F[k]; if (im && im.complete && im.naturalWidth) { if (k !== shown) { hcv.getContext('2d').drawImage(im, 0, 0, 576, 1024); shown = k; } return; } } }
   function sparks(now) {
-    var g = fx.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
-    var fq = cl((p - .41) / .22); if (fq <= 0 || p > .92) return false;
+    var fq = cl((p - .41) / .22), g = fx.getContext('2d');
+    if (fq <= 0 || p > .92) { if (drewFx) { g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, fx.width, fx.height); drewFx = false; } return false; }   /* clear once, not every frame */
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H); drewFx = true;
     g.globalCompositeOperation = 'lighter'; var far = Math.max(W, H) * .62, s = now / 1000, t = cl((p - .55) / .11);
     var R = 50 + fq * 240, ga = .55 * Math.min(1, fq * 3) * (1 - t * .85); g.globalAlpha = ga; g.drawImage(spr, px - R, py - R, R * 2, R * 2);   /* the glow swells where the paws meet */
     for (var i = 0; i < flies.length; i++) {
@@ -10211,14 +10242,14 @@ html.is-nightb .kong-nav .kong-nav-cta{background:#F5C842;color:#1a0a2e;box-shad
   function render() {
     if (!mz) return; var u = cl(p / .235) * .95;
     if (window.rlScrub && (u !== lastU || force)) { rlScrub(u); lastU = u; force = false; }
-    st.style.setProperty('--c', (1 - cl((p - .27) / .045)).toFixed(3));
+    so('c', 1 - cl((p - .27) / .045));
     draw(Math.round(cl((p - .29) / .16) * LAST));
-    st.style.setProperty('--n', cl((p - .45) / .10).toFixed(3));
+    so('n', cl((p - .45) / .10));
     var t = cl((p - .55) / .06), t2 = cl((p - .61) / .05), d = cl((p - .78) / .12);
-    st.style.setProperty('--t', ease(t).toFixed(4)); st.style.setProperty('--t2', t2.toFixed(3));
+    sv('--t', ease(t).toFixed(4)); sv('--t2', t2.toFixed(3));
     if (d > 0 && prevD === 0 && window.izSync && window.tvIdx) izSync(tvIdx());                       /* same photo, same place: only the words change */
     if (d === 0 && prevD > 0 && window.izOp && window.tvShow) { var op = izOp(); if (op >= 0) tvShow(op); }
-    prevD = d; st.style.setProperty('--d', d.toFixed(3)); st.classList.toggle('is-ind', d > .6); sec.classList.toggle('is-ind', d > .6);
+    prevD = d; so('d', d); st.classList.toggle('is-ind', d > .6); sec.classList.toggle('is-ind', d > .6);
     st.classList.toggle('is-tv', t2 > .9 && d < .5); cue.classList.toggle('is-on', p > .004 && p < .9); cue.classList.toggle('is-sm', p > .58);   /* over the testimonials it shrinks to a small arrow in the corner */
   }
   function step(now) {

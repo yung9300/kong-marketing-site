@@ -132,6 +132,11 @@
     if (!raf) raf = requestAnimationFrame(loop);
   }
   host._frame = frame;
+  /* build the Earth picture while the page is idle, so it is not built mid-scroll when the globe comes into view */
+  var pre = function () { if (!ready) { paint(); ready = true; if (!initGL()) host.classList.add('is-flat'); } };
+  var lastSc = 0; window.addEventListener('scroll', function () { lastSc = Date.now(); }, { passive: true });
+  var tryPre = function () { if (ready) return; if (Date.now() - lastSc < 900) { setTimeout(tryPre, 1000); return; } if ('requestIdleCallback' in window) requestIdleCallback(function () { if (Date.now() - lastSc < 900) setTimeout(tryPre, 1000); else pre(); }); else pre(); };   /* only while the page is still, never mid-scroll */
+  window.addEventListener('load', function () { setTimeout(tryPre, 2500); });
   window.addEventListener('resize', function () { if (ready && size()) frame(performance.now()); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { on = es[0].isIntersecting && !document.hidden; if (on) start(); }, { rootMargin: '160px' }).observe(host); else { on = true; start(); }
   document.addEventListener('visibilitychange', function () { if (document.hidden) on = false; else { var r = host.getBoundingClientRect(); on = r.bottom > -160 && r.top < window.innerHeight + 160; if (on) start(); } });
