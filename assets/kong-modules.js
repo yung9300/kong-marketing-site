@@ -142,47 +142,44 @@
   document.addEventListener('visibilitychange', function () { if (document.hidden) on = false; else { var r = host.getBoundingClientRect(); on = r.bottom > -160 && r.top < window.innerHeight + 160; if (on) start(); } });
 })();
 /*kga*/
-/* free Google profile audit: a small slide-in offer on blog posts and industry pages. Shows once a visit, stays away for 14 days if closed, never again once requested. */
+/* free Google profile audit: a slide-in offer on blog posts and industry pages. Desktop asks for the business name first, then type and email. Phones get a small bar that opens the audit page.
+   Shows once a visit, stays away for 14 days if closed, never again once requested. */
 (function () {
   var path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '');
   var IND = /^\/(atv-tours|cooking-classes|wine-tours|charter-bookings|adventure-tours|food-tours|dive-centres|snorkelling-tours|class-booking-system)$/;
-  var hasCard = document.querySelector('.kga-card');
-  document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('a[href$="free-google-profile-audit"]'); if (!a || a.classList.contains('kga-go')) return; var w = a.closest('[data-place]'); try { (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_click', place: w ? w.dataset.place : (a.closest('footer') ? 'footer' : 'link') }); } catch (e) {} });
-  document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.kga-go')) { try { sessionStorage.setItem('kga_s', '1'); (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_click', place: 'popup_mobile' }); } catch (e) {} } });
-  if (hasCard || (document.documentElement.lang || 'en').slice(0, 2) !== 'en') return;
+  var push = function (o) { try { (window.dataLayer = window.dataLayer || []).push(o); } catch (e) {} };
+  document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('a[href$="free-google-profile-audit"]'); if (!a) return; var w = a.closest('[data-place]'); push({ event: 'gbp_audit_click', place: a.classList.contains('kga-bar') ? 'popup_mobile' : w ? w.dataset.place : (a.closest('footer') ? 'footer' : 'link') }); if (a.classList.contains('kga-bar')) { try { sessionStorage.setItem('kga_s', '1'); } catch (e) {} } });
+  /* play the little listing animation on the audit page itself */
+  var pg = document.querySelector('.ga-vis .kgm'); if (pg) setTimeout(function () { pg.classList.add('is-play'); }, 300);
+  if (document.querySelector('.kga-card') || (document.documentElement.lang || 'en').slice(0, 2) !== 'en') return;
   if (!(/^\/blog\/[^/]+$/.test(path) || IND.test(path))) return;
   var get = function (k, s) { try { return (s ? sessionStorage : localStorage).getItem(k); } catch (e) { return null; } };
   var set = function (k, v, s) { try { (s ? sessionStorage : localStorage).setItem(k, v); } catch (e) {} };
   if (get('kga') === 'done' || get('kga_s', 1)) return;
   var shut = +get('kga_x') || 0; if (Date.now() - shut < 14 * 864e5) return;
-  var RX = /https?:\/\/(www\.)?(google\.[a-z.]+\/maps|maps\.google\.[a-z.]+|maps\.app\.goo\.gl|goo\.gl\/maps|share\.google|g\.page|g\.co\/kgs).*/i;
   var el = document.createElement('div'); el.className = 'kga'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-labelledby', 'kga-h');
-  el.innerHTML = '<button type="button" class="kga-x" aria-label="Close"><i class="ti ti-x"></i></button>' +
-    '<div class="kga-body"><div class="kga-e"><i class="ti ti-map-pin"></i>Free audit</div><h2 id="kga-h">Get found by more customers on Google Maps</h2>' +
-    '<p>Send us your Google Maps link and we\'ll email you a free audit of your Google profile, with what to fix.</p>' +
-    '<form name="gbp-audit" novalidate><select name="type" required aria-label="What does your business run?"><option value="" disabled selected>What does your business run?</option><option value="tours">Tours</option><option value="activities">Activities or experiences</option><option value="classes">Classes or workshops</option><option value="charters">Boat trips or charters</option><option value="other">Something else</option></select>' +
-    '<p class="kga-msg is-note">This audit is made for tour, activity and class businesses, so we can\'t do one for other types of business yet.</p>' +
-    '<input name="maps" type="url" inputmode="url" placeholder="Your Google Maps link" aria-label="Google Maps link" required><p class="kga-msg kga-m">Paste the link to your business on Google Maps.</p>' +
-    '<input name="email" type="email" autocomplete="email" placeholder="Your email" aria-label="Email" required>' +
-    '<input name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">' +
-    '<button type="submit">Get my free audit</button></form><a class="kga-go" href="/free-google-profile-audit">Get my free audit</a><button type="button" class="kga-no">No thanks</button></div>' +
-    '<div class="kga-done" role="status"><i class="ti ti-check"></i><h2>Thanks, it\'s on its way</h2><p>We\'ll email your audit within 2 working days.</p></div>';
-  var f = el.querySelector('form'), t = f.querySelector('[name=type]'), m = f.querySelector('[name=maps]'), e = f.querySelector('[name=email]'), b = f.querySelector('[type=submit]'), note = f.querySelector('.is-note'), mm = f.querySelector('.kga-m');
+  el.innerHTML = '<button type="button" class="kga-x" aria-label="Close"><i class="ti ti-x"></i></button><a class="kga-bar" href="/free-google-profile-audit"><span class="kga-th"><div class="kgm" aria-hidden="true"><span class="kgm-pin"></span><div class="kgm-card"><div class="kgm-ph"></div><div class="kgm-b"><b>Kong Sunset Cruise</b><span class="kgm-st">4.6 <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> (128)</span><span class="kgm-cat">Boat tour agency &middot; Langkawi</span><span class="kgm-btns"><i>Directions</i><i>Call</i><i class="kgm-miss">Book</i></span></div></div><span class="kgm-f kgm-f1"><em></em>No booking link</span><span class="kgm-f kgm-f2"><em></em>Hours out of date</span><span class="kgm-f kgm-f3"><em></em>Only 4 photos</span></div><b>3</b></span><span class="kga-bt"><strong>Free check of your Google Maps listing</strong><span>Check mine</span></span></a><div class="kga-vis"><div class="kgm" aria-hidden="true"><span class="kgm-pin"></span><div class="kgm-card"><div class="kgm-ph"></div><div class="kgm-b"><b>Kong Sunset Cruise</b><span class="kgm-st">4.6 <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> (128)</span><span class="kgm-cat">Boat tour agency &middot; Langkawi</span><span class="kgm-btns"><i>Directions</i><i>Call</i><i class="kgm-miss">Book</i></span></div></div><span class="kgm-f kgm-f1"><em></em>No booking link</span><span class="kgm-f kgm-f2"><em></em>Hours out of date</span><span class="kgm-f kgm-f3"><em></em>Only 4 photos</span></div></div><div class="kga-c"><div class="kga-body"><div class="kga-e"><b>Free</b>Google Maps audit</div><h2 id="kga-h">See what to fix on your Google Maps listing</h2><p>Tell us your business name and we will check it for you. You get a PDF with every fix, step by step.</p><form name="gbp-audit" novalidate><div class="kga-s1"><div class="kga-2"><input name="business" autocomplete="organization" placeholder="Business name" aria-label="Business name" required><input name="town" placeholder="Town or city" aria-label="Town or city" required></div></div><div class="kga-s2"><div class="kga-got"><i class="ti ti-circle-check"></i><span data-got></span></div><select name="type" required aria-label="What does your business run?"><option value="" disabled selected>What does your business run?</option><option value="tours">Tours</option><option value="activities">Activities or experiences</option><option value="classes">Classes or workshops</option><option value="charters">Boat trips or charters</option><option value="other">Something else</option></select><p class="kga-msg is-note">This audit is made for tour, activity and class businesses, so we cannot do one for other types of business yet.</p><input name="email" type="email" autocomplete="email" placeholder="Email to send your audit to" aria-label="Email" required></div><input name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px"><p class="kga-msg kga-m"></p><button type="submit">Check my listing <i class="ti ti-arrow-right"></i></button></form><p class="kga-step">Step <span data-step>1</span> of 2 &middot; takes 20 seconds</p><button type="button" class="kga-no">No thanks</button></div><div class="kga-done" role="status"><i class="ti ti-check"></i><h2>Thanks, it is on its way</h2><p>We will email your audit within 2 working days.</p></div></div>';
+  var f = el.querySelector('form'), q = function (n) { return f.querySelector('[name=' + n + ']'); };
+  var biz = q('business'), town = q('town'), t = q('type'), e = q('email'), b = f.querySelector('[type=submit]'), note = f.querySelector('.is-note'), mm = f.querySelector('.kga-m'), stepN = el.querySelector('[data-step]');
   var close = function () { el.classList.remove('is-on'); if (!el.classList.contains('is-done')) set('kga_x', String(Date.now())); };
   el.querySelector('.kga-x').addEventListener('click', close); el.querySelector('.kga-no').addEventListener('click', close);
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && el.classList.contains('is-on')) close(); });
   t.addEventListener('change', function () { var o = t.value === 'other'; note.classList.toggle('is-on', o); b.disabled = o; });
+  var bad = function (list) { var ok = true; list.forEach(function (x) { var v = x.checkValidity() && x.value.trim() !== ''; x.classList.toggle('is-bad', !v); if (!v) ok = false; }); if (!ok) { var first = f.querySelector('.is-bad'); if (first) first.focus(); } return !ok; };
   f.addEventListener('submit', function (ev) {
-    ev.preventDefault(); var ok = true;
-    if (!RX.test(m.value.trim())) { m.classList.add('is-bad'); mm.classList.add('is-on'); ok = false; } else { m.classList.remove('is-bad'); mm.classList.remove('is-on'); }
-    [t, e].forEach(function (x) { var v = x.checkValidity(); x.classList.toggle('is-bad', !v); if (!v) ok = false; });
-    if (!ok || t.value === 'other') { var bad = f.querySelector('.is-bad'); if (bad) bad.focus(); return; }
+    ev.preventDefault(); mm.classList.remove('is-on');
+    if (!el.classList.contains('is-s2')) {
+      if (bad([biz, town])) return;
+      el.querySelector('[data-got]').textContent = biz.value.trim() + ', ' + town.value.trim();
+      el.classList.add('is-s2'); stepN.textContent = '2'; b.innerHTML = 'Send me my free audit'; push({ event: 'gbp_audit_step', place: 'popup' }); setTimeout(function () { t.focus(); }, 50); return;
+    }
+    if (bad([t, e]) || t.value === 'other') return;
     if (f.company_site.value) { el.classList.add('is-done'); return; }
     b.disabled = true; b.textContent = 'Sending...';
-    var d = new URLSearchParams({ 'form-name': 'gbp-audit', place: 'popup', type: t.value, maps: m.value.trim(), email: e.value.trim(), page: path || '/' });
+    var d = new URLSearchParams({ 'form-name': 'gbp-audit', place: 'popup', business: biz.value.trim(), town: town.value.trim(), type: t.value, email: e.value.trim(), page: path || '/' });
     fetch('/free-google-profile-audit', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: d.toString() })
-      .then(function (r) { if (!r.ok) throw 0; set('kga', 'done'); el.classList.add('is-done'); try { (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_request', place: 'popup' }); } catch (x) {} setTimeout(function () { el.classList.remove('is-on'); }, 6000); })
-      .catch(function () { b.disabled = false; b.textContent = 'Get my free audit'; mm.textContent = 'That didn\'t send. Please try again.'; mm.classList.add('is-on'); });
+      .then(function (r) { if (!r.ok) throw 0; set('kga', 'done'); el.classList.add('is-done'); push({ event: 'gbp_audit_request', place: 'popup' }); setTimeout(function () { el.classList.remove('is-on'); }, 6000); })
+      .catch(function () { b.disabled = false; b.textContent = 'Send me my free audit'; mm.textContent = 'That did not send. Please try again.'; mm.classList.add('is-on'); });
   });
   var shown = false, show = function () { if (shown) return; shown = true; set('kga_s', '1', 1); document.body.appendChild(el); requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add('is-on'); }); }); window.removeEventListener('scroll', onSc); };
   var onSc = function () { var d = document.documentElement; if ((scrollY + innerHeight) / d.scrollHeight > 0.5) show(); };

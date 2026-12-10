@@ -954,6 +954,8 @@ a { color: inherit; }
 <link rel="stylesheet" href="/assets/kong-modules.css?v=2">
 <style>
 
+.ga-vis{margin:26px 0 0;max-width:430px;height:190px;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(59,15,94,.4)}
+@media (max-width:640px){.ga-vis{height:178px}}
 
 .ga-hero{grid-template-columns:1fr 460px;align-items:start;padding-top:56px}
 .ga-pts{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
@@ -1079,12 +1081,13 @@ a { color: inherit; }
   <div class="hero-text">
     <div class="eyebrow"><i class="ti ti-map-pin"></i>Free Google profile audit</div>
     <h1 class="hero-h1">Get found by more customers <span class="accent">on Google Maps.</span></h1>
-    <p class="hero-sub">Send us your Google Maps link. We'll check your Google profile against what customers search for, and email you a PDF with what to fix, step by step.</p>
+    <p class="hero-sub">Tell us your business name. We'll check your Google Maps listing against what customers search for, and email you a PDF with what to fix, step by step.</p>
     <ul class="ga-pts">
       <li><i class="ti ti-check"></i>The search terms you should show up for</li>
       <li><i class="ti ti-check"></i>What's missing or out of date on your profile</li>
       <li><i class="ti ti-check"></i>A 30-day plan you can follow yourself</li>
     </ul>
+    <div class="ga-vis"><div class="kgm" aria-hidden="true"><span class="kgm-pin"></span><div class="kgm-card"><div class="kgm-ph"></div><div class="kgm-b"><b>Kong Sunset Cruise</b><span class="kgm-st">4.6 <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> (128)</span><span class="kgm-cat">Boat tour agency &middot; Langkawi</span><span class="kgm-btns"><i>Directions</i><i>Call</i><i class="kgm-miss">Book</i></span></div></div><span class="kgm-f kgm-f1"><em></em>No booking link</span><span class="kgm-f kgm-f2"><em></em>Hours out of date</span><span class="kgm-f kgm-f3"><em></em>Only 4 photos</span></div></div>
     <p class="ga-for">Free, for tour, activity and class businesses.</p>
   </div>
   <div class="ga-card" id="request">
@@ -1093,9 +1096,10 @@ a { color: inherit; }
         <input type="hidden" name="form-name" value="gbp-audit"><input type="hidden" name="place" value="page"><input type="hidden" name="page" value="/free-google-profile-audit">
         <p class="ga-hp"><label>Leave this empty <input name="company_site" tabindex="-1" autocomplete="off"></label></p>
         <div class="ga-row"><label for="ga-type">What does your business run?</label><select id="ga-type" name="type" required><option value="" disabled selected>Choose one</option><option value="tours">Tours</option><option value="activities">Activities or experiences</option><option value="classes">Classes or workshops</option><option value="charters">Boat trips or charters</option><option value="other">Something else</option></select></div>
-        <div class="ga-else" role="status">This audit is made for tour, activity and class businesses, so we can't do one for other types of business yet.</div>
+        <div class="ga-else" role="status">This audit is made for tour, activity and class businesses, so we cannot do one for other types of business yet.</div>
         <div class="ga-row"><label for="ga-biz">Business name</label><input id="ga-biz" name="business" autocomplete="organization" required></div>
-        <div class="ga-row"><label for="ga-maps">Google Maps link</label><input id="ga-maps" name="maps" type="url" inputmode="url" placeholder="https://maps.app.goo.gl/..." required><span class="ga-help">On Google Maps, open your business, tap Share and copy the link.</span><span class="ga-err">Paste the link to your business on Google Maps.</span></div>
+        <div class="ga-row"><label for="ga-town">Town or city</label><input id="ga-town" name="town" placeholder="e.g. Langkawi" required><span class="ga-help">So we find the right business on Google Maps.</span></div>
+        <div class="ga-row"><label for="ga-maps">Google Maps link <span>(optional)</span></label><input id="ga-maps" name="maps" type="url" inputmode="url" placeholder="https://maps.app.goo.gl/..."><span class="ga-help">If you have it handy. On Google Maps, open your business, tap Share and copy the link.</span><span class="ga-err">That does not look like a Google Maps link. You can leave this empty.</span></div>
         <div class="ga-row"><label for="ga-email">Email</label><input id="ga-email" name="email" type="email" autocomplete="email" required><span class="ga-help">We'll send your audit here.</span></div>
         <div class="ga-row"><label for="ga-wa">WhatsApp number <span>(optional)</span></label><input id="ga-wa" name="whatsapp" type="tel" autocomplete="tel" placeholder="+60 12 345 6789"><span class="ga-help">Only if we need to ask you something.</span></div>
         <button type="submit">Request my free audit</button>
@@ -1116,7 +1120,7 @@ a { color: inherit; }
 <section class="qa-section ga-faq" data-screen-label="Questions">
   <div class="qa-inner">
     <div class="qa-head"><h2 class="section-h2">Questions</h2></div>
-    <div class="qa-grid"><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>Who is it for?</div><div class="qa-a">Tour, activity and class businesses that have a Google profile.</div></div><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>How long does it take?</div><div class="qa-a">We'll email your audit within 2 working days of your request.</div></div><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>Do I need to use Kong?</div><div class="qa-a">No. The audit is free, and every fix in it is something you can do yourself on Google.</div></div><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>Who makes the audit?</div><div class="qa-a">The Kong team. We check your profile, your website and what customers search for, then write it up for your business.</div></div></div>
+    <div class="qa-grid"><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>What is a Google profile?</div><div class="qa-a">It is your business listing on Google Maps and Google Search, the one that shows your reviews, photos and opening hours. Google calls it a Google Business Profile.</div></div><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>Who is it for?</div><div class="qa-a">Tour, activity and class businesses that have a Google profile.</div></div><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>How long does it take?</div><div class="qa-a">We'll email your audit within 2 working days of your request.</div></div><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>Do I need to use Kong?</div><div class="qa-a">No. The audit is free, and every fix in it is something you can do yourself on Google.</div></div><div class="qa-item"><div class="qa-q"><i class="ti ti-help-circle"></i>Who makes the audit?</div><div class="qa-a">The Kong team. We check your profile, your website and what customers search for, then write it up for your business.</div></div></div>
   </div>
 </section>
 
@@ -1262,10 +1266,10 @@ a { color: inherit; }
 (function(){var f=document.querySelector('form.ga-f');if(!f)return;var RX=/https?:\/\/(www\.)?(google\.[a-z.]+\/maps|maps\.google\.[a-z.]+|maps\.app\.goo\.gl|goo\.gl\/maps|share\.google|g\.page|g\.co\/kgs).*/i;
 var t=f.querySelector('[name=type]'),m=f.querySelector('[name=maps]'),b=f.querySelector('button'),er=m.parentNode.querySelector('.ga-err');
 t.addEventListener('change',function(){var e=t.value==='other';f.classList.toggle('is-else',e);b.disabled=e;});
-m.addEventListener('input',function(){if(RX.test(m.value.trim())){m.classList.remove('is-bad');er.classList.remove('is-on');}});
+m.addEventListener('input',function(){if(!m.value.trim()||RX.test(m.value.trim())){m.classList.remove('is-bad');er.classList.remove('is-on');}});
 f.addEventListener('submit',function(ev){var ok=true;
- if(!RX.test(m.value.trim())){m.classList.add('is-bad');er.classList.add('is-on');ok=false;}
- [].forEach.call(f.querySelectorAll('[required]'),function(x){if(!x.checkValidity()){ok=false;x.classList.add('is-bad');}else if(x!==m)x.classList.remove('is-bad');});
+ if(m.value.trim()&&!RX.test(m.value.trim())){m.classList.add('is-bad');er.classList.add('is-on');ok=false;}
+ [].forEach.call(f.querySelectorAll('[required]'),function(x){if(!x.checkValidity()||!x.value.trim()){ok=false;x.classList.add('is-bad');}else if(x!==m)x.classList.remove('is-bad');});
  if(t.value==='other')ok=false;
  if(!ok){ev.preventDefault();var bad=f.querySelector('.is-bad');if(bad)bad.focus();return;}
  try{localStorage.setItem('kga','done');}catch(e){}
