@@ -147,7 +147,7 @@
   var path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '');
   var IND = /^\/(atv-tours|cooking-classes|wine-tours|charter-bookings|adventure-tours|food-tours|dive-centres|snorkelling-tours|class-booking-system)$/;
   var hasCard = document.querySelector('.kga-card');
-  [].forEach.call(document.querySelectorAll('.kga-card a'), function (a) { a.addEventListener('click', function () { try { (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_click', place: 'blog_card' }); } catch (e) {} }); });
+  document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('a[href$="free-google-profile-audit"]'); if (!a || a.classList.contains('kga-go')) return; var w = a.closest('[data-place]'); try { (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_click', place: w ? w.dataset.place : (a.closest('footer') ? 'footer' : 'link') }); } catch (e) {} });
   document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.kga-go')) { try { sessionStorage.setItem('kga_s', '1'); (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_click', place: 'popup_mobile' }); } catch (e) {} } });
   if (hasCard || (document.documentElement.lang || 'en').slice(0, 2) !== 'en') return;
   if (!(/^\/blog\/[^/]+$/.test(path) || IND.test(path))) return;
