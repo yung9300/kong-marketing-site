@@ -7711,8 +7711,12 @@ body{background-color:#f8f5ef}
 .fl-wa.is-typing .wa-f{color:#111b21}
 .wa-go{flex:none;width:28px;height:28px;border-radius:50%;background:#00a884;color:#fff;display:grid;place-items:center;font-size:13px}
 /* in Kong, the same request shows where it came from */
-.bkx-ai [data-bm]::after{content:'via WhatsApp';display:block;margin-top:3px;font-size:.78em;opacity:.75}
+.bkx-ai [data-bm2]::after{content:'via WhatsApp';display:block;margin-top:3px;font-size:.78em;opacity:.75}
 @media (prefers-reduced-motion:reduce){.fl-wa,.wa-m{transition:none}}
+/* the blocked day in the calendar */
+.bkx-cal-g u.blk{top:2px;bottom:2px;height:auto;background:repeating-linear-gradient(135deg,#f3f2f6 0 8px,#e8e6ee 8px 16px);border:1.5px dashed #a59fb6;color:#3d3650;opacity:0;transform:scaleY(.15);transform-origin:top;transition:opacity .3s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.bkx-cal-g u.blk.is-on{opacity:1;transform:none;border-color:#7B3FB0}
+.bkx-cal-h .bk-blkday b{transition:color .3s}
 </style>
 <style id="rg-nav-css">.kong-region-switch{white-space:nowrap}@media (max-width:1240px){.kong-nav-right{display:none}.kong-nav-burger{display:flex}}</style>
 <style id="pp-home-css">
@@ -8075,9 +8079,10 @@ body{background-color:#f8f5ef}
       <div class="bkx-cal"><div class="bkx-cal-h"><span></span><span>Mon<b>23</b></span><span>Tue<b>24</b></span><span>Wed<b>25</b></span><span>Thu<b>26</b></span><span>Fri<b>27</b></span><span class="is-today">Sat<b>28</b></span><span>Sun<b>29</b></span></div>
         <div class="bkx-cal-g"><div class="bkx-t"><i>12 PM</i><i>1 PM</i><i>2 PM</i><i>3 PM</i><i>4 PM</i><i>5 PM</i><i>6 PM</i><i>7 PM</i></div><div></div><div><u class="ch">Private Yacht Charter<small>12 PM · Booked</small></u></div><div><u class="su">Sunset Yacht Cruise<small>5:30 PM · 8/12</small></u></div><div><u class="ch">Private Yacht Charter<small>12 PM · Booked</small></u></div><div><u class="su">Sunset Yacht Cruise<small>5:30 PM · 5/12</small></u></div><div><u class="su is-new" data-ses>Sunset Yacht Cruise<small>5:30 PM · 9/12</small></u></div><div><u class="su">Sunset Yacht Cruise<small>5:30 PM · 4/12</small></u></div></div></div>
     </div>
-    <div class="bkx-ai ai-moko">
+    <div class="bkx-view" data-view="jan"><div class="bkx-head"><div class="bkx-title">Sessions<span>Jan 6 to Jan 10, 2027</span></div><div class="bkx-acts"><span class="bkx-seg"><i>Day</i><i class="is-on">Week</i><i>Month</i></span></div></div><div class="bkx-cal"><div class="bkx-cal-h"><span></span><span>Wed<b>6</b></span><span>Thu<b>7</b></span><span class="bk-blkday">Fri<b>8</b></span><span>Sat<b>9</b></span><span>Sun<b>10</b></span></div><div class="bkx-cal-g"><div class="bkx-t"><i>12 PM</i><i>1 PM</i><i>2 PM</i><i>3 PM</i><i>4 PM</i><i>5 PM</i><i>6 PM</i><i>7 PM</i></div><div><u class="su">Sunset Yacht Cruise<small>5:30 PM · 3/12</small></u></div><div><u class="su">Sunset Yacht Cruise<small>5:30 PM · 7/12</small></u></div><div><u class="blk" data-blk>Blocked<small>All day · no bookings</small></u></div><div><u class="ch">Private Yacht Charter<small>12 PM · Booked</small></u></div><div><u class="su">Sunset Yacht Cruise<small>5:30 PM · 9/12</small></u></div></div></div></div>
+<div class="bkx-ai ai-moko">
       <div class="ai-h"><span class="ai-av"></span><div><b>Moko</b><small>Booking agent</small></div></div>
-      <div class="ai-b"><div class="ai-m me" data-bm>Reschedule John's Saturday booking to next Friday.</div><div class="ai-work" data-bw><span class="ai-dots"><i></i><i></i><i></i></span><span data-bwt>Finding John's booking</span></div><div class="ai-m cl" data-br>Done. John's booking is now on Fri, 4 Dec at 5:30pm, the same time as before.</div></div>
+      <div class="ai-b"><div class="ai-m me" data-bm>Reschedule John's Saturday booking to next Friday.</div><div class="ai-work" data-bw><span class="ai-dots"><i></i><i></i><i></i></span><span data-bwt>Finding John's booking</span></div><div class="ai-m cl" data-br>Done. John's booking is now on Fri, 4 Dec at 5:30pm, the same time as before.</div><div class="ai-m me" data-bm2>Block out 8 Jan.</div><div class="ai-work" data-bw2><span class="ai-dots"><i></i><i></i><i></i></span><span data-bwt2>Opening your calendar</span></div><div class="ai-m cl" data-br2>Done. 8 Jan is blocked, so no one can book that day.</div></div>
       <div class="ai-in" data-bin><span data-bit>Ask Moko about your bookings</span><i class="ti ti-send"></i></div>
     </div>
   </div>
@@ -8088,7 +8093,7 @@ body{background-color:#f8f5ef}
 <div class="fl-moko" data-moko><img width="8200" height="235" src="/images/hm-moko-notes.webp" alt="" loading="lazy" decoding="async"></div>
 <!--wa--><div class="fl-wa" aria-hidden="true"><div class="wa-scr">
 <div class="wa-h"><span class="wa-bk">&lsaquo;</span><img src="/images/hm-av-moko.webp" alt="" width="40" height="40"><div><b>Moko</b><small><span class="wa-on">online</span><span class="wa-ty">typing&hellip;</span></small></div></div>
-<div class="wa-b"><span class="wa-day">Today</span><div class="wa-m me">Reschedule John's Saturday booking to next Friday.<span class="wa-t">9:41 <i class="wa-ck"></i></span></div><div class="wa-m them">Done. John's booking is now on Fri, 4 Dec at 5:30pm.<span class="wa-t">9:41</span></div></div>
+<div class="wa-b"><span class="wa-day">Today</span><div class="wa-m me">Block out 8 Jan.<span class="wa-t">9:41 <i class="wa-ck"></i></span></div><div class="wa-m them">Done. 8 Jan is blocked, so no one can book that day.<span class="wa-t">9:41</span></div></div>
 <div class="wa-in"><span class="wa-f" data-wat>Message</span><span class="wa-go"><i class="ti ti-send"></i></span></div>
 </div></div><!--/wa-->
 <div class="st-nora"><canvas width="560" height="560"></canvas></div>
@@ -9616,26 +9621,39 @@ body{background-color:#f8f5ef}
   function resetBk(done) {
     moko.classList.remove('is-work');
     var wa = stage.querySelector('.fl-wa'); if (wa) { wa.classList.remove('is-typing', 'is-work'); wa.classList.toggle('is-sent', !!done); wa.classList.toggle('is-rep', !!done); wa.querySelector('[data-wat]').textContent = 'Message'; }
+    ['[data-bm2]', '[data-br2]'].forEach(function (q) { var e = $(bk, q); if (e) e.classList.toggle('is-in', !!done); }); var w2 = $(bk, '[data-bw2]'); if (w2) w2.classList.remove('is-in'); var bl = $(bk, '[data-blk]'); if (bl) bl.classList.toggle('is-on', !!done);
     var row = $(bk, '[data-john]'), jd = $(bk, '[data-jd]'); row.classList.remove('is-sel'); jd.classList.toggle('is-moved', !!done); jd.lastElementChild.textContent = done ? 'Fri, 4 Dec' : 'Sat, 28 Nov';
     $(bk, '[data-bm]').classList.toggle('is-in', !!done); $(bk, '[data-br]').classList.toggle('is-in', !!done); $(bk, '[data-bw]').classList.remove('is-in');
     $(bk, '[data-bin]').classList.remove('is-typing', 'is-send'); $(bk, '[data-bit]').textContent = BK_PH;
-    $$(bk, '.bkx-view').forEach(function (v) { v.classList.toggle('is-on', v.dataset.view === 'bk'); });
+    $$(bk, '.bkx-view').forEach(function (v) { v.classList.toggle('is-on', v.dataset.view === (done ? 'jan' : 'bk')); }); $$(bk, '.bkx-nav[data-nav]').forEach(function (x) { x.classList.toggle('is-on', x.dataset.nav === (done ? 'ses' : 'bk')); });
     var cur = $(bk, '[data-cur]'); cur.style.opacity = '0';
   }
   function playBk(w) {
     var ask = $(bk, '[data-bm]'), work = $(bk, '[data-bw]'), wt = $(bk, '[data-bwt]'), rep = $(bk, '[data-br]'), field = $(bk, '[data-bin]'), typed = $(bk, '[data-bit]'), wa = stage.querySelector('.fl-wa'), wt2 = wa.querySelector('[data-wat]');
+    var ask2 = $(bk, '[data-bm2]'), work2 = $(bk, '[data-bw2]'), wtx2 = $(bk, '[data-bwt2]'), rep2 = $(bk, '[data-br2]'), blk = $(bk, '[data-blk]'), T2 = ask2.textContent, j = 0;
     var row = $(bk, '[data-john]'), jd = $(bk, '[data-jd]'), T = ask.textContent, i = 0;
-    function key() { wt2.textContent = T.slice(0, ++i); return i < T.length ? w(30).then(key) : w(380); }
-    /* the operator messages Moko on WhatsApp from their phone, and the request lands with Moko in Kong */
-    return w(700).then(function () { wa.classList.add('is-typing'); wt2.textContent = ''; return key(); })
-      .then(function () { wa.classList.remove('is-typing'); wa.classList.add('is-sent'); wt2.textContent = 'Message'; return w(650); })
-      .then(function () { ask.classList.add('is-in'); return w(700); })
-      .then(function () { wt.textContent = "Finding John's booking"; work.classList.add('is-in'); moko.classList.add('is-work'); wa.classList.add('is-work'); return w(1500); })
+    function key() { typed.textContent = T.slice(0, ++i); return i < T.length ? w(30).then(key) : w(380); }
+    function key2() { wt2.textContent = T2.slice(0, ++j); return j < T2.length ? w(55).then(key2) : w(380); }
+    function view(v) { $$(bk, '.bkx-view').forEach(function (x) { x.classList.toggle('is-on', x.dataset.view === v); }); $$(bk, '.bkx-nav[data-nav]').forEach(function (x) { x.classList.toggle('is-on', x.dataset.nav === (v === 'bk' ? 'bk' : 'ses')); }); }
+    /* first request: typed to Moko inside Kong */
+    return w(700).then(function () { field.classList.add('is-typing'); typed.textContent = ''; return key(); })
+      .then(function () { field.classList.add('is-send'); return w(150); })
+      .then(function () { field.classList.remove('is-typing', 'is-send'); typed.textContent = BK_PH; ask.classList.add('is-in'); return w(700); })
+      .then(function () { wt.textContent = "Finding John's booking"; work.classList.add('is-in'); moko.classList.add('is-work'); return w(1500); })
       .then(function () { row.classList.add('is-sel'); wt.textContent = 'Moving it to Fri, 4 Dec'; return w(1600); })
       .then(function () { jd.lastElementChild.textContent = 'Fri, 4 Dec'; jd.classList.add('is-moved'); return w(900); })
       .then(function () { moko.classList.remove('is-work'); work.classList.remove('is-in'); return w(400); })
-      .then(function () { rep.classList.add('is-in'); wa.classList.remove('is-work'); wa.classList.add('is-rep'); return w(1400); })
-      .then(function () { row.classList.remove('is-sel'); });
+      .then(function () { rep.classList.add('is-in'); return w(1400); })
+      .then(function () { row.classList.remove('is-sel'); return w(500); })
+      /* second request: sent to Moko on WhatsApp from the phone, and the day gets blocked in the calendar */
+      .then(function () { wa.classList.add('is-typing'); wt2.textContent = ''; return key2(); })
+      .then(function () { wa.classList.remove('is-typing'); wa.classList.add('is-sent'); wt2.textContent = 'Message'; return w(650); })
+      .then(function () { ask2.classList.add('is-in'); return w(600); })
+      .then(function () { wtx2.textContent = 'Opening your calendar'; work2.classList.add('is-in'); moko.classList.add('is-work'); wa.classList.add('is-work'); return w(1000); })
+      .then(function () { view('jan'); return w(1000); })
+      .then(function () { wtx2.textContent = 'Blocking 8 Jan'; return w(700); })
+      .then(function () { blk.classList.add('is-on'); return w(1000); })
+      .then(function () { moko.classList.remove('is-work'); work2.classList.remove('is-in'); rep2.classList.add('is-in'); wa.classList.remove('is-work'); wa.classList.add('is-rep'); return w(1600); });
   }
 
   /* Nora beside the phone: she sits still, and types on her laptop only while the chat shows her writing a reply (forward then back through the same 15 frames) */
