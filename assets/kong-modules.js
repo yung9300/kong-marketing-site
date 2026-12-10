@@ -141,3 +141,51 @@
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { on = es[0].isIntersecting && !document.hidden; if (on) start(); }, { rootMargin: '160px' }).observe(host); else { on = true; start(); }
   document.addEventListener('visibilitychange', function () { if (document.hidden) on = false; else { var r = host.getBoundingClientRect(); on = r.bottom > -160 && r.top < window.innerHeight + 160; if (on) start(); } });
 })();
+/*kga*/
+/* free Google profile audit: a small slide-in offer on blog posts and industry pages. Shows once a visit, stays away for 14 days if closed, never again once requested. */
+(function () {
+  var path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '');
+  var IND = /^\/(atv-tours|cooking-classes|wine-tours|charter-bookings|adventure-tours|food-tours|dive-centres|snorkelling-tours|class-booking-system)$/;
+  var hasCard = document.querySelector('.kga-card');
+  [].forEach.call(document.querySelectorAll('.kga-card a'), function (a) { a.addEventListener('click', function () { try { (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_click', place: 'blog_card' }); } catch (e) {} }); });
+  document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.kga-go')) { try { sessionStorage.setItem('kga_s', '1'); (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_click', place: 'popup_mobile' }); } catch (e) {} } });
+  if (hasCard || (document.documentElement.lang || 'en').slice(0, 2) !== 'en') return;
+  if (!(/^\/blog\/[^/]+$/.test(path) || IND.test(path))) return;
+  var get = function (k, s) { try { return (s ? sessionStorage : localStorage).getItem(k); } catch (e) { return null; } };
+  var set = function (k, v, s) { try { (s ? sessionStorage : localStorage).setItem(k, v); } catch (e) {} };
+  if (get('kga') === 'done' || get('kga_s', 1)) return;
+  var shut = +get('kga_x') || 0; if (Date.now() - shut < 14 * 864e5) return;
+  var RX = /https?:\/\/(www\.)?(google\.[a-z.]+\/maps|maps\.google\.[a-z.]+|maps\.app\.goo\.gl|goo\.gl\/maps|share\.google|g\.page|g\.co\/kgs).*/i;
+  var el = document.createElement('div'); el.className = 'kga'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-labelledby', 'kga-h');
+  el.innerHTML = '<button type="button" class="kga-x" aria-label="Close"><i class="ti ti-x"></i></button>' +
+    '<div class="kga-body"><div class="kga-e"><i class="ti ti-map-pin"></i>Free audit</div><h2 id="kga-h">Get found by more customers on Google Maps</h2>' +
+    '<p>Send us your Google Maps link and we\'ll email you a free audit of your Google profile, with what to fix.</p>' +
+    '<form name="gbp-audit" novalidate><select name="type" required aria-label="What does your business run?"><option value="" disabled selected>What does your business run?</option><option value="tours">Tours</option><option value="activities">Activities or experiences</option><option value="classes">Classes or workshops</option><option value="charters">Boat trips or charters</option><option value="other">Something else</option></select>' +
+    '<p class="kga-msg is-note">This audit is made for tour, activity and class businesses, so we can\'t do one for other types of business yet.</p>' +
+    '<input name="maps" type="url" inputmode="url" placeholder="Your Google Maps link" aria-label="Google Maps link" required><p class="kga-msg kga-m">Paste the link to your business on Google Maps.</p>' +
+    '<input name="email" type="email" autocomplete="email" placeholder="Your email" aria-label="Email" required>' +
+    '<input name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">' +
+    '<button type="submit">Get my free audit</button></form><a class="kga-go" href="/free-google-profile-audit">Get my free audit</a><button type="button" class="kga-no">No thanks</button></div>' +
+    '<div class="kga-done" role="status"><i class="ti ti-check"></i><h2>Thanks, it\'s on its way</h2><p>We\'ll email your audit within 2 working days.</p></div>';
+  var f = el.querySelector('form'), t = f.querySelector('[name=type]'), m = f.querySelector('[name=maps]'), e = f.querySelector('[name=email]'), b = f.querySelector('[type=submit]'), note = f.querySelector('.is-note'), mm = f.querySelector('.kga-m');
+  var close = function () { el.classList.remove('is-on'); if (!el.classList.contains('is-done')) set('kga_x', String(Date.now())); };
+  el.querySelector('.kga-x').addEventListener('click', close); el.querySelector('.kga-no').addEventListener('click', close);
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && el.classList.contains('is-on')) close(); });
+  t.addEventListener('change', function () { var o = t.value === 'other'; note.classList.toggle('is-on', o); b.disabled = o; });
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault(); var ok = true;
+    if (!RX.test(m.value.trim())) { m.classList.add('is-bad'); mm.classList.add('is-on'); ok = false; } else { m.classList.remove('is-bad'); mm.classList.remove('is-on'); }
+    [t, e].forEach(function (x) { var v = x.checkValidity(); x.classList.toggle('is-bad', !v); if (!v) ok = false; });
+    if (!ok || t.value === 'other') { var bad = f.querySelector('.is-bad'); if (bad) bad.focus(); return; }
+    if (f.company_site.value) { el.classList.add('is-done'); return; }
+    b.disabled = true; b.textContent = 'Sending...';
+    var d = new URLSearchParams({ 'form-name': 'gbp-audit', place: 'popup', type: t.value, maps: m.value.trim(), email: e.value.trim(), page: path || '/' });
+    fetch('/free-google-profile-audit', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: d.toString() })
+      .then(function (r) { if (!r.ok) throw 0; set('kga', 'done'); el.classList.add('is-done'); try { (window.dataLayer = window.dataLayer || []).push({ event: 'gbp_audit_request', place: 'popup' }); } catch (x) {} setTimeout(function () { el.classList.remove('is-on'); }, 6000); })
+      .catch(function () { b.disabled = false; b.textContent = 'Get my free audit'; mm.textContent = 'That didn\'t send. Please try again.'; mm.classList.add('is-on'); });
+  });
+  var shown = false, show = function () { if (shown) return; shown = true; set('kga_s', '1', 1); document.body.appendChild(el); requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add('is-on'); }); }); window.removeEventListener('scroll', onSc); };
+  var onSc = function () { var d = document.documentElement; if ((scrollY + innerHeight) / d.scrollHeight > 0.5) show(); };
+  window.addEventListener('scroll', onSc, { passive: true }); setTimeout(show, 40000);
+})();
+/*/kga*/

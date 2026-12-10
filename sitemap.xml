@@ -382,4 +382,9 @@
     <xhtml:link rel="alternate" hreflang="ms-MY" href="https://www.bookwithkong.com/ms/glosari"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bookwithkong.com/glossary"/>
   </url>
+  <url>
+    <loc>https://www.bookwithkong.com/free-google-profile-audit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
