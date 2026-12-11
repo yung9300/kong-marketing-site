@@ -49,6 +49,7 @@
 
 ## Blog: more guides
 
+- [AI chatbot best practices for tour operators: 9 rules](https://www.bookwithkong.com/blog/ai-chatbot-best-practices-tour-operators): Nine rules for running an AI chatbot as a tour or activity operator: what it may answer, when it hands off to a person, a 15-question test to run before launch, and what the Air Canada chatbot ruling means for operators.
 - [How to build a tour operator website: AI, a web developer, or a website builder?](https://www.bookwithkong.com/blog/tour-operator-website): How to build a tour operator website: a guide for tour and activity operators comparing AI, a web developer and a website builder, with real year-one costs.
 - [Best Booking Software for Tour Operators in Malaysia (2026)](https://www.bookwithkong.com/blog/best-booking-software-malaysia)
 - [Restech 2.0: The Co-Operator](https://www.bookwithkong.com/restech-2)
