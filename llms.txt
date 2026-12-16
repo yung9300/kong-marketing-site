@@ -7,6 +7,7 @@
 - [Home](https://www.bookwithkong.com/): Kong booking platform for tour operators
 - [Website Builder for Tours and Activities](https://www.bookwithkong.com/website-builder): Build a tour or activity website with online booking and card payments built in. No monthly fee; 1.8% per online booking.
 - [Online Booking System for Tour Operators](https://www.bookwithkong.com/booking-system): Take bookings, accept payments through Stripe, Airwallex or HitPay, and manage availability from one calendar. Free to start; 1.8% per online booking
+- [Digital waivers and indemnity forms](https://www.bookwithkong.com/booking-system/digital-waivers): Guests sign a waiver or indemnity form online when they book, each guest gets their own link, parents sign for children, and Kong reminds anyone who has not signed. Included with Kong at no extra cost.
 - [Live chat and AI chatbot for tour operators](https://www.bookwithkong.com/live-chat): Kong's website live chat with Nora, an AI chatbot that answers what the operator allows, hands over to a person, and sends guests to checkout.
 - [Tour Booking Software for ChatGPT & Claude](https://www.bookwithkong.com/ai): Kong's connector for ChatGPT and Claude: what it can do, how to connect, and which other tour booking software connects
 - [Pricing](https://www.bookwithkong.com/pricing): Free plan (1.8% per online booking, no monthly fee) and Pro plan (US$98 a month plus 1.8%), plus a fully custom site add-on for US$1,500 one-time
@@ -49,6 +50,7 @@
 
 ## Blog: more guides
 
+- [Indemnity form template for tours and activities in Malaysia](https://www.bookwithkong.com/blog/indemnity-form-template): A free indemnity form template in English and Bahasa Malaysia with Word and PDF downloads, a filled-in sample, risk wording by activity, and a plain summary of Malaysian law on indemnity forms.
 - [AI chatbot best practices for tour operators: 9 rules](https://www.bookwithkong.com/blog/ai-chatbot-best-practices-tour-operators): Nine rules for running an AI chatbot as a tour or activity operator: what it may answer, when it hands off to a person, a 15-question test to run before launch, and what the Air Canada chatbot ruling means for operators.
 - [How to build a tour operator website: AI, a web developer, or a website builder?](https://www.bookwithkong.com/blog/tour-operator-website): How to build a tour operator website: a guide for tour and activity operators comparing AI, a web developer and a website builder, with real year-one costs.
 - [Best Booking Software for Tour Operators in Malaysia (2026)](https://www.bookwithkong.com/blog/best-booking-software-malaysia)
